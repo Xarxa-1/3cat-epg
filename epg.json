@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T08:14:06.918617+00:00",
+  "updated": "2026-11-28T16:55:06.764217+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-11-28T07:00:00+01:00",
-        "stop": "2026-11-28T10:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-11-28T17:05:36+01:00",
+        "stop": "2026-11-28T18:04:47+01:00",
+        "title": "Infidels",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "Amb la Dani i l'Arlet de lluna de mel, les amigues preparen el primer aniversari de la filla de la Cruz. El Jesús, amb motiu d'una data tant assenyalada, voldrà acostar-se a la seva filla, però la Cruz ho intentarà evitar amb totes les seves forces. La Paula trenca la relació amb el seu soci al bar, adquirint un deute que no pot pagar. Recorre a la Cruz perquè l'ajudi, però les friccions entre les dues amigues són constants... Finalment, recorre al Marc, el seu ex-marit. La Joana, desesperada, va a veure la Lídia i es troba amb el seu nou soci, el Salva, que després d'una peculiar teràpia li ofereix feina al despatx. A la universitat, la Joana coneix el Pep, un noi de 20 anys. La Lídia continua esperant amb il·lusió poder acollir un nen, mentre al Toni se li multipliquen els mals de cap amb els seus negoci il·legals. Tot plegat amenaça de contaminar la vida de la parella.",
+        "genre": "TELESÈRIE",
+        "image": ""
       },
       {
-        "start": "2026-11-28T10:00:00+01:00",
-        "stop": "2026-11-28T11:45:27+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-11-28T18:04:47+01:00",
+        "stop": "2026-11-28T18:31:19+01:00",
+        "title": "Jet lag",
+        "subtitle": "Sinceri...què",
+        "description": "Una fuita en una canonada deixa sense aigua el pis de les noies durant uns quants dies. La Carla i la Sílvia no poden acostumar-se a viure sense aigua..., però ho hauran de fer. La Diana i la Mariona s'enamoren les dues de l'operari que ve a solucionar la fuita. Però l'operari en qüestió no s'enamora de qui precisament totes poden pensar.",
+        "genre": "TELESÈRIE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-11-28T07:00:00+01:00",
-        "stop": "2026-11-28T10:00:00+01:00",
+        "start": "2026-11-28T16:30:00+01:00",
+        "stop": "2026-11-28T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-11-28T10:00:00+01:00",
-        "stop": "2026-11-28T12:00:00+01:00",
+        "start": "2026-11-28T18:30:00+01:00",
+        "stop": "2026-11-28T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-11-28T09:12:04+01:00",
-        "stop": "2026-11-28T09:19:57+01:00",
-        "title": "Capacitats",
-        "subtitle": "- Els jocs més 'special' del món",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-11-28T17:25:00+01:00",
+        "stop": "2026-11-28T18:20:36+01:00",
+        "title": "Futbol",
+        "subtitle": "Barça Atlètic-Terrassa FC / Segona Federació / J13",
+        "description": "Primer contra segon, i el liderat en joc, en el partit més destacat de la 13a jornada. Els blaugranes tenen 26 punts i els vallesans, 24.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       },
       {
-        "start": "2026-11-28T09:19:57+01:00",
-        "stop": "2026-11-28T09:41:13+01:00",
-        "title": "Espòiler",
-        "subtitle": "El Ford Mustang Dark Horse, l'Skoda Epiq, la gamma Mercedes-AMG i les novetats de Leapmotor",
-        "description": "En aquest capítol ens posem al volant de l'impressionant Ford Mustang Dark Horse, un dels darrers esportius autèntics del mercat. A més, assistim a la presentació del nou Skoda Epiq, un SUV elèctric de poc més de quatre metres, posem a prova la gamma esportiva de Mercedes-AMG al circuit de Castellolí i coneixem les darreres novetats de Leapmotor.",
-        "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"
+        "start": "2026-11-28T18:20:36+01:00",
+        "stop": "2026-11-28T18:32:46+01:00",
+        "title": "Esport Club Cap de Setmana",
+        "subtitle": "Esport Club",
+        "description": "Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-11-28T09:08:04+01:00",
-        "stop": "2026-11-28T09:18:37+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "La Patrulla salva en Ryder",
-        "description": "En Ryder troba la cabra Garbie atrapada en una cornisa de la muntanya i prova de rescatar-la, però ara l'hauran de rescatar a ell!",
+        "start": "2026-11-28T17:40:28+01:00",
+        "stop": "2026-11-28T18:01:53+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "El moment de glòria",
+        "description": "A la primera meitat de la segona pròrroga, el Nankatsu resisteix l'assalt del Meiwa i manté el marcador sense canvis. A la segona part, la Parella d'Or, el Tsubasa i el Misaki es bolquen a atacar.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-11-28T09:18:37+01:00",
-        "stop": "2026-11-28T09:30:53+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "La Gran Cursa de la Patrulla Peluda",
-        "description": "Avui és el dia de la Gran Cursa, i la Patrulla travessarà tota la ciutat per veure qui és el més ràpid.",
+        "start": "2026-11-28T18:01:53+01:00",
+        "stop": "2026-11-28T18:24:54+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Cadascú segueix el seu propi camí",
+        "description": "El Tsubasa ha complert la promesa de guanyar el campionat nacional que li va fer al Roberto. No obstant això, rep la notícia inesperada que el Roberto ha tornat sol al Brasil i corre cap a l'aeroport amb l'esperança de trobar-lo.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-11-28T08:53:59+01:00",
-        "stop": "2026-11-28T09:41:59+01:00",
-        "title": "Batalla monumental",
-        "subtitle": "Batalla modernista: Palau de la Música Catalana-Cripta i Colònia Güell",
-        "description": "A 'Batalla monumental' confrontem dos dels recintes modernistes més màgics del món: el Palau de la Música Catalana, l'espectacular auditori de Domènech i Montaner per a l'Orfeó Català, i la Cripta i la Colònia Güell, la colònia industrial més elegant del món que amaga la joia secreta d'Antoni Gaudí.Laia Fontàn i Candela Figueras són les encarregades de conèixer testimonis i exposar arguments per fer decantar el públic a favor del seu monument. Totes dues viatjaran en el temps per aconseguir que el seu sigui el monument modernista guanyador. La Candela es posarà en la pell d'una treballadora de la colònia de l'època, i la Laia s'endinsarà en els racons més desconeguts del Palau de la Música Catalana.En aquesta batalla modernista, les ajudaran a convèncer l'audiència el líder del grup Love of Lesbian, Santi Balmes, que revelarà la història del seu avi, antic treballador de la colònia Güell, i per defensar l'auditori de Domènech i Montaner, la Laia comptarà amb l'ajuda d'Els Amics de les Arts, uns autèntics enamorats del Palau.Roger de Gràcia és el mestre de cerimònies d'una batalla singular on, com sempre, serà l'audiència la que prendrà la decisió final en aquest duel modernista amb el seu vot a les xarxes socials del programa, a @BatallaTV3.",
+        "start": "2026-11-28T17:52:36+01:00",
+        "stop": "2026-11-28T17:58:08+01:00",
+        "title": "Xarxa Natura",
+        "subtitle": "Aigüestortes",
+        "description": "En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
         "genre": "ALTRES",
-        "image": ""
+        "image": "https://img.ccma.cat/multimedia/jpg/4/1/1721308939614.jpg"
       },
       {
-        "start": "2026-11-28T09:41:59+01:00",
-        "stop": "2026-11-28T10:28:27+01:00",
-        "title": "Batalla monumental",
-        "subtitle": "Batalla de la fe: Santa Maria de Ripoll-Cartoixa d'Escaladei",
-        "description": "Aquesta 'Batalla monumental' es lliura entre dos dels monestirs més emblemàtics i bells de Catalunya: el de Santa Maria de Ripoll, bressol de Catalunya, i la cartoixa d'Escaladei, una joia amagada al mig del Priorat. Estem parlant d'una autèntica 'batalla de la fe'!Com a cada programa, Laia Fontàn i Candela Figueras buscaran els millors arguments i els testimonis més convincents per aconseguir que el seu sigui el monument guanyador del capítol. Totes dues estan disposades a donar-ho tot per decantar la balança a favor del seu monument. Aquesta vegada, la Laia buscarà respostes al mite de Guifré el Pilós i la Candela aprendrà a viure com un autèntic monjo cartoixà de l'època.En aquesta batalla medieval, les ajudaran a convèncer a l'audiència l'actor Lluís Soler, que ha interpretat centenars de vegades el comte Arnau, i la popular cuinera Gessamí Caramés, que podem veure cada setmana al programa 'Cuines' de TV3, que ensenyarà a la Candela una de les receptes més preuades dels monjos cartoixans: el menjar blanc.Roger de Gràcia és el mestre de cerimònies d'una nova batalla singular de monuments on, com sempre, serà l'audiència la que decidirà el guanyador d'aquest duel entre monestirs votant a les xarxes socials del programa, a @BatallaTV3.",
-        "genre": "ALTRES",
+        "start": "2026-11-28T17:58:08+01:00",
+        "stop": "2026-11-28T18:24:06+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Nàpols. Un volcà en pot amagar un altre",
+        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Nàpols, a Itàlia. Entre d'altres coses, l'acompanyarem en la seva visita al Vesuvi, que, en realitat, no és l'autèntic culpable de la destrucció de Pompeia, Stabia i Herculà, veurem les explicacions de vulcanòlegs sobre els núvols roents i visitarem els Camps Flegreus i la Solfatara, per conèixer de prop el fenomen del bradisisme, que l'any 1970 va obligar a l'evacuació i l'abandó de tot un barri de Pozzuoli.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
