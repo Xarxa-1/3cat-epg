@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T03:16:32.234090+00:00",
+  "updated": "2026-11-29T12:19:35.553528+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,59 +43,59 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-11-29T02:02:20+01:00",
-        "stop": "2026-11-29T04:30:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-11-29T08:50:08+01:00",
+        "stop": "2026-11-29T14:30:00+01:00",
+        "title": "Eleccions Generals 2026 29N",
+        "subtitle": "E29N: Les votacions",
+        "description": "",
+        "genre": "ESPECIALS INFORMATIUS",
         "image": ""
       },
       {
-        "start": "2026-11-29T04:30:00+01:00",
-        "stop": "2026-11-29T05:00:00+01:00",
-        "title": "Ritmes a l'aula",
-        "subtitle": "- Guillem MiTchel",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-11-29T14:30:00+01:00",
+        "stop": "2026-11-29T15:49:25+01:00",
+        "title": "Telenotícies migdia",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-11-29T01:00:00+01:00",
-        "stop": "2026-11-29T06:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-11-29T08:50:00+01:00",
+        "stop": "2026-11-29T14:30:00+01:00",
+        "title": "Eleccions Generals 2026 29N",
+        "subtitle": "E29N: Les votacions",
+        "description": "",
+        "genre": "ESPECIALS INFORMATIUS",
+        "image": ""
       },
       {
-        "start": "2026-11-29T06:00:00+01:00",
-        "stop": "2026-11-29T07:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-11-29T14:30:00+01:00",
+        "stop": "2026-11-29T15:30:00+01:00",
+        "title": "Telenotícies migdia",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-11-29T04:13:03+01:00",
-        "stop": "2026-11-29T05:27:28+01:00",
-        "title": "Handbol",
-        "subtitle": "Barça-Nava / Lliga Asobal / J11",
-        "description": "El líder contra el cuer. Els blaugranes han guanyat els 10 partits disputats, i el conjunt segovià només ha sumat 1 i victòria i 1 empat. ",
+        "start": "2026-11-29T12:20:09+01:00",
+        "stop": "2026-11-29T14:32:39+01:00",
+        "title": "Hoquei patins",
+        "subtitle": "Igualada HC-HC Liceo / OK Lliga / J5",
+        "description": "L'Igualada Rigat HC, campió vigent, només ha pogut guanyat 1 partit dels 4 disputats. Els gallecs, finalistes el curs passat, tenen 2 punts més que els de l'Anoia gràcies a 2 victòries.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1758291200775.jpg"
       },
       {
-        "start": "2026-11-29T05:27:28+01:00",
-        "stop": "2026-11-29T06:08:14+01:00",
+        "start": "2026-11-29T14:32:39+01:00",
+        "stop": "2026-11-29T14:53:59+01:00",
         "title": "Sala de Premsa",
-        "subtitle": "Hansi Flick / Prèvia Depor-Barça / J14",
+        "subtitle": "Eder Sarabia / Prèvia Espanyol-Getafe / J14",
         "description": "Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.3cat.cat/multimedia/jpg/7/4/1778665728847.jpg"
@@ -103,42 +103,42 @@
     ],
     "sx3": [
       {
-        "start": "2026-11-29T04:16:20+01:00",
-        "stop": "2026-11-29T04:26:50+01:00",
-        "title": "Pop, la ciutat de paper",
-        "subtitle": "El joc dels contes",
-        "description": "En l'aventura poptàstica d'avui, el Zip i els seus amics jugaran a una cacera del tresor basada en contes! Però el Zip no està segur de saber la solució de les pistes... Aconseguiran el premi de conte?",
+        "start": "2026-11-29T13:08:09+01:00",
+        "stop": "2026-11-29T13:29:56+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "L'odissea dels mussols",
+        "description": "Els germans Kratt, l'Aviva i la Koki tenen un accident amb la càpsula i van a parar a un lloc remot, des d'allà hauran de viure tota una odissea per tornar a casa. Pel camí descobreixen un munt d'espècies de la família dels mussols, amb unes quantes característiques comunes però cada espècie amb les seves singularitats. Això inspira l'Aviva per fer un vestit de poder animal per tornar a casa.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-11-29T04:26:50+01:00",
-        "stop": "2026-11-29T04:38:45+01:00",
-        "title": "La família Teixó-Guineu",
-        "subtitle": "La castanya màgica",
-        "description": "La Trufa troba una pedra molt brillant a la vora del riu. Quan l'ensenya a en Pinxo, ell es queda fascinat i la vol costi el que costi. Al final aconsegueix enredar la seva germana petita i l'hi canvia per una 'castanya màgica', que, segons ell, li concedirà tots els desitjos. Però la Trufa de seguida s'adona que la castanya no en té res, de màgica. ",
+        "start": "2026-11-29T13:29:56+01:00",
+        "stop": "2026-11-29T13:51:27+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Un cursa a la muntanya de la Cabra",
+        "description": "L'equip Kratt explora la zona de les muntanyes Rocoses i coneix un animal molt especial, el mufló. Però descobreixen que la Paisley Paviment també volta per la zona amb un projecte sinistre: asfaltar i urbanitzar la muntanya de la Cabra. Per salvar la muntanya, els Kratt li proposen fer una cursa fins al cim i qui guanyi decidirà el futur de la muntanya. La Paisley, com sempre, farà trampes, i també com sempre, els germans Kratt hauran de buscar el poder d'algun animal.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-11-29T03:11:48+01:00",
-        "stop": "2026-11-29T04:23:22+01:00",
-        "title": "Vintage",
-        "subtitle": "Capítol 7 i 8",
-        "description": "Ep.7 Amics i familiars van a l'hospital per acompanyar la Norma en la seva operació. En Paco, que està molt neguitós, torna a fumar d'amagat i en Genís descobreix pels passadissos del centre sanitari un vell amor amb qui potser podrà oblidar la Pie.Ep.8 El jutge Navarro decideix que en Paco ha de continuar la teràpia. En Paco acata l'ordre i li fa una oferta a la Xusa molt difícil de refusar. Per la seva banda, en Genís intervé en el programa on rep una tràgica notícia. La salut mental d'en Genís trontolla i ja no està disposat a empassar-se certes coses.",
-        "genre": "TELESÈRIE",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1719470065902.jpg"
-      },
-      {
-        "start": "2026-11-29T04:23:22+01:00",
-        "stop": "2026-11-29T05:10:24+01:00",
+        "start": "2026-11-29T13:11:34+01:00",
+        "stop": "2026-11-29T13:59:22+01:00",
         "title": "La Renaixença",
-        "subtitle": "La navalla",
-        "description": "Dediquem el capítol a la navalla, un objecte que poca gent sap diferenciar del ganivet. Però pot ser que la navalla sigui més útil que el ganivet? Qui no té a casa una navalla suïssa o una bona pallaresa per tallar l'embotit o els bolets? Xerrem amb en Xarim Aresté, músic, poeta i filòsof, que puja a l'escenari de 'La Renaixença' per interpretar 'Canta, cadernera', amb l'Arnau Tordera i la Laia Glück. A 'Històries per passejar el gos' portem en Berni fins a la travessa dels Alps d'Anníbal, el 218 aC.",
+        "subtitle": "La paella",
+        "description": "Quina paella és la correcta si cuines amb vitroceràmica? I si tens cuina de foc? I si fas uns ous ferrats o un peix es fa servir la mateixa paella? Teniu una paella destinada únicament a fer truites? Dediquem aquest capítol a la paella. Rebem en David Repullés, cantant del Cirque du Soleil! Va canviar la feina de dissenyador gràfic per viatjar al Canadà en menys de 20 dies. Savi o boig? Sortim a passejar amb la Tempesta, una gossa de Klosterneuburg (Àustria) per la primera defenestració de Praga, el 1419.",
         "genre": "ALTRES",
         "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+      },
+      {
+        "start": "2026-11-29T13:59:22+01:00",
+        "stop": "2026-11-29T14:29:02+01:00",
+        "title": "Quèquicom",
+        "subtitle": "La vida privada de les bèsties",
+        "description": "'Quèquicom' mostrarà imatges de la vida 'privada' dels animals. Amb el títol 'La vida privada de les bèsties', el programa científic del 33 oferirà un reportatge de Sam Vall i Dani Vallvé sobre la manera quotidiana d'actuar de diverses espècies. El naturalista Jaume Sañé ofereix unes imatges espectaculars del tiberi d'uns voltors. Gràcies a una càmera col·locada a l'interior d'un cérvol mort, es veuen aquestes aus necròfagues arrencant amb el seu poderós bec la carn de l'animal mort. 'Quèquicom' explica també com es fa per fotografiar animals i la invenció del velcro, un dels lligams més clars entre natura i tecnologia.Per poder aconseguir unes imatges des del punt de vista de l'animal, Jaume Sañé ha hagut d'estudiar la natura i inventar-se ginys de tota mena. És autor de la majoria de les imatges del programa 'Bèsties' de TV3. Només casa seva ja és un ecoplató ple d'històries. Viu en una masia del segle XIII i allí a la primavera grava la puput quan torna de l'Àfrica i nia sota la teulada. Té gravat el naixement dels polls i 'Quèquicom' té les imatges de com s'ho fa el Jaume per poder gravar dins el niu sense destorbar els animals. La caseta de la piscina l'ha transformat en un 'bloc de pisos' on fan niu diferents espècies d'ocells. Hi fa forats per facilitar la vida de la fauna autòctona.Sañé també ha recuperat l'antiga bassa de la masia. Allí hi viuen un gran nombre d'espècies aquàtiques que hi han arribat, algunes caminant, com la tortuga autòctona d'aigua, o bé enganxades a les potes dels ànecs, com els ous de l'espinós, un peix autòcton molt petit.L'home ha aprofitat el que li dóna la natura per treure'n profit. Amb la simple observació de la ploma d'un ocell i d'una llavor que s'enganxa al pèl dels animals es va inventar el velcro. El presentador Jaume Vilalta explica la història de l'enginyer suís George de Mestral que es va fer milionari amb el velcro, un invent que se li va acudir mentre treia les llavors que hi havia enganxades ",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       }
     ],
     "oca1": [],
