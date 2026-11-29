@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T12:19:35.553528+00:00",
+  "updated": "2026-11-29T20:45:55.689593+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-11-29T08:50:08+01:00",
-        "stop": "2026-11-29T14:30:00+01:00",
+        "start": "2026-11-29T20:53:49+01:00",
+        "stop": "2026-11-29T22:30:00+01:00",
         "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Les votacions",
+        "subtitle": "E29N: Els resultats",
         "description": "",
         "genre": "ESPECIALS INFORMATIUS",
         "image": ""
       },
       {
-        "start": "2026-11-29T14:30:00+01:00",
-        "stop": "2026-11-29T15:49:25+01:00",
-        "title": "Telenotícies migdia",
-        "subtitle": "",
+        "start": "2026-11-29T22:30:00+01:00",
+        "stop": "2026-11-30T00:00:00+01:00",
+        "title": "Eleccions Generals 2026 29N",
+        "subtitle": "E29N: Les reaccions",
         "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "genre": "ESPECIALS INFORMATIUS",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-11-29T08:50:00+01:00",
-        "stop": "2026-11-29T14:30:00+01:00",
+        "start": "2026-11-29T21:00:00+01:00",
+        "stop": "2026-11-29T22:30:00+01:00",
         "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Les votacions",
+        "subtitle": "E29N: Els resultats",
         "description": "",
         "genre": "ESPECIALS INFORMATIUS",
         "image": ""
       },
       {
-        "start": "2026-11-29T14:30:00+01:00",
-        "stop": "2026-11-29T15:30:00+01:00",
-        "title": "Telenotícies migdia",
-        "subtitle": "",
+        "start": "2026-11-29T22:30:00+01:00",
+        "stop": "2026-11-30T01:00:00+01:00",
+        "title": "Eleccions Generals 2026 29N",
+        "subtitle": "E29N: Les reaccions",
         "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "genre": "ESPECIALS INFORMATIUS",
+        "image": ""
       }
     ],
     "esport3": [
       {
-        "start": "2026-11-29T12:20:09+01:00",
-        "stop": "2026-11-29T14:32:39+01:00",
-        "title": "Hoquei patins",
-        "subtitle": "Igualada HC-HC Liceo / OK Lliga / J5",
-        "description": "L'Igualada Rigat HC, campió vigent, només ha pogut guanyat 1 partit dels 4 disputats. Els gallecs, finalistes el curs passat, tenen 2 punts més que els de l'Anoia gràcies a 2 victòries.",
+        "start": "2026-11-29T21:36:09+01:00",
+        "stop": "2026-11-29T22:33:55+01:00",
+        "title": "Futbol",
+        "subtitle": "Reial Múrcia-UE Sant Andreu / Primera Federació / J14",
+        "description": "Els quadribarrats, que tenen 16 punts, visiten un dels conjunts més ben posicionats per disputar el play-off d'ascens. Els murcians sumen 23 punts.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1758291200775.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       },
       {
-        "start": "2026-11-29T14:32:39+01:00",
-        "stop": "2026-11-29T14:53:59+01:00",
-        "title": "Sala de Premsa",
-        "subtitle": "Eder Sarabia / Prèvia Espanyol-Getafe / J14",
-        "description": "Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/4/1778665728847.jpg"
+        "start": "2026-11-29T22:33:55+01:00",
+        "stop": "2026-11-29T23:00:00+01:00",
+        "title": "Espòiler",
+        "subtitle": "",
+        "description": "'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.",
+        "genre": "REPORTATGES",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-11-29T13:08:09+01:00",
-        "stop": "2026-11-29T13:29:56+01:00",
+        "start": "2026-11-29T21:41:11+01:00",
+        "stop": "2026-11-29T22:01:50+01:00",
         "title": "Els germans Kratt",
-        "subtitle": "L'odissea dels mussols",
-        "description": "Els germans Kratt, l'Aviva i la Koki tenen un accident amb la càpsula i van a parar a un lloc remot, des d'allà hauran de viure tota una odissea per tornar a casa. Pel camí descobreixen un munt d'espècies de la família dels mussols, amb unes quantes característiques comunes però cada espècie amb les seves singularitats. Això inspira l'Aviva per fer un vestit de poder animal per tornar a casa.",
+        "subtitle": "El misteri dels pingüins del Pol Nord?",
+        "description": "Els germans Kratt són al pol sud, on aprenen coses dels pingüins i els seus poders. Llavors, reben un missatge de la Nua, que és al pol nord: hi ha trobat tres pingüins. Això, als germans Kratt els estranya i els preocupa, perquè de pingüins només n'hi ha al pol sud i no estan acostumats als depredadors que hi ha al pol nord. L'equip es posa a investigar el misteri i mira de tornar els pingüins cap a casa.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-11-29T13:29:56+01:00",
-        "stop": "2026-11-29T13:51:27+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Un cursa a la muntanya de la Cabra",
-        "description": "L'equip Kratt explora la zona de les muntanyes Rocoses i coneix un animal molt especial, el mufló. Però descobreixen que la Paisley Paviment també volta per la zona amb un projecte sinistre: asfaltar i urbanitzar la muntanya de la Cabra. Per salvar la muntanya, els Kratt li proposen fer una cursa fins al cim i qui guanyi decidirà el futur de la muntanya. La Paisley, com sempre, farà trampes, i també com sempre, els germans Kratt hauran de buscar el poder d'algun animal.",
+        "start": "2026-11-29T22:01:50+01:00",
+        "stop": "2026-11-29T22:12:46+01:00",
+        "title": "Les filles del Dad",
+        "subtitle": "L'ull del puma",
+        "description": "Quan la Roxane observa que el seu pare és incapaç de fer-se respectar peruna parella de joves al parc, decideix que ha de fer el que calgui perquè el seupare recuperi l'autoritat. Però serà una tasca difícil amb algú tan amable com elDad. I quan ja sembla que tota esperança està perduda, el Dad finalmenttraurà les dents per defensar una de les seves filles.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-11-29T13:11:34+01:00",
-        "stop": "2026-11-29T13:59:22+01:00",
-        "title": "La Renaixença",
-        "subtitle": "La paella",
-        "description": "Quina paella és la correcta si cuines amb vitroceràmica? I si tens cuina de foc? I si fas uns ous ferrats o un peix es fa servir la mateixa paella? Teniu una paella destinada únicament a fer truites? Dediquem aquest capítol a la paella. Rebem en David Repullés, cantant del Cirque du Soleil! Va canviar la feina de dissenyador gràfic per viatjar al Canadà en menys de 20 dies. Savi o boig? Sortim a passejar amb la Tempesta, una gossa de Klosterneuburg (Àustria) per la primera defenestració de Praga, el 1419.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-11-29T21:34:07+01:00",
+        "stop": "2026-11-29T22:01:59+01:00",
+        "title": "Quèquicom",
+        "subtitle": "QQC i...L'entrenament",
+        "description": "Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       },
       {
-        "start": "2026-11-29T13:59:22+01:00",
-        "stop": "2026-11-29T14:29:02+01:00",
-        "title": "Quèquicom",
-        "subtitle": "La vida privada de les bèsties",
-        "description": "'Quèquicom' mostrarà imatges de la vida 'privada' dels animals. Amb el títol 'La vida privada de les bèsties', el programa científic del 33 oferirà un reportatge de Sam Vall i Dani Vallvé sobre la manera quotidiana d'actuar de diverses espècies. El naturalista Jaume Sañé ofereix unes imatges espectaculars del tiberi d'uns voltors. Gràcies a una càmera col·locada a l'interior d'un cérvol mort, es veuen aquestes aus necròfagues arrencant amb el seu poderós bec la carn de l'animal mort. 'Quèquicom' explica també com es fa per fotografiar animals i la invenció del velcro, un dels lligams més clars entre natura i tecnologia.Per poder aconseguir unes imatges des del punt de vista de l'animal, Jaume Sañé ha hagut d'estudiar la natura i inventar-se ginys de tota mena. És autor de la majoria de les imatges del programa 'Bèsties' de TV3. Només casa seva ja és un ecoplató ple d'històries. Viu en una masia del segle XIII i allí a la primavera grava la puput quan torna de l'Àfrica i nia sota la teulada. Té gravat el naixement dels polls i 'Quèquicom' té les imatges de com s'ho fa el Jaume per poder gravar dins el niu sense destorbar els animals. La caseta de la piscina l'ha transformat en un 'bloc de pisos' on fan niu diferents espècies d'ocells. Hi fa forats per facilitar la vida de la fauna autòctona.Sañé també ha recuperat l'antiga bassa de la masia. Allí hi viuen un gran nombre d'espècies aquàtiques que hi han arribat, algunes caminant, com la tortuga autòctona d'aigua, o bé enganxades a les potes dels ànecs, com els ous de l'espinós, un peix autòcton molt petit.L'home ha aprofitat el que li dóna la natura per treure'n profit. Amb la simple observació de la ploma d'un ocell i d'una llavor que s'enganxa al pèl dels animals es va inventar el velcro. El presentador Jaume Vilalta explica la història de l'enginyer suís George de Mestral que es va fer milionari amb el velcro, un invent que se li va acudir mentre treia les llavors que hi havia enganxades ",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-11-29T22:01:59+01:00",
+        "stop": "2026-11-29T23:00:21+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Bordeus",
+        "description": "En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
