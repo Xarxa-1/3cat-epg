@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T20:45:55.689593+00:00",
+  "updated": "2026-11-30T02:23:28.689793+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-11-29T20:53:49+01:00",
-        "stop": "2026-11-29T22:30:00+01:00",
-        "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Els resultats",
-        "description": "",
-        "genre": "ESPECIALS INFORMATIUS",
-        "image": ""
+        "start": "2026-11-30T01:14:13+01:00",
+        "stop": "2026-11-30T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-11-29T22:30:00+01:00",
-        "stop": "2026-11-30T00:00:00+01:00",
-        "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Les reaccions",
-        "description": "",
-        "genre": "ESPECIALS INFORMATIUS",
+        "start": "2026-11-30T04:00:00+01:00",
+        "stop": "2026-11-30T05:00:00+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "Biel & Randy",
+        "description": "Biel Ballester i Randy Greer. Dos grans intèrprets, que uneixen forces per acostar-nos al seu univers de música d'arrel i amb cert regust dels anys 50. Aquests dos creadors, defineixen l'estil del seu projecte comú com un blues primitiu i pantanós, barrejat amb el Rockabilly i el country més primari.Acompanyen Biel and Randy, dos dels músics més actius i carismàtics del panorama del Rhythm'n'blues a Catalunya: Anton Jarl, a la bateria, i Ivan Kovacevic, al contrabaix.",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-11-29T21:00:00+01:00",
-        "stop": "2026-11-29T22:30:00+01:00",
-        "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Els resultats",
-        "description": "",
-        "genre": "ESPECIALS INFORMATIUS",
-        "image": ""
+        "start": "2026-11-30T01:00:00+01:00",
+        "stop": "2026-11-30T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-11-29T22:30:00+01:00",
-        "stop": "2026-11-30T01:00:00+01:00",
-        "title": "Eleccions Generals 2026 29N",
-        "subtitle": "E29N: Les reaccions",
-        "description": "",
-        "genre": "ESPECIALS INFORMATIUS",
-        "image": ""
+        "start": "2026-11-30T06:00:00+01:00",
+        "stop": "2026-11-30T08:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-11-29T21:36:09+01:00",
-        "stop": "2026-11-29T22:33:55+01:00",
-        "title": "Futbol",
-        "subtitle": "Reial Múrcia-UE Sant Andreu / Primera Federació / J14",
-        "description": "Els quadribarrats, que tenen 16 punts, visiten un dels conjunts més ben posicionats per disputar el play-off d'ascens. Els murcians sumen 23 punts.",
+        "start": "2026-11-30T02:43:32+01:00",
+        "stop": "2026-11-30T04:04:24+01:00",
+        "title": "Gales esportives",
+        "subtitle": "Gala MotoGP 2026",
+        "description": "Lliurament dels premis del Mundial de motociclisme, després de l'últim gran premi a Xest, amb Marc Márquez com a gran protagonista.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/5/4/1795617769145.jpg"
       },
       {
-        "start": "2026-11-29T22:33:55+01:00",
-        "stop": "2026-11-29T23:00:00+01:00",
-        "title": "Espòiler",
-        "subtitle": "",
-        "description": "'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.",
-        "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"
+        "start": "2026-11-30T04:04:24+01:00",
+        "stop": "2026-11-30T04:59:36+01:00",
+        "title": "Trial",
+        "subtitle": "Trial Indoor de Madrid / Campionat del Món FIM X-Trial 2026",
+        "description": "Primera prova del Campionat del Món. Comença un nou repte per a Toni Bou, el gran dominador històric del trial.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/8/4/1793795680048.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-11-29T21:41:11+01:00",
-        "stop": "2026-11-29T22:01:50+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "El misteri dels pingüins del Pol Nord?",
-        "description": "Els germans Kratt són al pol sud, on aprenen coses dels pingüins i els seus poders. Llavors, reben un missatge de la Nua, que és al pol nord: hi ha trobat tres pingüins. Això, als germans Kratt els estranya i els preocupa, perquè de pingüins només n'hi ha al pol sud i no estan acostumats als depredadors que hi ha al pol nord. L'equip es posa a investigar el misteri i mira de tornar els pingüins cap a casa.",
+        "start": "2026-11-30T03:23:16+01:00",
+        "stop": "2026-11-30T03:33:16+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La llista dels sís",
+        "description": "En l'aventura poptàstica d'avui, és l'aniversari del Plom! Per celebrar-ho, els seus amics li han promès que faran realitat tot el que desitgi durant tot el dia. Però el Plom té unes expectatives una mica altes. Els amics podran fer-li la celebració que vol?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-11-29T22:01:50+01:00",
-        "stop": "2026-11-29T22:12:46+01:00",
-        "title": "Les filles del Dad",
-        "subtitle": "L'ull del puma",
-        "description": "Quan la Roxane observa que el seu pare és incapaç de fer-se respectar peruna parella de joves al parc, decideix que ha de fer el que calgui perquè el seupare recuperi l'autoritat. Però serà una tasca difícil amb algú tan amable com elDad. I quan ja sembla que tota esperança està perduda, el Dad finalmenttraurà les dents per defensar una de les seves filles.",
+        "start": "2026-11-30T03:33:16+01:00",
+        "stop": "2026-11-30T03:43:16+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La ruleta",
+        "description": "En l'aventura poptàstica d'avui, la Mà Amiga ha creat un joc nou espectacular! En Plom i la Mae-Mae estan empatats a punts. Qui guanyarà la partida?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-11-29T21:34:07+01:00",
-        "stop": "2026-11-29T22:01:59+01:00",
-        "title": "Quèquicom",
-        "subtitle": "QQC i...L'entrenament",
-        "description": "Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-11-30T02:57:08+01:00",
+        "stop": "2026-11-30T03:38:20+01:00",
+        "title": "Benvinguts a la família",
+        "subtitle": "L'estafa",
+        "description": "La Teresa torna a casa de la família assegurant que el Manu l'ha deixat plantada a l'altar per quedar-se l'anell. Aquest cop, de debò. Convençuda que passarà per casa a buscar la documentació falsa que amagava en el seu cotxe, demana ajuda a l'Àngela perquè l'ajudin a estafar el Manu i recuperar l'anell d'una vegada per totes. A canvi, els donarà una part del seu valor que, entre altres coses, permetrà a la Victòria i al Raül fugir del país.",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       },
       {
-        "start": "2026-11-29T22:01:59+01:00",
-        "stop": "2026-11-29T23:00:21+01:00",
-        "title": "Els caps de setmana llargs d'en Rick Stein",
-        "subtitle": "Bordeus",
-        "description": "En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-11-30T03:38:20+01:00",
+        "stop": "2026-11-30T04:28:27+01:00",
+        "title": "Benvinguts a la família",
+        "subtitle": "La boda",
+        "description": "La família arriba a un pacte amb la policia. Els perdonaran el que van fer a canvi que ells li entreguin Ramon el Falcó, el Papa, que segueix amagat a l'ambaixada de Krakòzia. La Teresa sap que l'única manera de fer venir el Papa és fingint un casament fals i els candidats perfectes per casar-se sembla que són l'Àlex i el Nil. ",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       }
     ],
