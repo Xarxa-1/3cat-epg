@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T01:46:10.078625+00:00",
+  "updated": "2026-12-01T18:29:31.389859+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-01T00:58:44+01:00",
-        "stop": "2026-12-01T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-01T19:21:19+01:00",
+        "stop": "2026-12-01T20:15:00+01:00",
+        "title": "Atrapa'm si pots",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
+        "image": ""
       },
       {
-        "start": "2026-12-01T04:00:00+01:00",
-        "stop": "2026-12-01T05:00:26+01:00",
-        "title": "Blues a l'estudi",
-        "subtitle": "Bernat Font Trio",
-        "description": "Aquest jove pianista barceloní ha consolidat la seva formació després de la publicació del primer disc. Va rebre el guardó de Millor Nova Proposta de la revista 'Jaç' i no ha parat de tocar per tot l'estat.El repertori d'avui veu dels clàssics i oscil·la entre el blues i el swing. Ivan Kovacevic al contrabaix, Martí Elías a la bateria i el mateix Font al piano: un trio que desprèn una energia càlida i sincera.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-01T20:15:00+01:00",
+        "stop": "2026-12-01T21:00:00+01:00",
+        "title": "Està passant",
+        "subtitle": "",
+        "description": "El Queco i la Natza ens parlen de la reunió entre Feijóo, Mariano Rajoy i José María Aznar. El Marc Buxaderas fa de mediador entre els problemes de l'audiència i l'Ignasi Taltavull ens proposa noves lleis.",
+        "genre": "GAGS. HUMOR",
+        "image": "https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"
       }
     ],
     "324": [
       {
-        "start": "2026-12-01T01:00:00+01:00",
-        "stop": "2026-12-01T06:00:00+01:00",
+        "start": "2026-12-01T18:30:00+01:00",
+        "stop": "2026-12-01T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-01T06:00:00+01:00",
-        "stop": "2026-12-01T08:00:00+01:00",
+        "start": "2026-12-01T20:00:00+01:00",
+        "stop": "2026-12-01T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-01T02:31:45+01:00",
-        "stop": "2026-12-01T03:28:09+01:00",
-        "title": "Trial",
-        "subtitle": "Trial Indoor de Madrid / Campionat del Món FIM X-Trial 2026",
-        "description": "Primera prova del Campionat del Món. Comença un nou repte per a Toni Bou, el gran dominador històric del trial.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/8/4/1793795680048.jpg"
+        "start": "2026-12-01T19:22:14+01:00",
+        "stop": "2026-12-01T19:33:49+01:00",
+        "title": "Zona UFEC",
+        "subtitle": "",
+        "description": "'Zona UFEC' és l'espai que pren el pols a la situació de l'esport català en les diferents disciplines. A través de reportatges i entrevistes, i en col·laboració amb la Unió de Federacions Esportives de Catalunya, cada setmana repassem els èxits i el treball dels esportistes catalans en les competicions de casa nostra i d'arreu del món.",
+        "genre": "REPORTATGES",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/0/1702403805000.jpg"
       },
       {
-        "start": "2026-12-01T03:28:09+01:00",
-        "stop": "2026-12-01T03:43:08+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-01T19:33:49+01:00",
+        "stop": "2026-12-01T20:24:52+01:00",
+        "title": "Handbol",
+        "subtitle": "BM Granollers-Flensburg / EHF European League / J6",
+        "description": "El campió de grup es decideix a la sisena i última jornada a la fase de grups. Per acabar primers, els vallesans haurien de millorar el marcador de 40-31 que van encaixar al precedent de Flensburg. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/7/1729614341772.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-01T02:27:23+01:00",
-        "stop": "2026-12-01T02:48:01+01:00",
+        "start": "2026-12-01T19:27:45+01:00",
+        "stop": "2026-12-01T19:49:40+01:00",
         "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "L'Impostor",
-        "description": "Davant de l'atònita mirada dels visitants del Louvre, el Gat Negre roba la Gioconda, cosa que el converteix en el principal sospitós del robatori, però Ladybug convençuda que el seu amic no és un lladre, buscarà la manera de demostrar la seva innocència. ",
+        "subtitle": "Reunió",
+        "description": "Mentre visita el museu del Louvre, la Marinette fa un doble descobriment. Primer, s'adona que la seva amiga Alix, a qui va confiar el prodigi del conill, ha descobert una manera de comunicar-se amb els seus éssers estimats sense tornar al present. Segon, la Marinette s'assabenta que ella també pot fer servir el seu kwagatama per comunicar-se amb els records dels antics guardians dels prodigis. Potser això l'ajudarà a salvar-se de la trampa que li ha parat el Monarca?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-01T02:48:01+01:00",
-        "stop": "2026-12-01T03:08:39+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Chronogirl",
-        "description": "És l'aniversari de l'Alix i el seu pare li regala un rellotge molt valuós. Durant una cursa contra el Kim, el deixa a l'Alya perquè l'hi guardi. Però el rellotge acaba per terra i es trenca, cosa que disgusta l'Alix. L'Esfinx aprofita per akumatitzar-la i pugui retrocedir en el temps per recuperar el rellotge abans no es trenqui.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-01T19:49:40+01:00",
+        "stop": "2026-12-01T20:00:00+01:00",
+        "title": "Betapodcast",
+        "subtitle": "Ens envaeix l'esperit nadalenc",
+        "description": "Estem molt emocionats perquè ja ha arribat Nadal. Però tenim un petit problema: el Jan no el vol celebrar. El Grau ens ensenya a fer una corona de Nadal i juguem a decorar l'arbre amb els ulls tancats. Qui ho farà millor?",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-01T02:19:03+01:00",
-        "stop": "2026-12-01T02:47:57+01:00",
-        "title": "Jo mai mai",
-        "subtitle": "Confusió",
-        "description": "Els preparatius del casament avancen i la Mai se sent cada cop més acorralada. En canvi, l'Eva veu en la celebració de la seva filla a Les Guilles com el cas pràctic perfecte pel treball final del màster. Dins del grup, la Judit i la Laura viuen una història d'amor de pel·lícula i en Karim, mirant d'enlluernar la Martina, amb qui ha connectat des del principi, s'escapa de la casa i el seu germà és a punt d'enganxar-lo. Però la Martina sembla no estar per relacions i el rebutja ja que encara no se sent preparada per tornar a estimar després de la ruptura amb en Guim.",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-01T18:42:32+01:00",
+        "stop": "2026-12-01T19:41:35+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Cadis",
+        "description": "En Rick Stein aquesta vegada viatja a la ciutat andalusa de Cadis, on quedarà captivat per la llum i resseguirà el seu passat, recordant la petjada dels fenicis o la fascinant batalla de Trafalagar. I s'emocionarà amb la passió que transmet el flamenc. Tastarà, entre altres plats, peixet fregit, seitons, calamarsons o l'exquisida 'tortillita de camarones' (coca fregida de gambetes), sense oblidar el xerès. I cuinarà orada a la 'roteña', arròs verd i ous a la flamenca.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-01T02:47:57+01:00",
-        "stop": "2026-12-01T03:20:04+01:00",
-        "title": "Jo mai mai",
-        "subtitle": "Angoixa",
-        "description": "La Su arriba a Les Guilles perquè el casament és cada cop més a prop i vol que tot surti perfecte. La Mai, però, se sent cada cop més ofegada, i la Su no pot evitar sentir-se gelosa d'en Manu, amb qui la Mai té molt bona connexió. El Billy organitza una nit de terror per al grup i, entre fantasmes i persecucions, es fa evident la incomoditat entre en Karim i la Martina i també l'amor apassionat entre la Judit i la Laura. Ara bé, el veritable ensurt de la nit se l'endú el Billy, que descobreix que ser monitor dels grans no és tan fàcil com ell pensava.",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-01T19:41:35+01:00",
+        "stop": "2026-12-01T20:07:33+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Nàpols. Un volcà en pot amagar un altre",
+        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Nàpols, a Itàlia. Entre d'altres coses, l'acompanyarem en la seva visita al Vesuvi, que, en realitat, no és l'autèntic culpable de la destrucció de Pompeia, Stabia i Herculà, veurem les explicacions de vulcanòlegs sobre els núvols roents i visitarem els Camps Flegreus i la Solfatara, per conèixer de prop el fenomen del bradisisme, que l'any 1970 va obligar a l'evacuació i l'abandó de tot un barri de Pozzuoli.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
