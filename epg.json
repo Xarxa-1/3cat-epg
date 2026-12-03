@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T15:15:16.624712+00:00",
+  "updated": "2026-12-03T17:23:32.201700+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-02T16:04:17+01:00",
-        "stop": "2026-12-02T16:47:10+01:00",
-        "title": "Com si fos ahir",
+        "start": "2026-12-03T17:33:09+01:00",
+        "stop": "2026-12-03T18:57:00+01:00",
+        "title": "La Selva",
         "subtitle": "",
-        "description": "La Noe posa a prova l'Empar amb un dinar inesperat, mentre ella es planteja deixar la consultoria. La Marta se sent desplaçada pel seu germà, que insisteix a reunir-la amb l'Alfred. Un encàrrec de pastisseria fa sospitar a la Itziar que la Cloe vol recuperar la Foix.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "description": "Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.",
+        "genre": "MAGAZINE",
+        "image": "https://img.3cat.cat/multimedia/jpg/6/3/1725871608136.jpg"
       },
       {
-        "start": "2026-12-02T16:43:06+01:00",
-        "stop": "2026-12-02T17:23:35+01:00",
-        "title": "La Riera",
-        "subtitle": "L'Albert ha de plantejar-se fer marxa enrere",
-        "description": "L'Albert entén perfectament què està fent en Claudi amb en Joan i ha de decidir si es doblega a la voluntat dels socis. També el mossèn ha de triar entre la Mercè i el sacerdoci. A la cuina, una Nora desesperada està a punt de tirar la tovallola. I l'Estel i l'Arnau consideren la possibilitat de plantar-se davant d'en Guillem i companyia, peti qui peti.",
-        "genre": "TELENOVEL·LA",
-        "image": ""
+        "start": "2026-12-03T18:57:00+01:00",
+        "stop": "2026-12-03T19:47:00+01:00",
+        "title": "Medalles d'or de la Generalitat",
+        "subtitle": "Medalla d'Or de la Generalitat",
+        "description": "Acte de lliurament de la Medalla d'Or, la màxima distinció de la Generalitat, a Isidre Fainé, president de la Fundació La Caixa. En directe des del Palau de Pedralbes.",
+        "genre": "ESPECIALS INFORMATIUS",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/1/1788880278013.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-02T16:00:00+01:00",
-        "stop": "2026-12-02T17:00:00+01:00",
+        "start": "2026-12-03T17:00:00+01:00",
+        "stop": "2026-12-03T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-02T17:00:00+01:00",
-        "stop": "2026-12-02T18:30:00+01:00",
+        "start": "2026-12-03T18:30:00+01:00",
+        "stop": "2026-12-03T19:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,76 +83,76 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-02T16:03:34+01:00",
-        "stop": "2026-12-02T17:04:25+01:00",
-        "title": "Els caps de setmana llargs d'en Rick Stein",
-        "subtitle": "Lisboa",
-        "description": "En Rick Stein visita Lisboa, a la riba del Tajo, una ciutat ideal per tastar un marisc extraordinari o el famós 'pastéis de Belém', qui sap si el millor pastisset de crema del món. S'endinsarà en el llegat històric lisboeta, les seves festes populars o el modern Mercado da Ribeira, i vibrarà amb la malenconia del 'fado'. Finalment, ens farà un plat de mar i muntanya -porc i cloïsses 'à alentejana'-; també un pastís deliciós d'ametlla amb caramel de sucre i mantega, i bunyols de bacallà amb coriandre.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-03T19:00:00+01:00",
+        "stop": "2026-12-03T20:30:52+01:00",
+        "title": "Tot Costa",
+        "subtitle": "Lamine, KO",
+        "description": "Nova baixa al Barça. Lamine té una petita lesió. En donem tots els detalls amb Laia Tudel i Ramon Salmurri, i ho analitzem amb Santi Giménez, Mireia Ruiz i Jordi Grau. També revivim el partit del Barça contra l'Atlètic de Madrid. I anem a Madrid amb 'El boig de la Castellana', David Sánchez.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
       },
       {
-        "start": "2026-12-02T17:04:25+01:00",
-        "stop": "2026-12-02T17:16:46+01:00",
-        "title": "Thalassa curts",
-        "subtitle": "Un mar sense arrossegadors",
-        "description": "",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-03T19:00:11+01:00",
+        "stop": "2026-12-03T19:00:22+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel FIP Tarragona / 5è vuitens de final masculí",
+        "description": "Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-02T16:11:53+01:00",
-        "stop": "2026-12-02T16:18:48+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "Aplicacions mòbils",
-        "description": "Els lèmmings proven, una per una, totes les aplicacions de la tauleta del guardabosc. Mentrestant, en Grizzy, afamat, regira els armaris de la cuina i comprova que estan buits. Però, quan s'adona que a la tauleta hi ha una aplicació GPS que pot indicar l'itinerari fins a la botiga de crema de xocolata amb avellanes més pròxima, en Grizzy triga poc a requisar-la als lèmmings sense contemplacions. La cosa, però, no queda aquí!",
+        "start": "2026-12-03T18:08:17+01:00",
+        "stop": "2026-12-03T18:30:02+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "Rescats extrems: La Patrulla salva un observatori que s’escapa",
+        "description": "La Patrulla Peluda construeix un observatori per veure un cometa que ha de passar, però un cop fet, l'observatori s'escapa.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-02T16:18:48+01:00",
-        "stop": "2026-12-02T16:25:18+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "L'os del costat",
-        "description": "Tot perseguint-se carretera avall, en Grizzy i els lèmmings descobreixen una estranya porta dimensional que comunica amb un món paral·lel. A l'altra banda, tot és aparentment igual: el mateix paisatge, la mateixa cabana del guardabosc. Aquí, però, la cabana és, de fet, un museu de la crema de xocolata amb avellanes dirigit per... un altre Grizzy i uns altres lèmmings, idèntics a ells però amb unes personalitats ben diferents.",
+        "start": "2026-12-03T18:30:02+01:00",
+        "stop": "2026-12-03T18:40:35+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "La Patrulla salva la festa d’aniversari de l’Ace",
+        "description": "En Rocky i els altres cadells arreglen un cotxe antic per regalar-l'hi a l'Ace pel seu aniversari.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-02T16:05:54+01:00",
-        "stop": "2026-12-02T16:36:31+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Abelles: Un negoci a mitges en perill",
-        "description": "Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": ""
+        "start": "2026-12-03T18:11:05+01:00",
+        "stop": "2026-12-03T19:16:00+01:00",
+        "title": "Viatjar a Mart. Salvar la Terra",
+        "subtitle": "Viatjar a Mart. Salvar la Terra",
+        "description": "Tres missions internacionals no tripulades són a Mart. Aquesta dècada hi podria arribar el primer ésser humà. Científics d'arreu del món treballen per fer realitat el somni d'arribar al planeta vermell i establir-hi una petita colònia humana. Qui podrà viatjar a Mart? Serà molt car? Seran autosuficients els marcians? L'objectiu no és que Mart sigui un pla B per substituir una Terra desolada pel canvi climàtic, sinó fer compatibles els esforços tecnològics i econòmics necessaris per explorar aquest planeta i salvar la Terra.",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/5/1623752144652.jpg"
       },
       {
-        "start": "2026-12-02T16:36:31+01:00",
-        "stop": "2026-12-02T17:08:01+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Que diuen els ocells",
-        "description": "Els ocells xiulen, refilen, xerrotegen, escatainen, cloquegen, claquen, garrulen, parrupen, escotxeguen, esgaripen o ululen. Però què diuen? Paraules d'amor. I aquestes paraules sedueixen tant les femelles com els jurats dels concursos de cant. El baríton Ramon Gener, d''Òpera en texans', assisteix al plató de 'Quèquicom' i compara amb Jaume Vilalta els ocells cantaires amb els cantants d'òpera. El reporter Pere Renom captura guatlles amb l'especialista Francesc Sardà per estudiar-ne la migració i alimenta polls de falcó amb el falconer Alfons Arisó. Els cants s'adapten a les característiques físiques del medi on viuen els ocells. L'especialista en sons de la natura Eloïsa Matheu enregistra diferents cants i n'explica l'origen i la forma, i el biòleg britànic Robert Lachlan explica la relació entre els cants i la capacitat reproductiva. Tot i que els humans no cantem com els ocells, ens hi podem comunicar. Tradicionalment ho hem fet per caçar-los, ara els capturem per estudiar-los o per criar-los en captivitat. El canaricultor Gabriel de la Paz explica com es crien i seleccionen per als concursos.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-03T19:16:00+01:00",
+        "stop": "2026-12-03T19:42:10+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Les illes Canàries. Els prodigis de l'enginy",
+        "description": "A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
-    "oca1": [
+    "oca1": [],
+    "oca2": [
       {
-        "start": "2026-12-02T16:00:00+01:00",
-        "stop": "2026-12-02T20:19:55+01:00",
-        "title": "Ple del Parlament",
-        "subtitle": "",
-        "description": "",
-        "genre": "RETRANSMISSIONS ACTUALITAT",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/2/1723033059522.jpg"
+        "start": "2026-12-03T18:21:21+01:00",
+        "stop": "2026-12-03T20:49:55+01:00",
+        "title": "E3D",
+        "subtitle": "- Pàdel FIP Tarragona / 7è vuitens de final femení",
+        "description": "El Palau d'Esports Catalunya de l'Anella Mediterrània acull les CUPRA FIP Finals Tarragona 2026 amb la participació de les parelles de l'elit del pàdel mundial.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
       }
     ],
-    "oca2": [],
     "oca3": [],
     "oca4": []
   }
