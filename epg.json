@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T17:23:32.201700+00:00",
+  "updated": "2026-12-04T09:13:44.554494+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-03T17:33:09+01:00",
-        "stop": "2026-12-03T18:57:00+01:00",
-        "title": "La Selva",
+        "start": "2026-12-04T08:00:05+01:00",
+        "stop": "2026-12-04T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.",
-        "genre": "MAGAZINE",
-        "image": "https://img.3cat.cat/multimedia/jpg/6/3/1725871608136.jpg"
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-03T18:57:00+01:00",
-        "stop": "2026-12-03T19:47:00+01:00",
-        "title": "Medalles d'or de la Generalitat",
-        "subtitle": "Medalla d'Or de la Generalitat",
-        "description": "Acte de lliurament de la Medalla d'Or, la màxima distinció de la Generalitat, a Isidre Fainé, president de la Fundació La Caixa. En directe des del Palau de Pedralbes.",
-        "genre": "ESPECIALS INFORMATIUS",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/1/1788880278013.jpg"
+        "start": "2026-12-04T10:30:00+01:00",
+        "stop": "2026-12-04T13:55:00+01:00",
+        "title": "Tot es mou",
+        "subtitle": "",
+        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
+        "genre": "MAGAZINE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-03T17:00:00+01:00",
-        "stop": "2026-12-03T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-04T08:00:00+01:00",
+        "stop": "2026-12-04T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-03T18:30:00+01:00",
-        "stop": "2026-12-03T19:00:00+01:00",
+        "start": "2026-12-04T10:30:00+01:00",
+        "stop": "2026-12-04T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,76 +83,66 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-03T19:00:00+01:00",
-        "stop": "2026-12-03T20:30:52+01:00",
-        "title": "Tot Costa",
-        "subtitle": "Lamine, KO",
-        "description": "Nova baixa al Barça. Lamine té una petita lesió. En donem tots els detalls amb Laia Tudel i Ramon Salmurri, i ho analitzem amb Santi Giménez, Mireia Ruiz i Jordi Grau. També revivim el partit del Barça contra l'Atlètic de Madrid. I anem a Madrid amb 'El boig de la Castellana', David Sánchez.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+        "start": "2026-12-04T09:58:39+01:00",
+        "stop": "2026-12-04T10:50:55+01:00",
+        "title": "Experiència Catalana",
+        "subtitle": "Resum",
+        "description": "Diem adeu a la segona temporada amb un resum dels millors moments d'aquest viatge per Catalunya, tant davant com darrere les càmeres.",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-03T19:00:11+01:00",
-        "stop": "2026-12-03T19:00:22+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel FIP Tarragona / 5è vuitens de final masculí",
-        "description": "Les CUPRA FIP Finals de Tarragona són l'última prova del Tour 2026 que organitza la Federació Internacional de Pàdel.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
+        "start": "2026-12-04T10:50:55+01:00",
+        "stop": "2026-12-04T11:25:38+01:00",
+        "title": "GR Pirineus",
+        "subtitle": "Viatge al centre de la nostra terra",
+        "description": "Avui la ruta ens portarà des del Solsonès fins al Bages.El punt de sortida el marcarem al centre geogràfic de Catalunya, el santuari de Pinós. I des d'aquí anirem fins a Ardèvol, on se celebra cada any una de les tradicions nadalenques més conegudes de la zona: el pessebre vivent... A veure si endevineu quin paper li tocarà fer al Marc... L'endemà, ben d'hora, ben d'hora, ben d'hora, començarem a Su, fent un bon esmorzar i anirem primer al Miracle i després a Freixenet per conèixer com s'estudia en una escola rural. Seguirem per Cardona, la ciutat de la sal, on aprendrem a treballar-la des d'un punt de vista molt artístic. I, finalment, arribarem al nostre últim destí, Valls de Torroella, on farem cervesa artesana. En total, uns 50 quilòmetres repartits en dues jornades, fets a peu i en cotxe. Passejant-nos per la frontera que forma l'imponent Prepirineu! ",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/8/1736612891089.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-03T18:08:17+01:00",
-        "stop": "2026-12-03T18:30:02+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "Rescats extrems: La Patrulla salva un observatori que s’escapa",
-        "description": "La Patrulla Peluda construeix un observatori per veure un cometa que ha de passar, però un cop fet, l'observatori s'escapa.",
+        "start": "2026-12-04T09:54:41+01:00",
+        "stop": "2026-12-04T10:18:20+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i la rateta que escombrava l'escaleta",
+        "description": "L'Avorrida envia les Bessones a una ciutat dominada per les màquines, on no es pot fer res, ni música. Allà, les nenes coneixen la Rateta, que és cantant d'un grup, i que vol fer un concert de rock per retornar l'alegria a la ciutat.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-03T18:30:02+01:00",
-        "stop": "2026-12-03T18:40:35+01:00",
+        "start": "2026-12-04T10:18:20+01:00",
+        "stop": "2026-12-04T10:29:32+01:00",
         "title": "La Patrulla Peluda",
-        "subtitle": "La Patrulla salva la festa d’aniversari de l’Ace",
-        "description": "En Rocky i els altres cadells arreglen un cotxe antic per regalar-l'hi a l'Ace pel seu aniversari.",
+        "subtitle": "La Patrulla salva l'Apollo",
+        "description": "Els cadells es passen tot el dia mirant una marató d'episodis del supercadell Apollo. Quan s'adorm tothom menys en Rubble, l'Apollo cau a la teranyina del seu pitjor enemic, el Rei Aranya.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-03T18:11:05+01:00",
-        "stop": "2026-12-03T19:16:00+01:00",
-        "title": "Viatjar a Mart. Salvar la Terra",
-        "subtitle": "Viatjar a Mart. Salvar la Terra",
-        "description": "Tres missions internacionals no tripulades són a Mart. Aquesta dècada hi podria arribar el primer ésser humà. Científics d'arreu del món treballen per fer realitat el somni d'arribar al planeta vermell i establir-hi una petita colònia humana. Qui podrà viatjar a Mart? Serà molt car? Seran autosuficients els marcians? L'objectiu no és que Mart sigui un pla B per substituir una Terra desolada pel canvi climàtic, sinó fer compatibles els esforços tecnològics i econòmics necessaris per explorar aquest planeta i salvar la Terra.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/2/5/1623752144652.jpg"
+        "start": "2026-12-04T09:51:42+01:00",
+        "stop": "2026-12-04T10:39:11+01:00",
+        "title": "This Is Art",
+        "subtitle": "Vanitat",
+        "description": "La vanitat forma part de la naturalesa humana, però també és intrínsec a l'esperit artístic.En el capítol d'avui, farem un recorregut per diferents formes de vanitat humana i artística. Parlarem d'això amb el doctor Manuel Antón, crític d'art, al Museu del Prado, a partir d'alguns retrats de monarques que van intentar aconseguir diferents objectius amb els seus posats. També amb Sarai López, campiona d'Espanya de Bodybuilding, una especialitat esportiva que ens evoca a les magnífiques escultures que al llarg de la història han representat els més vanitosos. A més, viatjarem al Palau de Versalles, construït per Lluís XIV, per comprovar que és un dels exemples més evidents de vanitat en la història de la humanitat. Recorrerem també l'arquitectura vanitosa de la Barcelona modernista, entrevistarem l'escultor Jaume Plensa i gaudirem de la càlida veu de la soprano Desirée Rancatore. I tot això per reflexionar sobre si l'art, enfront de la mort, ens converteix realment en immortals.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-03T19:16:00+01:00",
-        "stop": "2026-12-03T19:42:10+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Les illes Canàries. Els prodigis de l'enginy",
-        "description": "A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-04T10:39:11+01:00",
+        "stop": "2026-12-04T11:06:04+01:00",
+        "title": "Òpera en texans",
+        "subtitle": "Turandot",
+        "description": "25 minuts de programa gravats íntegrament a Milà, un dels epicentres mundials de l'òpera. Visitarem la Scala, viurem la passió per l'òpera dels milanesos i coneixerem el darrer èxit de Puccini, un conte de fades ambientat a l'antiga Xina que Puccini transforma en una òpera inoblidable i que conté l'ària més famosa de la història: 'Nessun dorma'. Que ningú dormi. 'Turandot', de Giacomo Puccini (1926).",
+        "genre": "ÒPERA",
         "image": ""
       }
     ],
     "oca1": [],
-    "oca2": [
-      {
-        "start": "2026-12-03T18:21:21+01:00",
-        "stop": "2026-12-03T20:49:55+01:00",
-        "title": "E3D",
-        "subtitle": "- Pàdel FIP Tarragona / 7è vuitens de final femení",
-        "description": "El Palau d'Esports Catalunya de l'Anella Mediterrània acull les CUPRA FIP Finals Tarragona 2026 amb la participació de les parelles de l'elit del pàdel mundial.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
-      }
-    ],
+    "oca2": [],
     "oca3": [],
     "oca4": []
   }
