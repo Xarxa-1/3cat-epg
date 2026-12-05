@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T08:43:26.710217+00:00",
+  "updated": "2026-12-05T17:30:57.082606+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-05T07:00:00+01:00",
-        "stop": "2026-12-05T10:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-05T18:23:53+01:00",
+        "stop": "2026-12-05T19:18:11+01:00",
+        "title": "Sota terra",
+        "subtitle": "Dinosaures als Pirineus",
+        "description": "Com es van extingir els dinosaures fa 65 milions d'anys?El Prepirineu lleidatà és ric en restes de dinosaures El jaciment d'Isona i Conca Dellà és un jaciment de referència a Europa. Buscarem nius de dinosaures, ous, petjades i ossos fossilitzats. I tot, per intentar descobrir proves de com es van extingir. A més de saber com eren els dinosaures que van viure a Catalunya, com s'alimentaven, com es reproduïen... i com era el nostre territori en el moment de l'extinció... Per això treballem en tres nivells geològics diferents que abasten els darrers cinc milions d'anys abans de l'extinció, l'objectiu és comprovar la diversitat d'espècies fins al darrer moment de la seva existència.En els tres dies d'excavació en terres lleidatanes, a més de descobrir petjades i ous, localitzem i excavem el que seran les restes òssies més importants que s'han trobat mai a Catalunya.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-05T10:00:00+01:00",
-        "stop": "2026-12-05T11:56:34+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-05T19:18:11+01:00",
+        "stop": "2026-12-05T19:52:23+01:00",
+        "title": "33 Revolucions",
+        "subtitle": "Las Migas",
+        "description": "Si col·loquéssim Las Migas en un mirador, veuríem Catalunya, Sevilla, Alemanya i França. Diferents llocs de procedència per a quatre artistes que s'han trobat en un espai comú i amb un mateix repte: convertir la seva aproximació al flamenc en una suma lliure i creativa d'unes personalitats ben diferents, però molt complementàries.A la música de Las Migas no hi ha ni una mirada única, hi ha quatre mirades. I és en aquest treball en equip on sobresurt la singularitat de la seva proposta.",
+        "genre": "ALTRES",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-05T07:00:00+01:00",
-        "stop": "2026-12-05T10:00:00+01:00",
+        "start": "2026-12-05T18:30:00+01:00",
+        "stop": "2026-12-05T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-05T10:00:00+01:00",
-        "stop": "2026-12-05T12:00:00+01:00",
+        "start": "2026-12-05T20:00:00+01:00",
+        "stop": "2026-12-05T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,66 +83,76 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-05T09:17:14+01:00",
-        "stop": "2026-12-05T10:29:20+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Barça-Olmissum / Champions League / Vuitens tornada",
-        "description": "Els blaugranes han de confirmar la classificació per als quarts de final, després de l'1 a 5 que van aconseguir a l'anada.",
+        "start": "2026-12-05T17:56:00+01:00",
+        "stop": "2026-12-05T18:41:11+01:00",
+        "title": "Handbol",
+        "subtitle": "Barça-Atlètic Valladolid / Lliga Asobal / J12",
+        "description": "Els blaugranes, líders amb 11 victòries en 11 partits, reben la visita del 3r classificat al Palau Blaugrana.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/8/3/1793099713438.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"
       },
       {
-        "start": "2026-12-05T10:29:20+01:00",
-        "stop": "2026-12-05T12:01:00+01:00",
-        "title": "Onze",
-        "subtitle": "Prèvia del Barça-Celta; resum de l'Alabès-Espanyol, Delmàs, Fàbregas i Nin",
-        "description": "Fem tertúlia amb Anaïs Martí, Carme Lluveras, Albert Rogé i Juvenal Edjogo. Analitzem la prèvia del Barça-Celta de dissabte i repassem els partits que el Barça haurà d'afrontar sense Lamine Yamal. Jordi Gil ens porta el resum de l'Alabès-Espanyol. Àlex Delmàs ens porta la clau del Barça-Celta, Joan Fàbregas ens parla de José Maria Sánchez Martínez i acabem amb Les Golfes d'Òscar Nin.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-05T18:41:11+01:00",
+        "stop": "2026-12-05T18:49:27+01:00",
+        "title": "Esport Club Cap de Setmana",
+        "subtitle": "Esport Club",
+        "description": "Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-05T09:34:09+01:00",
-        "stop": "2026-12-05T10:18:55+01:00",
-        "title": "La Patrulla Peluda: La Superpatrulla",
-        "subtitle": "La Patrulla Peluda: La Superpatrulla",
-        "description": "Un meteorit que cau a Badia Aventures dona superpoders a qui el toca, i la Patrulla Peluda haurà d'evitar que l'alcalde Humdinger i el seu nebot se n'aprofitin per fer-ne de les seves.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "start": "2026-12-05T18:24:40+01:00",
+        "stop": "2026-12-05T18:31:20+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "Posa't en forma amb en Shaun",
+        "description": "La Shirley, l'ovella, cada dia està més grassoneta. Ella és golafre de mena i, és clar, tant menjar i sense bellugar-se en tot el dia, aviat no podrà ni seguir el ramat. Potser hauria de mirar d'aprimar-se una mica. I en Shaun té la solució! Toca fer molt exercici per posar-se en forma. Vinga, que comencen les classes...",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-05T10:18:55+01:00",
-        "stop": "2026-12-05T10:30:55+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "La Patrulla salva un extraterrestre",
-        "description": "Una nau extraterrestre ha fet un aterratge forçós a prop de la granja de la Yumi! La Patrulla Peluda ajudarà el petit extraterrestre que la portava a tornar a casa seva.",
+        "start": "2026-12-05T18:31:20+01:00",
+        "stop": "2026-12-05T18:37:20+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "Fora abelles!",
+        "description": "Els xais, enmig del camp on pasturen, acaben de descobrir un objecte que fa una mena de zum zum molt misteriós. Què deu ser? Algú ha d'anar a investigar-ho. Qui serà el més atrevit? En Shaun, és clar, com sempre. S'endurà un ensurt quan vegi que és ple d'abelles! Avui els la faran passar magres, a les nostres amigues!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-05T09:01:56+01:00",
-        "stop": "2026-12-05T09:48:57+01:00",
-        "title": "La Renaixença",
-        "subtitle": "La clau",
-        "description": "Hi ha una associació o un sindicat d'afectats per haver-se gastat més de 50?&euro; en serrallers per deixar-se les claus a dins de casa? També hi ha la versió prèmium: els que es deixen la clau posada per dins. Avui dediquem el capítol a la clau. Parlem amb la Maria Jesús Puerta, enginyera de mines i guanyadora d'un concurs de la NASA. El premi era d'un milió de dòlars. Què en deu haver fet? I sortim a passejar en Nus per l'expedició del vaixell Endurance, el 1914, al port de Londres. ",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-05T18:04:49+01:00",
+        "stop": "2026-12-05T18:30:35+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "- L'Unzen. Homes contra un gegant",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-05T09:48:57+01:00",
-        "stop": "2026-12-05T10:38:41+01:00",
-        "title": "Estàs igual!",
-        "subtitle": "Generació Son Goku",
-        "description": "L'any 1999, un grup d'alumnes de les Germanes Dominiques de Monistrol de Montserrat es van fer una foto amb el Juli Castellón, el seu tutor i una de les persones que més els va marcar de l'escola. L'Anna Bagués, una de les que surt a la foto, ha pensat que ara que tots fan 30 anys és un bon moment per retrobar-se, saber com els ha anat la vida durant aquests 18 anys, saber quins plans de futur tenen i, evidentment, repetir aquella foto que, per ells, simbolitza una època irrepetible.",
-        "genre": "ALTRES",
+        "start": "2026-12-05T18:30:35+01:00",
+        "stop": "2026-12-05T18:56:25+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "- Mayotte. El naixement d'un gegant submarí",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "oca1": [],
-    "oca2": [],
+    "oca2": [
+      {
+        "start": "2026-12-05T18:01:31+01:00",
+        "stop": "2026-12-05T20:11:26+01:00",
+        "title": "E3D",
+        "subtitle": "- Pàdel FIP Tarragona / 2a semifinal masculina",
+        "description": "El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
+      }
+    ],
     "oca3": [],
     "oca4": []
   }
