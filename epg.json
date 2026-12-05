@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T17:30:57.082606+00:00",
+  "updated": "2026-12-05T23:27:45.296274+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-05T18:23:53+01:00",
-        "stop": "2026-12-05T19:18:11+01:00",
-        "title": "Sota terra",
-        "subtitle": "Dinosaures als Pirineus",
-        "description": "Com es van extingir els dinosaures fa 65 milions d'anys?El Prepirineu lleidatà és ric en restes de dinosaures El jaciment d'Isona i Conca Dellà és un jaciment de referència a Europa. Buscarem nius de dinosaures, ous, petjades i ossos fossilitzats. I tot, per intentar descobrir proves de com es van extingir. A més de saber com eren els dinosaures que van viure a Catalunya, com s'alimentaven, com es reproduïen... i com era el nostre territori en el moment de l'extinció... Per això treballem en tres nivells geològics diferents que abasten els darrers cinc milions d'anys abans de l'extinció, l'objectiu és comprovar la diversitat d'espècies fins al darrer moment de la seva existència.En els tres dies d'excavació en terres lleidatanes, a més de descobrir petjades i ous, localitzem i excavem el que seran les restes òssies més importants que s'han trobat mai a Catalunya.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-06T00:13:22+01:00",
+        "stop": "2026-12-06T00:34:20+01:00",
+        "title": "Marcians",
+        "subtitle": "- Rejovenir uns joves: La Ludwig Band",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-05T19:18:11+01:00",
-        "stop": "2026-12-05T19:52:23+01:00",
-        "title": "33 Revolucions",
-        "subtitle": "Las Migas",
-        "description": "Si col·loquéssim Las Migas en un mirador, veuríem Catalunya, Sevilla, Alemanya i França. Diferents llocs de procedència per a quatre artistes que s'han trobat en un espai comú i amb un mateix repte: convertir la seva aproximació al flamenc en una suma lliure i creativa d'unes personalitats ben diferents, però molt complementàries.A la música de Las Migas no hi ha ni una mirada única, hi ha quatre mirades. I és en aquest treball en equip on sobresurt la singularitat de la seva proposta.",
-        "genre": "ALTRES",
+        "start": "2026-12-06T00:31:51+01:00",
+        "stop": "2026-12-06T02:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-05T18:30:00+01:00",
-        "stop": "2026-12-05T20:00:00+01:00",
+        "start": "2026-12-05T23:00:00+01:00",
+        "stop": "2026-12-06T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-05T20:00:00+01:00",
-        "stop": "2026-12-05T21:00:00+01:00",
+        "start": "2026-12-06T00:30:00+01:00",
+        "stop": "2026-12-06T01:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,76 +83,66 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-05T17:56:00+01:00",
-        "stop": "2026-12-05T18:41:11+01:00",
-        "title": "Handbol",
-        "subtitle": "Barça-Atlètic Valladolid / Lliga Asobal / J12",
-        "description": "Els blaugranes, líders amb 11 victòries en 11 partits, reben la visita del 3r classificat al Palau Blaugrana.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"
+        "start": "2026-12-05T23:03:23+01:00",
+        "stop": "2026-12-06T00:40:16+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Post Barça-Celta / J15",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       },
       {
-        "start": "2026-12-05T18:41:11+01:00",
-        "stop": "2026-12-05T18:49:27+01:00",
-        "title": "Esport Club Cap de Setmana",
-        "subtitle": "Esport Club",
-        "description": "Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.",
+        "start": "2026-12-06T00:40:16+01:00",
+        "stop": "2026-12-06T00:58:56+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-05T18:24:40+01:00",
-        "stop": "2026-12-05T18:31:20+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "Posa't en forma amb en Shaun",
-        "description": "La Shirley, l'ovella, cada dia està més grassoneta. Ella és golafre de mena i, és clar, tant menjar i sense bellugar-se en tot el dia, aviat no podrà ni seguir el ramat. Potser hauria de mirar d'aprimar-se una mica. I en Shaun té la solució! Toca fer molt exercici per posar-se en forma. Vinga, que comencen les classes...",
+        "start": "2026-12-06T00:20:30+01:00",
+        "stop": "2026-12-06T00:30:48+01:00",
+        "title": "La gateta Arc iris papallona unicorn",
+        "subtitle": "El monstre d'ulls verds",
+        "description": "La Felicity i el Miguel celebren l'aniversari de la seva amistat amb una excursió i el Miguel hi convida una nova amiga: una petita esquirol molt tímida. De seguida, però, la Felicity comença a sospitar que l'animaló no és tan inofensiu com sembla.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-05T18:31:20+01:00",
-        "stop": "2026-12-05T18:37:20+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "Fora abelles!",
-        "description": "Els xais, enmig del camp on pasturen, acaben de descobrir un objecte que fa una mena de zum zum molt misteriós. Què deu ser? Algú ha d'anar a investigar-ho. Qui serà el més atrevit? En Shaun, és clar, com sempre. S'endurà un ensurt quan vegi que és ple d'abelles! Avui els la faran passar magres, a les nostres amigues!",
+        "start": "2026-12-06T00:30:48+01:00",
+        "stop": "2026-12-06T00:41:36+01:00",
+        "title": "La gateta Arc iris papallona unicorn",
+        "subtitle": "Ningú és purrfecte",
+        "description": "La Felicity està obsessionada amb convertir-se en una gateta perfecta. Però, com més ho intenta, més malament li surt tot i més sapastre se sent, fins al punt que els poders li comencen a fallar. Els seus amics, amoïnats, ideen un pla per animar-la.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-05T18:04:49+01:00",
-        "stop": "2026-12-05T18:30:35+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "- L'Unzen. Homes contra un gegant",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-05T23:55:58+01:00",
+        "stop": "2026-12-06T01:24:51+01:00",
+        "title": "60 minuts",
+        "subtitle": "Mr. Nobody contra Putin",
+        "description": "Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-05T18:30:35+01:00",
-        "stop": "2026-12-05T18:56:25+01:00",
+        "start": "2026-12-06T01:24:51+01:00",
+        "stop": "2026-12-06T01:50:28+01:00",
         "title": "Volcans i homes",
-        "subtitle": "- Mayotte. El naixement d'un gegant submarí",
-        "description": "Sense Descripció",
-        "genre": "",
+        "subtitle": "Els Nevados de Chillán. Pistes d'esquí sobre el volcà",
+        "description": "A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
     "oca1": [],
-    "oca2": [
-      {
-        "start": "2026-12-05T18:01:31+01:00",
-        "stop": "2026-12-05T20:11:26+01:00",
-        "title": "E3D",
-        "subtitle": "- Pàdel FIP Tarragona / 2a semifinal masculina",
-        "description": "El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
-      }
-    ],
+    "oca2": [],
     "oca3": [],
     "oca4": []
   }
