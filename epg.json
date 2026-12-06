@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T04:10:53.868072+00:00",
+  "updated": "2026-12-06T13:27:58.280460+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-06T05:00:00+01:00",
-        "stop": "2026-12-06T06:00:00+01:00",
-        "title": "Jazz a l'estudi",
-        "subtitle": "- Gorka Benitez",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      },
-      {
-        "start": "2026-12-06T06:00:00+01:00",
-        "stop": "2026-12-06T07:00:00+01:00",
+        "start": "2026-12-06T12:00:00+01:00",
+        "stop": "2026-12-06T14:29:52+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-06T14:29:52+01:00",
+        "stop": "2026-12-06T15:42:16+01:00",
+        "title": "Telenotícies migdia",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-06T01:00:00+01:00",
-        "stop": "2026-12-06T06:00:00+01:00",
+        "start": "2026-12-06T12:00:00+01:00",
+        "stop": "2026-12-06T14:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,73 +72,73 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-06T06:00:00+01:00",
-        "stop": "2026-12-06T07:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-06T14:30:00+01:00",
+        "stop": "2026-12-06T16:30:00+01:00",
+        "title": "Telenotícies migdia",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-06T04:46:51+01:00",
-        "stop": "2026-12-06T05:11:28+01:00",
-        "title": "E3",
-        "subtitle": "Monster Jam / East Rutherford / 10",
-        "description": "La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. ",
-        "genre": "REPORTATGES",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/4/1781782901343.jpg"
+        "start": "2026-12-06T14:00:55+01:00",
+        "stop": "2026-12-06T16:41:21+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel FIP Tarragona / Final masculina",
+        "description": "Final masculina de l'últim torneig CUPRA FIP Tour 2026 que organitza la Federació Internacional de Pàdel. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
       },
       {
-        "start": "2026-12-06T05:11:28+01:00",
-        "stop": "2026-12-06T05:36:18+01:00",
-        "title": "E3",
-        "subtitle": "Monster Jam / Los Angeles / 11",
-        "description": "La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. ",
-        "genre": "REPORTATGES",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/4/1781782901343.jpg"
+        "start": "2026-12-06T16:41:21+01:00",
+        "stop": "2026-12-06T16:53:49+01:00",
+        "title": "Temps de neu",
+        "subtitle": "El Temps de Neu canvia de pista",
+        "description": "Estrenem el nou Temps de Neu amb els millors moments de la festa de presentació al Nalüa Beach Club de Viladecans i les primeres cares de l'equip de col·laboradors.Ens preguntem quin hivern ens espera al Pirineu i repassem les primeres pistes que ens dona la meteorologia.La Mireia Massagué canvia la neu per la sorra i prova el sandboard a les dunes del Marroc.En Gerard Daffi desmunta tres mites sobre les botes d'esquí i la Núria Pau ens proposa un primer entrenament per preparar les cames.Tanquem el programa amb en Ferriol Llibre i les seves baixades per la neu seca de les muntanyes de Xile.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/4/6/1701341704864.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-06T05:09:20+01:00",
-        "stop": "2026-12-06T05:15:19+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "El superxai",
-        "description": "Els porcs estan empipant tots els animals de la granja, quan de sobre apareix un heroi del no-res. Amb un vestit que sembla tret de l'estenedor de roba i amb un bufador de fulles incorporat, el Superxai torna a portar la pau la granja... fins que els porcs descobreixen qui és de veritat.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-06T14:10:22+01:00",
+        "stop": "2026-12-06T14:38:02+01:00",
+        "title": "Manduka",
+        "subtitle": "Berta Aroca. Una pasta de mestre",
+        "description": "Avui ens visita la Berta Aroca, que, com diu la Paula, és una divertida influencer que es riu de tot. I, com que un dels seus punts forts a les xarxes és imitar els mestres, i la recepta és una pasta molt completa, l'ha titulat 'una pasta de mestre'! Per fer-la, només faran servir una cassola i l'atapeiran amb moltes verdures, els ingredients que la Berta no suporta. Una convidada divertida, però espantadissa, que s'haurà d'enfrontar als bitxos i als ingredients secrets mentre la Paula la saboteja i es fa un fart de riure.",
+        "genre": "ALTRES",
         "image": ""
       },
       {
-        "start": "2026-12-06T05:15:19+01:00",
-        "stop": "2026-12-06T05:21:19+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "El tour de la granja",
-        "description": "El granger està en molt mala forma física, i el Shaun decideix animar-lo a recuperar-la fent servir una improvisada bicicleta estàtica que ha muntat amb una que era a la pila de deixalles. La bicicleta salta de la fixació i de seguida la tenim amb el seu ciclista improvisat corrent amunt i avall per la granja amb el Shaun, el Bitzer i la resta perseguint-lo.",
+        "start": "2026-12-06T14:38:02+01:00",
+        "stop": "2026-12-06T14:49:56+01:00",
+        "title": "Les Sisters",
+        "subtitle": "Mal d'humor",
+        "description": "La Marine s'ha decidit: ha de trobar un nòvio de mentida per poder tallar amb ell. Així la seva mama la portarà al saló de mascotes per consolar-la, com vol fer amb la Wendy, que acaba de tallar amb el Maxence. Però la mare no s'acaba de creure que la seva filla petita s'hagi enamorat del Titouan... Com s'ho farà la Marine per convèncer-la que està enamorada?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-06T04:36:38+01:00",
-        "stop": "2026-12-06T05:22:46+01:00",
-        "title": "La Renaixença",
-        "subtitle": "Millors moments - setmana 12",
-        "description": "Us deixem un resum dels capítols d'aquesta setmana. Hem parlat de coses tan nostrades com la rajola catalana; nostàlgiques com saludar un cotxe amb matrícula de prop de casa; consells pràctics sobre la canya de pescar; o un lloc on tots som ben iguals: el vàter. Aquests dies ens han vingut a veure Iván Morales, dos experts en vexil·lologia, el grup Roba Estesa i Sandra Ànima, una facialista emocional. Recupereu els millors moments de la setmana!",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-06T14:10:05+01:00",
+        "stop": "2026-12-06T14:37:40+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Esquerrans, el món al revés?",
+        "description": "És veritat que els esquerrans tenen un do per a les arts, els esports i les matemàtiques? Com funciona el seu cervell? Quèquicom respon a aquestes i altres preguntes amb les proves que li fan a la reportera d''Els Matins' de TV3, Marta Casagolda, que és esquerrana.El cervell està dividit en dos hemisferis. La lateralitat és conseqüència de la distribució de funcions que s'estableix entre els dos hemisferis cerebrals. En els dretans, les neurones destinades al llenguatge oral acostumen a estar en l'hemisferi de l'esquerra, però en els esquerrans poden estar en diferents llocs.En el cas que a un esquerrà l'hagin d'operar del cervell és imprescindible saber des de quina àrea precisa controla la parla. Sobre aquesta hipòtesi, un equip d'investigadors de la CRC, Corporació Sanitària, sotmet Marta Casagolda a una ressonància magnètica funcional. A més, el Dr. Josep Espadaler, cap de neurologia del Parc de Salut Mar, li fa una estimulació magnètica transcranial. Es tracta d'excitar elèctricament el seu cervell, sense tocar-lo, de manera que es trobi sense marge d'error la zona de la parla. La Marta queda durant uns segons muda. Ja tenen localitzades les neurones que no haurien de tocar en cas que hagués d'entrar a quiròfan per no deixar-la sense parla. Ara, els neurocirurgians operen sempre els esquerrans tenint un mapa exacte de l'organització del seu cervell.Només els humans som dretans o esquerrans? No. 'Quèquicom' visita la Fundació Mona de Riudellots de la Selva on han estudiat quina mà prefereixen els ximpanzès en la motricitat precisa. I han vist que són iguals que els humans, hi ha un 10% d'esquerrans i el 90% són dretans. És un estudi pioner que han comparat amb ximpanzés salvatges al Congo i n'han extret les mateixes conclusions.El Dr. Joan Déus, de CRC Corporació Sanitària, assegura que l'important és definir la lateralitat. Als 6 anys hauria d'estar adquidida del tot, perquè és el moment que el nen comença a llegir i escriure. Si no ",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       },
       {
-        "start": "2026-12-06T05:22:46+01:00",
-        "stop": "2026-12-06T05:30:35+01:00",
-        "title": "Gran!",
-        "subtitle": "Mad Max",
-        "description": "Quan no hi ha futur ni lloc per l'esperança, l'únic que queda és la carretera sense fi i el rugir dels motors. Cordeu-vos els cinturons, perquè arrenca un viatge a velocitat màxima cap a les antípodes més salvatges, amb un clàssic modern del cine: 'Mad Max', de George Miller.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia//jpg/0/1/1714397571710.jpg"
+        "start": "2026-12-06T14:37:40+01:00",
+        "stop": "2026-12-06T15:07:36+01:00",
+        "title": "Quèquicom",
+        "subtitle": "La influència de la lluna",
+        "description": "A les fases de la Lluna se'ls atribueixen efectes relacionats amb el nombre de naixements, crims, suïcidis, amb el cicle menstrual i fins i tot amb els cabells. Tenen alguna base aquestes creences? 'Quèquicom' assisteix a un eclipsi de Lluna i explica la influència d'aquest astre sobre les marees i altres fenòmens. A més, visita un equip català que es proposa enviar un robot a trepitjar la superfície lunar.",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       }
     ],
     "oca1": [],
