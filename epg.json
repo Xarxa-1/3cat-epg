@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T13:27:58.280460+00:00",
+  "updated": "2026-12-06T21:26:03.954483+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-06T12:00:00+01:00",
-        "stop": "2026-12-06T14:29:52+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-06T22:08:09+01:00",
+        "stop": "2026-12-06T22:52:01+01:00",
+        "title": "30 minuts",
+        "subtitle": "Amnistia: punt final?",
+        "description": "L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?",
+        "genre": "REPORTATGES",
+        "image": "https://statics.ccma.cat/multimedia/jpg/7/3/1571603193237.jpg"
       },
       {
-        "start": "2026-12-06T14:29:52+01:00",
-        "stop": "2026-12-06T15:42:16+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-06T22:52:01+01:00",
+        "stop": "2026-12-07T00:09:32+01:00",
+        "title": "Vèrtex",
         "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "description": "Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.",
+        "genre": "ENTREVISTES",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-06T12:00:00+01:00",
-        "stop": "2026-12-06T14:30:00+01:00",
+        "start": "2026-12-06T21:00:00+01:00",
+        "stop": "2026-12-06T23:00:00+01:00",
+        "title": "Telenotícies vespre",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+      },
+      {
+        "start": "2026-12-06T23:00:00+01:00",
+        "stop": "2026-12-07T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
-      },
-      {
-        "start": "2026-12-06T14:30:00+01:00",
-        "stop": "2026-12-06T16:30:00+01:00",
-        "title": "Telenotícies migdia",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-06T14:00:55+01:00",
-        "stop": "2026-12-06T16:41:21+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel FIP Tarragona / Final masculina",
-        "description": "Final masculina de l'últim torneig CUPRA FIP Tour 2026 que organitza la Federació Internacional de Pàdel. ",
+        "start": "2026-12-06T21:32:18+01:00",
+        "stop": "2026-12-06T22:27:43+01:00",
+        "title": "Futbol",
+        "subtitle": "UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15",
+        "description": "Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       },
       {
-        "start": "2026-12-06T16:41:21+01:00",
-        "stop": "2026-12-06T16:53:49+01:00",
-        "title": "Temps de neu",
-        "subtitle": "El Temps de Neu canvia de pista",
-        "description": "Estrenem el nou Temps de Neu amb els millors moments de la festa de presentació al Nalüa Beach Club de Viladecans i les primeres cares de l'equip de col·laboradors.Ens preguntem quin hivern ens espera al Pirineu i repassem les primeres pistes que ens dona la meteorologia.La Mireia Massagué canvia la neu per la sorra i prova el sandboard a les dunes del Marroc.En Gerard Daffi desmunta tres mites sobre les botes d'esquí i la Núria Pau ens proposa un primer entrenament per preparar les cames.Tanquem el programa amb en Ferriol Llibre i les seves baixades per la neu seca de les muntanyes de Xile.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/4/6/1701341704864.jpg"
+        "start": "2026-12-06T22:27:43+01:00",
+        "stop": "2026-12-06T23:00:00+01:00",
+        "title": "Zona zàping",
+        "subtitle": "Adeu a Marc Màrquez",
+        "description": "Marc Màrquez va córrer a València diumenge la seva última cursa de motos. El campió de Cervera s'ha retirat de la competició per sorpresa amb una gran commoció en el mon del motociclisme.Dan Peralbo i El Comboi acomiaden el programa amb 'Pel camí de la ronda' una versió de 'La casa de la bomba' dels barcelonins Brighton 64, un tema inclòs en el disc de La Marató de 3Cat.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-06T14:10:22+01:00",
-        "stop": "2026-12-06T14:38:02+01:00",
-        "title": "Manduka",
-        "subtitle": "Berta Aroca. Una pasta de mestre",
-        "description": "Avui ens visita la Berta Aroca, que, com diu la Paula, és una divertida influencer que es riu de tot. I, com que un dels seus punts forts a les xarxes és imitar els mestres, i la recepta és una pasta molt completa, l'ha titulat 'una pasta de mestre'! Per fer-la, només faran servir una cassola i l'atapeiran amb moltes verdures, els ingredients que la Berta no suporta. Una convidada divertida, però espantadissa, que s'haurà d'enfrontar als bitxos i als ingredients secrets mentre la Paula la saboteja i es fa un fart de riure.",
-        "genre": "ALTRES",
+        "start": "2026-12-06T22:23:33+01:00",
+        "stop": "2026-12-06T22:34:08+01:00",
+        "title": "Les filles del Dad",
+        "subtitle": "La cursa de cotxets",
+        "description": "La Roxane s'enrabia quan el seu veí Jérôme presumeix de les virtuts de passejar els bessons corrent amb el cotxet per fer quedar malament el Dad, que tant per condició física com per estat del cotxet té un aspecte força lamentable. De seguida la Roxane mirarà de picar el seu pare per competir amb el veí en una cursa de cotxets, però al Dad li fa molta mandra qualsevol cosa que impliqui esforç físic.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-06T14:38:02+01:00",
-        "stop": "2026-12-06T14:49:56+01:00",
-        "title": "Les Sisters",
-        "subtitle": "Mal d'humor",
-        "description": "La Marine s'ha decidit: ha de trobar un nòvio de mentida per poder tallar amb ell. Així la seva mama la portarà al saló de mascotes per consolar-la, com vol fer amb la Wendy, que acaba de tallar amb el Maxence. Però la mare no s'acaba de creure que la seva filla petita s'hagi enamorat del Titouan... Com s'ho farà la Marine per convèncer-la que està enamorada?",
+        "start": "2026-12-06T22:34:08+01:00",
+        "stop": "2026-12-06T22:45:18+01:00",
+        "title": "La tropa del corral",
+        "subtitle": "La Christina toca el dos",
+        "description": "La Christina s'uneix a una banda de corbs perquè són moooolt guais i la Britney es nega a sortir de casa quan la Tropa li proposa d'anar a buscar-la. Amb els seus nous amics, la Christina emprenya els habitants de Vilanimal i, tot i que la Tropa intenta fer-la entrar en raó, no s'adona de qui és la seva millor amiga fins que no es troba en perill.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-06T14:10:05+01:00",
-        "stop": "2026-12-06T14:37:40+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Esquerrans, el món al revés?",
-        "description": "És veritat que els esquerrans tenen un do per a les arts, els esports i les matemàtiques? Com funciona el seu cervell? Quèquicom respon a aquestes i altres preguntes amb les proves que li fan a la reportera d''Els Matins' de TV3, Marta Casagolda, que és esquerrana.El cervell està dividit en dos hemisferis. La lateralitat és conseqüència de la distribució de funcions que s'estableix entre els dos hemisferis cerebrals. En els dretans, les neurones destinades al llenguatge oral acostumen a estar en l'hemisferi de l'esquerra, però en els esquerrans poden estar en diferents llocs.En el cas que a un esquerrà l'hagin d'operar del cervell és imprescindible saber des de quina àrea precisa controla la parla. Sobre aquesta hipòtesi, un equip d'investigadors de la CRC, Corporació Sanitària, sotmet Marta Casagolda a una ressonància magnètica funcional. A més, el Dr. Josep Espadaler, cap de neurologia del Parc de Salut Mar, li fa una estimulació magnètica transcranial. Es tracta d'excitar elèctricament el seu cervell, sense tocar-lo, de manera que es trobi sense marge d'error la zona de la parla. La Marta queda durant uns segons muda. Ja tenen localitzades les neurones que no haurien de tocar en cas que hagués d'entrar a quiròfan per no deixar-la sense parla. Ara, els neurocirurgians operen sempre els esquerrans tenint un mapa exacte de l'organització del seu cervell.Només els humans som dretans o esquerrans? No. 'Quèquicom' visita la Fundació Mona de Riudellots de la Selva on han estudiat quina mà prefereixen els ximpanzès en la motricitat precisa. I han vist que són iguals que els humans, hi ha un 10% d'esquerrans i el 90% són dretans. És un estudi pioner que han comparat amb ximpanzés salvatges al Congo i n'han extret les mateixes conclusions.El Dr. Joan Déus, de CRC Corporació Sanitària, assegura que l'important és definir la lateralitat. Als 6 anys hauria d'estar adquidida del tot, perquè és el moment que el nen comença a llegir i escriure. Si no ",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-06T22:04:17+01:00",
+        "stop": "2026-12-06T23:02:40+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Viena",
+        "description": "En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-06T14:37:40+01:00",
-        "stop": "2026-12-06T15:07:36+01:00",
-        "title": "Quèquicom",
-        "subtitle": "La influència de la lluna",
-        "description": "A les fases de la Lluna se'ls atribueixen efectes relacionats amb el nombre de naixements, crims, suïcidis, amb el cicle menstrual i fins i tot amb els cabells. Tenen alguna base aquestes creences? 'Quèquicom' assisteix a un eclipsi de Lluna i explica la influència d'aquest astre sobre les marees i altres fenòmens. A més, visita un equip català que es proposa enviar un robot a trepitjar la superfície lunar.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-06T23:02:40+01:00",
+        "stop": "2026-12-07T00:01:26+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Copenhaguen",
+        "description": "A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
