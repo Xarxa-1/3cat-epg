@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T23:27:45.296274+00:00",
+  "updated": "2026-12-06T04:10:53.868072+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-06T00:13:22+01:00",
-        "stop": "2026-12-06T00:34:20+01:00",
-        "title": "Marcians",
-        "subtitle": "- Rejovenir uns joves: La Ludwig Band",
+        "start": "2026-12-06T05:00:00+01:00",
+        "stop": "2026-12-06T06:00:00+01:00",
+        "title": "Jazz a l'estudi",
+        "subtitle": "- Gorka Benitez",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-06T00:31:51+01:00",
-        "stop": "2026-12-06T02:00:00+01:00",
+        "start": "2026-12-06T06:00:00+01:00",
+        "stop": "2026-12-06T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-05T23:00:00+01:00",
-        "stop": "2026-12-06T00:30:00+01:00",
+        "start": "2026-12-06T01:00:00+01:00",
+        "stop": "2026-12-06T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-06T00:30:00+01:00",
-        "stop": "2026-12-06T01:00:00+01:00",
+        "start": "2026-12-06T06:00:00+01:00",
+        "stop": "2026-12-06T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-05T23:03:23+01:00",
-        "stop": "2026-12-06T00:40:16+01:00",
-        "title": "Gol a gol",
-        "subtitle": "Post Barça-Celta / J15",
-        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
+        "start": "2026-12-06T04:46:51+01:00",
+        "stop": "2026-12-06T05:11:28+01:00",
+        "title": "E3",
+        "subtitle": "Monster Jam / East Rutherford / 10",
+        "description": "La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. ",
+        "genre": "REPORTATGES",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/4/1781782901343.jpg"
       },
       {
-        "start": "2026-12-06T00:40:16+01:00",
-        "stop": "2026-12-06T00:58:56+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-06T05:11:28+01:00",
+        "stop": "2026-12-06T05:36:18+01:00",
+        "title": "E3",
+        "subtitle": "Monster Jam / Los Angeles / 11",
+        "description": "La gran competició de motor amb els vehicles de quatre rodes més espectaculars. Monster Jam posa a prova la velocitat i la destresa dels pilots en un circuit ple d'obstacles. ",
+        "genre": "REPORTATGES",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/4/1781782901343.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-06T00:20:30+01:00",
-        "stop": "2026-12-06T00:30:48+01:00",
-        "title": "La gateta Arc iris papallona unicorn",
-        "subtitle": "El monstre d'ulls verds",
-        "description": "La Felicity i el Miguel celebren l'aniversari de la seva amistat amb una excursió i el Miguel hi convida una nova amiga: una petita esquirol molt tímida. De seguida, però, la Felicity comença a sospitar que l'animaló no és tan inofensiu com sembla.",
+        "start": "2026-12-06T05:09:20+01:00",
+        "stop": "2026-12-06T05:15:19+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "El superxai",
+        "description": "Els porcs estan empipant tots els animals de la granja, quan de sobre apareix un heroi del no-res. Amb un vestit que sembla tret de l'estenedor de roba i amb un bufador de fulles incorporat, el Superxai torna a portar la pau la granja... fins que els porcs descobreixen qui és de veritat.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-06T00:30:48+01:00",
-        "stop": "2026-12-06T00:41:36+01:00",
-        "title": "La gateta Arc iris papallona unicorn",
-        "subtitle": "Ningú és purrfecte",
-        "description": "La Felicity està obsessionada amb convertir-se en una gateta perfecta. Però, com més ho intenta, més malament li surt tot i més sapastre se sent, fins al punt que els poders li comencen a fallar. Els seus amics, amoïnats, ideen un pla per animar-la.",
+        "start": "2026-12-06T05:15:19+01:00",
+        "stop": "2026-12-06T05:21:19+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "El tour de la granja",
+        "description": "El granger està en molt mala forma física, i el Shaun decideix animar-lo a recuperar-la fent servir una improvisada bicicleta estàtica que ha muntat amb una que era a la pila de deixalles. La bicicleta salta de la fixació i de seguida la tenim amb el seu ciclista improvisat corrent amunt i avall per la granja amb el Shaun, el Bitzer i la resta perseguint-lo.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-05T23:55:58+01:00",
-        "stop": "2026-12-06T01:24:51+01:00",
-        "title": "60 minuts",
-        "subtitle": "Mr. Nobody contra Putin",
-        "description": "Paixa Talankin és mestre i càmera a l'Escola d'Educació Primària Karabaix número 1, de Karabaix, una ciutat de la zona dels Urals, a Rússia. A partir de la invasió d'Ucraïna per part de Rússia, comencen a arribar a l'escola noves directrius pel que fa a l'educació dels alumnes. L'adoctrinament i la militarització a què se sotmet la canalla empenyen el Paixa a gravar-ho tot amb la idea de denunciar la situació.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-06T04:36:38+01:00",
+        "stop": "2026-12-06T05:22:46+01:00",
+        "title": "La Renaixença",
+        "subtitle": "Millors moments - setmana 12",
+        "description": "Us deixem un resum dels capítols d'aquesta setmana. Hem parlat de coses tan nostrades com la rajola catalana; nostàlgiques com saludar un cotxe amb matrícula de prop de casa; consells pràctics sobre la canya de pescar; o un lloc on tots som ben iguals: el vàter. Aquests dies ens han vingut a veure Iván Morales, dos experts en vexil·lologia, el grup Roba Estesa i Sandra Ànima, una facialista emocional. Recupereu els millors moments de la setmana!",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       },
       {
-        "start": "2026-12-06T01:24:51+01:00",
-        "stop": "2026-12-06T01:50:28+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Els Nevados de Chillán. Pistes d'esquí sobre el volcà",
-        "description": "A Xile hi ha un centenar llarg de volcans actius, però els xilens no sempre tenen consciència del perill que comporten aquestes muntanyes de foc. Malgrat aquest perill, d'ençà dels anys cinquanta hi ha una estació d'esquí a poquíssims quilòmetres d'un cràter actiu.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-06T05:22:46+01:00",
+        "stop": "2026-12-06T05:30:35+01:00",
+        "title": "Gran!",
+        "subtitle": "Mad Max",
+        "description": "Quan no hi ha futur ni lloc per l'esperança, l'únic que queda és la carretera sense fi i el rugir dels motors. Cordeu-vos els cinturons, perquè arrenca un viatge a velocitat màxima cap a les antípodes més salvatges, amb un clàssic modern del cine: 'Mad Max', de George Miller.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia//jpg/0/1/1714397571710.jpg"
       }
     ],
     "oca1": [],
