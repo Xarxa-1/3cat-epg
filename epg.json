@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T21:26:03.954483+00:00",
+  "updated": "2026-12-07T02:45:09.508902+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-06T22:08:09+01:00",
-        "stop": "2026-12-06T22:52:01+01:00",
-        "title": "30 minuts",
-        "subtitle": "Amnistia: punt final?",
-        "description": "L'amnistia ha marcat la legislatura que ara s'ha acabat. La llei, pactada entre el PSOE i els partits independentistes, ha permès el retorn dels polítics exiliats, com l'expresident Carles Puigdemont, i aixecar la inhabilitació d'altres que van ser empresonats, com Oriol Junqueras. Enmig d'una forta controvèrsia política, l'amnistia serveix per tornar a posar el comptador a zero i esborrar els antecedents penals de molts dels protagonistes del procés sobiranista. 'És com un oblit, un esborrament del mateix Estat', explica el president d'Òmnium, Xavier Antich. Entre els beneficiats hi ha alts càrrecs del govern, membres dels CDR, manifestants i activistes que han vist condicionada la seva vida pels fets del 2017. També se n'han beneficiat policies encausats per l'1-O, tot i oposar-se a la llei. Segons Alerta Solidària, unes 480 persones han estat amnistiades. El reportatge del '30 minuts' ressegueix el camí d'aquesta iniciativa, que es va aprovar el 2024 però que no s'ha desencallat als tribunals fins dos anys després. El redactat deia que s'havia d'aplicar en un termini de dos mesos. De fet, aquest ha estat un dels elements principals de confrontació entre el govern de Pedro Sánchez i part de la judicatura. Entre els seus partidaris, a Barcelona i a Madrid, hi ha consens que aquest pas era necessari per treure dels tribunals qüestions que són polítiques. L'interrogant ara és com el tancament definitiu d'aquesta carpeta afectarà el debat sobre les relacions entre Catalunya i l'Estat. És un punt final?",
-        "genre": "REPORTATGES",
-        "image": "https://statics.ccma.cat/multimedia/jpg/7/3/1571603193237.jpg"
+        "start": "2026-12-07T00:45:41+01:00",
+        "stop": "2026-12-07T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-06T22:52:01+01:00",
-        "stop": "2026-12-07T00:09:32+01:00",
-        "title": "Vèrtex",
-        "subtitle": "",
-        "description": "Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.",
-        "genre": "ENTREVISTES",
+        "start": "2026-12-07T04:00:00+01:00",
+        "stop": "2026-12-07T04:55:24+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "- Delta Power Trio",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-06T21:00:00+01:00",
-        "stop": "2026-12-06T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-07T01:00:00+01:00",
+        "stop": "2026-12-07T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-06T23:00:00+01:00",
-        "stop": "2026-12-07T00:30:00+01:00",
+        "start": "2026-12-07T06:00:00+01:00",
+        "stop": "2026-12-07T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-06T21:32:18+01:00",
-        "stop": "2026-12-06T22:27:43+01:00",
+        "start": "2026-12-07T02:48:36+01:00",
+        "stop": "2026-12-07T04:45:38+01:00",
+        "title": "Bàsquet",
+        "subtitle": "FIATC Girona-Barça / Lliga / J10",
+        "description": "Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"
+      },
+      {
+        "start": "2026-12-07T04:45:38+01:00",
+        "stop": "2026-12-07T06:29:33+01:00",
         "title": "Futbol",
         "subtitle": "UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15",
         "description": "Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.",
         "genre": "RETRANSMISSIONS ESPORTS",
         "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
-      },
-      {
-        "start": "2026-12-06T22:27:43+01:00",
-        "stop": "2026-12-06T23:00:00+01:00",
-        "title": "Zona zàping",
-        "subtitle": "Adeu a Marc Màrquez",
-        "description": "Marc Màrquez va córrer a València diumenge la seva última cursa de motos. El campió de Cervera s'ha retirat de la competició per sorpresa amb una gran commoció en el mon del motociclisme.Dan Peralbo i El Comboi acomiaden el programa amb 'Pel camí de la ronda' una versió de 'La casa de la bomba' dels barcelonins Brighton 64, un tema inclòs en el disc de La Marató de 3Cat.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-06T22:23:33+01:00",
-        "stop": "2026-12-06T22:34:08+01:00",
-        "title": "Les filles del Dad",
-        "subtitle": "La cursa de cotxets",
-        "description": "La Roxane s'enrabia quan el seu veí Jérôme presumeix de les virtuts de passejar els bessons corrent amb el cotxet per fer quedar malament el Dad, que tant per condició física com per estat del cotxet té un aspecte força lamentable. De seguida la Roxane mirarà de picar el seu pare per competir amb el veí en una cursa de cotxets, però al Dad li fa molta mandra qualsevol cosa que impliqui esforç físic.",
+        "start": "2026-12-07T03:37:31+01:00",
+        "stop": "2026-12-07T03:47:30+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "Al cim de la muntanya",
+        "description": "En l'aventura poptàstica d'avui, els amics fan una cursa d'orientació per la muntanya! Qui arribi abans al cim de la Muntanya del Pic Pop guanyarà un premi especial. La Mae-Mae està decidida a guanyar, però, com que no mira el mapa, la ruta fins al cim se li complica. Podrà dur el seu equip fins al capdamunt de la muntanya?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-06T22:34:08+01:00",
-        "stop": "2026-12-06T22:45:18+01:00",
-        "title": "La tropa del corral",
-        "subtitle": "La Christina toca el dos",
-        "description": "La Christina s'uneix a una banda de corbs perquè són moooolt guais i la Britney es nega a sortir de casa quan la Tropa li proposa d'anar a buscar-la. Amb els seus nous amics, la Christina emprenya els habitants de Vilanimal i, tot i que la Tropa intenta fer-la entrar en raó, no s'adona de qui és la seva millor amiga fins que no es troba en perill.",
+        "start": "2026-12-07T03:47:30+01:00",
+        "stop": "2026-12-07T03:57:30+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "El detectiu Plom",
+        "description": "A l'aventura poptàstica d'avui, el Plom té una disfressa nova de detectiu i moltes ganes de resoldre misteris. El detectiu Plom es disposa a investigar, però com que la Phoebe el necessita per arreglar l'hort de la Mae-Mae, el Plom decideix ajudar-la. Quan el Plom està a punt de començar a treballar a l'hort, es pregunta qui l'ha destrossat. Després de descobrir una gran pista, el detectiu Plom torna a reprendre el cas! Serà capaç, el Pop, de resoldre el misteri de l'hort i ajudar la Phoebe tal com li ha promès?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-06T22:04:17+01:00",
-        "stop": "2026-12-06T23:02:40+01:00",
-        "title": "Els caps de setmana llargs d'en Rick Stein",
-        "subtitle": "Viena",
-        "description": "En aquest episodi, en Rick Stein visita Viena, l'epicentre de l'Imperi austrohongarès i la ciutat que dóna nom a un dels plats més populars d'Europa, el 'wiener schnitzel'. En Rick també tastarà plats reconfortants com el 'tafelspitz' o el 'gulasch', s'endinsarà en la cultura dels cafès vienesos i es deixarà temptar per delícies dolces com el pastís 'sacher'. No es perdrà la pintura de Klimt ni tampoc la música en directe de Strauss. I, a Padstow, ens farà una amanida d'areng i patata, un 'strudel' de poma i un 'gulasch' deliciós.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-07T03:40:01+01:00",
+        "stop": "2026-12-07T04:30:05+01:00",
+        "title": "Delta",
+        "subtitle": "Angules",
+        "description": "La Júlia ha tingut un accident amb el cotxe i és a l'hospital. Sospita de la pickup que la seguia, però els Mossos no la creuen perquè ha donat positiu en alcohol i ansiolítics. La Júlia i la Meri descobreixen que els que van provocar l'accident tenen una finca en una zona en risc d'inundació. La Meri descobreix que el seu pare fa negocis al marge de la llei. ",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       },
       {
-        "start": "2026-12-06T23:02:40+01:00",
-        "stop": "2026-12-07T00:01:26+01:00",
-        "title": "Els caps de setmana llargs d'en Rick Stein",
-        "subtitle": "Copenhaguen",
-        "description": "A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-07T04:30:05+01:00",
+        "stop": "2026-12-07T05:17:41+01:00",
+        "title": "La Renaixença",
+        "subtitle": "El mirall",
+        "description": "Trencar un mirall són 7 anys de mala sort. Algú ens pot confirmar si aquesta superstició és certa perquè ho ha viscut en primera persona? També pots tenir mala sort per defecte, sense haver trencat res. Dediquem aquest capítol al mirall. Ens visita la Regina Rodríguez Sirvent, autora de 'Les calces al sol': ens fa espòilers sobre la seva següent novel·la, i també parlem de diners. I sortim a passejar en Plum, un gos de Cornudella de Montsant, per la Conspiració de la Pólvora del 1606",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "oca1": [],
