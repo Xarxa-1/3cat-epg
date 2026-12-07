@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T02:45:09.508902+00:00",
+  "updated": "2026-12-07T12:34:09.509451+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-07T00:45:41+01:00",
-        "stop": "2026-12-07T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-07T10:30:21+01:00",
+        "stop": "2026-12-07T13:55:00+01:00",
+        "title": "Tot es mou",
         "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
+        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
+        "genre": "MAGAZINE",
         "image": ""
       },
       {
-        "start": "2026-12-07T04:00:00+01:00",
-        "stop": "2026-12-07T04:55:24+01:00",
-        "title": "Blues a l'estudi",
-        "subtitle": "- Delta Power Trio",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-07T13:55:00+01:00",
+        "stop": "2026-12-07T14:29:58+01:00",
+        "title": "Telenotícies comarques",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-07T01:00:00+01:00",
-        "stop": "2026-12-07T06:00:00+01:00",
+        "start": "2026-12-07T12:00:00+01:00",
+        "stop": "2026-12-07T13:55:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,71 +72,71 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-07T06:00:00+01:00",
-        "stop": "2026-12-07T08:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-07T13:55:00+01:00",
+        "stop": "2026-12-07T14:30:00+01:00",
+        "title": "Telenotícies comarques",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-07T02:48:36+01:00",
-        "stop": "2026-12-07T04:45:38+01:00",
-        "title": "Bàsquet",
-        "subtitle": "FIATC Girona-Barça / Lliga / J10",
-        "description": "Els gironins tenen 4 victòries i han encaixat 5 derrotes. Els barcelonins han guanyat 6 partits i n'han perdut 3.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"
+        "start": "2026-12-07T12:57:05+01:00",
+        "stop": "2026-12-07T14:02:17+01:00",
+        "title": "Esport Club",
+        "subtitle": "Rodri, Flick i tertúlia",
+        "description": "Les rodes de premsa de Rodri i Flick en la prèvia del Barça-City de demà al Camp Nou. A la tertúlia ens acompanyen Maria Josep Hostalrich, Orfeo Suárez i Pichi Alonso. ",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       },
       {
-        "start": "2026-12-07T04:45:38+01:00",
-        "stop": "2026-12-07T06:29:33+01:00",
-        "title": "Futbol",
-        "subtitle": "UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15",
-        "description": "Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
+        "start": "2026-12-07T14:02:17+01:00",
+        "stop": "2026-12-07T15:34:11+01:00",
+        "title": "Esport Club",
+        "subtitle": "Rodri, Flick i tertúlia",
+        "description": "Les rodes de premsa de Rodri i Flick en la prèvia del Barça-City de demà al Camp Nou. A la tertúlia ens acompanyen Maria Josep Hostalrich, Orfeo Suárez i Pichi Alonso. ",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-07T03:37:31+01:00",
-        "stop": "2026-12-07T03:47:30+01:00",
-        "title": "Pop, la ciutat de paper",
-        "subtitle": "Al cim de la muntanya",
-        "description": "En l'aventura poptàstica d'avui, els amics fan una cursa d'orientació per la muntanya! Qui arribi abans al cim de la Muntanya del Pic Pop guanyarà un premi especial. La Mae-Mae està decidida a guanyar, però, com que no mira el mapa, la ruta fins al cim se li complica. Podrà dur el seu equip fins al capdamunt de la muntanya?",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-07T12:52:59+01:00",
+        "stop": "2026-12-07T14:10:28+01:00",
+        "title": "El detectiu Conan vs. Kaito Kid",
+        "subtitle": "El detectiu Conan vs. Kaito Kid",
+        "description": "EL DETECTIU CONAN VS. KAITO KID ' Meitantei Conan Basasu Kaito Kiddo'Direcció: Shunsuke IshiharaGuió: Junichi MiyashitaProducció: ShoPro, TMS Entertainment, Yomiuri TV, TOHOAny: 2024Durada: 97País: JapóMúsica: Katsuo OnoFotografia: AnimacióKid, el lladre fantasma, és famós tant pels robatoris com per les notes plenes d'endevinalles que deixa. El detectiu Conan intentarà esbrinar el seu proper pla.",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-07T03:47:30+01:00",
-        "stop": "2026-12-07T03:57:30+01:00",
-        "title": "Pop, la ciutat de paper",
-        "subtitle": "El detectiu Plom",
-        "description": "A l'aventura poptàstica d'avui, el Plom té una disfressa nova de detectiu i moltes ganes de resoldre misteris. El detectiu Plom es disposa a investigar, però com que la Phoebe el necessita per arreglar l'hort de la Mae-Mae, el Plom decideix ajudar-la. Quan el Plom està a punt de començar a treballar a l'hort, es pregunta qui l'ha destrossat. Després de descobrir una gran pista, el detectiu Plom torna a reprendre el cas! Serà capaç, el Pop, de resoldre el misteri de l'hort i ajudar la Phoebe tal com li ha promès?",
+        "start": "2026-12-07T14:10:28+01:00",
+        "stop": "2026-12-07T14:33:07+01:00",
+        "title": "One piece",
+        "subtitle": "La gran fugida! La Pistola Elefant d'en Ruffy capgira les coses!",
+        "description": "En Ruffy i en Law han caigut en un parany, però llavors apareix una ajuda inesperada a rescatar-los! Mentrestant, els tontattes ajuden en Franky a entrar a la fàbrica de Smiles, i en Bartolomeo recorre a la tècnica que va utilitzar al coliseu per defensar-se i protegir ara la Nico Robin i la Rebecca.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-07T03:40:01+01:00",
-        "stop": "2026-12-07T04:30:05+01:00",
-        "title": "Delta",
-        "subtitle": "Angules",
-        "description": "La Júlia ha tingut un accident amb el cotxe i és a l'hospital. Sospita de la pickup que la seguia, però els Mossos no la creuen perquè ha donat positiu en alcohol i ansiolítics. La Júlia i la Meri descobreixen que els que van provocar l'accident tenen una finca en una zona en risc d'inundació. La Meri descobreix que el seu pare fa negocis al marge de la llei. ",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-07T13:08:40+01:00",
+        "stop": "2026-12-07T14:02:09+01:00",
+        "title": "Atrapa'm si pots",
+        "subtitle": "",
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
         "image": ""
       },
       {
-        "start": "2026-12-07T04:30:05+01:00",
-        "stop": "2026-12-07T05:17:41+01:00",
+        "start": "2026-12-07T14:02:09+01:00",
+        "stop": "2026-12-07T14:49:41+01:00",
         "title": "La Renaixença",
-        "subtitle": "El mirall",
-        "description": "Trencar un mirall són 7 anys de mala sort. Algú ens pot confirmar si aquesta superstició és certa perquè ho ha viscut en primera persona? També pots tenir mala sort per defecte, sense haver trencat res. Dediquem aquest capítol al mirall. Ens visita la Regina Rodríguez Sirvent, autora de 'Les calces al sol': ens fa espòilers sobre la seva següent novel·la, i també parlem de diners. I sortim a passejar en Plum, un gos de Cornudella de Montsant, per la Conspiració de la Pólvora del 1606",
+        "subtitle": "El marcapassos cardíac",
+        "description": "Sabeu que hi ha més de 50.000 persones a Catalunya que porten marcapassos? Què passaria si es trobessin tots a l'Estadi Olímpic? Hi hauria perill d'un curtcircuit? Dediquem aquest capítol a un invent que allarga vides, com la de Dalí, per exemple. Ens visita Mariona Moya, una funambulista que passa més hores caminant per sobre la corda fluixa que pel carrer, com fem la resta de mortals. A 'Històries per passejar el gos' sortim amb en Cooper per l'evangelització fallida a l'illa de Sentinel del Nord, el novembre del 2018.",
         "genre": "ALTRES",
         "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
