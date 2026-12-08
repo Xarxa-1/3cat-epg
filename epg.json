@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T12:34:09.509451+00:00",
+  "updated": "2026-12-08T02:35:25.497776+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-07T10:30:21+01:00",
-        "stop": "2026-12-07T13:55:00+01:00",
-        "title": "Tot es mou",
-        "subtitle": "",
-        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
-        "genre": "MAGAZINE",
-        "image": ""
-      },
-      {
-        "start": "2026-12-07T13:55:00+01:00",
-        "stop": "2026-12-07T14:29:58+01:00",
-        "title": "Telenotícies comarques",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-07T12:00:00+01:00",
-        "stop": "2026-12-07T13:55:00+01:00",
+        "start": "2026-12-08T03:00:00+01:00",
+        "stop": "2026-12-08T04:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,73 +52,93 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-07T13:55:00+01:00",
-        "stop": "2026-12-07T14:30:00+01:00",
-        "title": "Telenotícies comarques",
+        "start": "2026-12-08T04:00:00+01:00",
+        "stop": "2026-12-08T05:00:00+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "David Philips",
+        "description": "Cantautor del Regne Unit que ens presenta un repertori a cavall del blues i el folk americà. En ocasions ens pot evocar atmosferes de rock acústic com les de Ry Cooder, Kelly Joe Phelps o Amos Lee. Però, sens dubte, Philips té un estil propi. Caspar St. Charles a la bateria, Thomas Kent Warburton, al baix; Abel Boquera als teclats i el mateix David Philips a la guitarra i veu.",
+        "genre": "ALTRES",
+        "image": ""
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-08T01:00:00+01:00",
+        "stop": "2026-12-08T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-08T06:00:00+01:00",
+        "stop": "2026-12-08T07:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-07T12:57:05+01:00",
-        "stop": "2026-12-07T14:02:17+01:00",
-        "title": "Esport Club",
-        "subtitle": "Rodri, Flick i tertúlia",
-        "description": "Les rodes de premsa de Rodri i Flick en la prèvia del Barça-City de demà al Camp Nou. A la tertúlia ens acompanyen Maria Josep Hostalrich, Orfeo Suárez i Pichi Alonso. ",
+        "start": "2026-12-08T02:33:32+01:00",
+        "stop": "2026-12-08T03:58:52+01:00",
+        "title": "Tot Costa",
+        "subtitle": "Toc d'atenció de Flick als jugadors",
+        "description": "Arran de la lesió de Pedri, Hansi Flick ha dit que els jugadors han de ser més honestos quan noten molèsties i que no han de forçar per evitar lesions.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
       },
       {
-        "start": "2026-12-07T14:02:17+01:00",
-        "stop": "2026-12-07T15:34:11+01:00",
-        "title": "Esport Club",
-        "subtitle": "Rodri, Flick i tertúlia",
-        "description": "Les rodes de premsa de Rodri i Flick en la prèvia del Barça-City de demà al Camp Nou. A la tertúlia ens acompanyen Maria Josep Hostalrich, Orfeo Suárez i Pichi Alonso. ",
+        "start": "2026-12-08T03:58:52+01:00",
+        "stop": "2026-12-08T04:13:44+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-07T12:52:59+01:00",
-        "stop": "2026-12-07T14:10:28+01:00",
-        "title": "El detectiu Conan vs. Kaito Kid",
-        "subtitle": "El detectiu Conan vs. Kaito Kid",
-        "description": "EL DETECTIU CONAN VS. KAITO KID ' Meitantei Conan Basasu Kaito Kiddo'Direcció: Shunsuke IshiharaGuió: Junichi MiyashitaProducció: ShoPro, TMS Entertainment, Yomiuri TV, TOHOAny: 2024Durada: 97País: JapóMúsica: Katsuo OnoFotografia: AnimacióKid, el lladre fantasma, és famós tant pels robatoris com per les notes plenes d'endevinalles que deixa. El detectiu Conan intentarà esbrinar el seu proper pla.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "start": "2026-12-08T03:25:50+01:00",
+        "stop": "2026-12-08T03:46:28+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Inverso",
+        "description": "Al Nathaniel li agrada molt dibuixar personatges de còmic, però no té idees per als guions. La Marinette li vol presentar el Marc, que té molt de talent per escriure, però per culpa d'un malentès, el Marc s'enfada i cau a les mans de l'Esfinx, que no dubtarà en convertir-lo en l'Invrerso, un malvat amb el poder d'invertir la manera de ser de la gent.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-07T14:10:28+01:00",
-        "stop": "2026-12-07T14:33:07+01:00",
-        "title": "One piece",
-        "subtitle": "La gran fugida! La Pistola Elefant d'en Ruffy capgira les coses!",
-        "description": "En Ruffy i en Law han caigut en un parany, però llavors apareix una ajuda inesperada a rescatar-los! Mentrestant, els tontattes ajuden en Franky a entrar a la fàbrica de Smiles, i en Bartolomeo recorre a la tècnica que va utilitzar al coliseu per defensar-se i protegir ara la Nico Robin i la Rebecca.",
+        "start": "2026-12-08T03:46:28+01:00",
+        "stop": "2026-12-08T04:07:06+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Anansi",
+        "description": "Avui fan uns focs artificials a París, i els nostres amics els volen anar a veure des de la nòria de la plaça de la Concòrdia. Però la Nora, la germana gran de l'Alya, no vol deixar sortir la seva germaneta perquè diu que és perillós. Com que no li fan cas, la Nora s'enfada, i l'Esfinx ho aprofita per convertir-la en una nova supermalvada.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-07T13:08:40+01:00",
-        "stop": "2026-12-07T14:02:09+01:00",
-        "title": "Atrapa'm si pots",
-        "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
+        "start": "2026-12-08T03:01:01+01:00",
+        "stop": "2026-12-08T03:50:57+01:00",
+        "title": "Delta",
+        "subtitle": "Buda",
+        "description": "La Cristina, una noia de va deixar Nature Watch i que viu a València, explica a la Júlia que la Bianca havia quedat amb algú per parlar de l'informe que estava elaborant i que en guardava còpies de seguretat. El propietari de l'illa de Buda diu a la Júlia que les empreses energètiques són el gran enemic del Delta. La Júlia va a casa de la Bianca. ",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       },
       {
-        "start": "2026-12-07T14:02:09+01:00",
-        "stop": "2026-12-07T14:49:41+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El marcapassos cardíac",
-        "description": "Sabeu que hi ha més de 50.000 persones a Catalunya que porten marcapassos? Què passaria si es trobessin tots a l'Estadi Olímpic? Hi hauria perill d'un curtcircuit? Dediquem aquest capítol a un invent que allarga vides, com la de Dalí, per exemple. Ens visita Mariona Moya, una funambulista que passa més hores caminant per sobre la corda fluixa que pel carrer, com fem la resta de mortals. A 'Històries per passejar el gos' sortim amb en Cooper per l'evangelització fallida a l'illa de Sentinel del Nord, el novembre del 2018.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-08T03:50:57+01:00",
+        "stop": "2026-12-08T04:40:07+01:00",
+        "title": "Delta",
+        "subtitle": "Riu amunt",
+        "description": "La Júlia i la Meri visiten un poble anomenat Garcia, riu amunt, i parlen amb la gent del poble i amb el gran beneficiari per la construcció d'una nova presa, a qui l'empresa energètica que la promou li ha comprat tota la finca. ",
+        "genre": "SÈRIE DRAMÀTICA",
+        "image": ""
       }
     ],
     "oca1": [],
