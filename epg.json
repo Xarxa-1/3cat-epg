@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T13:41:24.590942+00:00",
+  "updated": "2026-12-09T00:20:06.835050+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-08T14:30:00+01:00",
-        "stop": "2026-12-08T15:37:48+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-09T00:13:23+01:00",
+        "stop": "2026-12-09T06:00:01+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
-      },
-      {
-        "start": "2026-12-08T15:30:32+01:00",
-        "stop": "2026-12-08T16:05:48+01:00",
-        "title": "La Riera",
-        "subtitle": "El Mauri vol tornar a treballar",
-        "description": "En Mauri està decidit a utilitzar tot el que sap de la família per tal d'aconseguir tornar a La Riera. Malgrat que el seu secret es fa públic, podria aconseguir els suports necessaris. L'Ernest s'adona que l'Ariadna s'està fent gran i que ell no sap gestionar gaire bé el canvi. En Joan i el mossèn se les tornen a tenir, però aquest cop el desenllaç és sorprenent. A la cuina, en Sergi i la Nora es veuen obligats a aclarir algunes coses.",
-        "genre": "TELENOVEL·LA",
-        "image": ""
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-08T14:30:00+01:00",
-        "stop": "2026-12-08T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-09T01:00:00+01:00",
+        "stop": "2026-12-09T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-08T16:30:00+01:00",
-        "stop": "2026-12-08T17:00:00+01:00",
+        "start": "2026-12-09T06:00:00+01:00",
+        "stop": "2026-12-09T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +74,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-08T14:02:23+01:00",
-        "stop": "2026-12-08T15:00:30+01:00",
-        "title": "Futbol",
-        "subtitle": "FC Badalona Women-València CF / Lliga F / J13",
-        "description": "Després de trencar la ratxa negativa, amb una victòria contra el Dépor en l'anterior jornada, les badalonines volen aprofitar la visita de les últimes classificades per guanyar el quart partit en el campionat.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/8/1730389343680.jpg"
+        "start": "2026-12-09T01:14:25+01:00",
+        "stop": "2026-12-09T02:40:17+01:00",
+        "title": "Zona Champions",
+        "subtitle": "Post Barça-M. City / J6",
+        "description": "El bo i millor de la màxima competició de futbol continental de la mà del Departament d'Esports de Televisió de Catalunya. Viu tots els partits de la Lliga de Campions a 3Cat!",
+        "genre": "MAGAZINE",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/5/1793734126552.jpg"
       },
       {
-        "start": "2026-12-08T15:00:30+01:00",
-        "stop": "2026-12-08T15:32:08+01:00",
-        "title": "Catalunya des de l'aire",
-        "subtitle": "Les muntanyes",
-        "description": "Catalunya és màgica. Conté mar i terra, rius i muntanyes. En els seus milers de quilòmetres quadrats hi ha esglésies, castells, parcs... 'Catalunya des de l'aire' és un viatge per indrets que formen el passat, el present i el futur del país i dels seus habitants.'Catalunya des de l'aire' ofereix una visió bella i espectacular de les terres catalanes i dels seus habitants. Es tracta d'una sèrie divulgativa que vol mostrar als telespectadors el patrimoni cultural català. La sèrie, de 18 capítols, parteix del concepte de patrimoni integral, és a dir, de la suma dels vessants artístic, natural i antropològic, amb les corresponents indicacions històriques i literàries.La imatge del país, presa des de l'aire, projecta el conjunt i ofereix la successió de paisatges, monuments de diferents períodes i, com trobades a l'atzar del recorregut, celebracions i tradicions significatives dels diferents indrets. La música i la veu en off, amb pinzellades de l'àmbit històric i literari, acompanyen unes imatges que parlen per si soles.En conjunt, 'Catalunya des de l'aire' mostra la pluralitat d'elements i paisatges que formen la unitat del país, amb tota la riquesa de continguts, a vegades fins i tot contradictoris. Per aconseguir-ho, la sèrie parteix d'un guió elaborat per quatre professors d'universitat especialistes en el patrimoni històric i antropològic. A partir d'aquest guió s'elabora un complet joc d'imatges.'Catalunya des de l'aire' es va gravar durant gairebé un any, des del setembre del 97 fins a l'agost del 98, de manera que les diferents comarques mostren també com hi canvia el paisatge amb el pas de les estacions.El recorregut de 'Catalunya des de l'aire' comença al Barcelonès i, després de sobrevolar tot el país, es tanca amb un resum del més destacat del viatge.Fitxa tècnicaDirecció i realització: Xavier ManichIdea i direcció executiva: Germán RubiesProducció: Elena AlgarHistoriador: Salvador ClaramuntAdministrador gerent: Joan Cruel",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-09T02:40:17+01:00",
+        "stop": "2026-12-09T03:05:17+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-08T14:38:41+01:00",
-        "stop": "2026-12-08T14:57:32+01:00",
-        "title": "One piece",
-        "subtitle": "La princesa dels nans! La Manchérie està retinguda!",
-        "description": "Els tontattes aconsegueixen alliberar-se de la seva captivitat a la fàbrica de Smiles, però encara els fa falta descobrir on tenen tancada la princesa Mansherry. Mentrestant, la batalla entre en Franky i en Señor Pink fa un gir quan s'hi uneix la Daysa, l'encarregada de la seguretat de la fàbrica.",
+        "start": "2026-12-09T01:09:23+01:00",
+        "stop": "2026-12-09T01:30:54+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "La ximpanzé i jo",
+        "description": "El Chris està molt emocionat perquè han d'anar a fer una aventura amb un grup de ximpanzés. Però just abans de començar, es fa un esquinç al turmell i s'ha de quedar tot sol a la nau Tortuga fent repòs. Però la cosa no li anirà tan malament, perquè vindrà una cria de ximpanzé i l'ajudarà a entendre més coses d'aquests simis.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-08T14:57:32+01:00",
-        "stop": "2026-12-08T15:17:25+01:00",
-        "title": "One piece",
-        "subtitle": "Invencibles! El terrible escamot de trencacaps!",
-        "description": "La Nico Robin, la Rebecca i en Bartolomeo s'apropen al Turó de les flors, al quart nivell, però en Gladius els ataca de sobte amb les seves explosions i fa que la Robin i en Bartolomeo caiguin a un nivell inferior... allà són també en Ruffy i la resta, que ara s'han d'enfrontar a unes joguines gegants!",
+        "start": "2026-12-09T01:30:54+01:00",
+        "stop": "2026-12-09T01:50:50+01:00",
+        "title": "Viatges Pokémon",
+        "subtitle": "A totes, sempre!",
+        "description": "L'Ash i el Goh s'inscriuen a la Cursa Aventura de Captura Pokémon, a Alola, que consisteix a anar capturant Pokémon per passar els controls, mentre se segueix un circuit muntanyós fins a la meta. Quan els Germans A Totes reconeixen l'Ash, perquè és el campió de la Lliga d'Alola, llavors tothom hi posa moltes ganes. Els germans sempre hi posen el coll facin el que facin, i la cursa no n'és una excepció. Quan tots s'acosten a la meta, els nostres herois i els germans van frec a frec, però l'Ash i el Goh guanyen pels pèls. Mentrestant, el Team Rocket en fan una de les seves com sempre, però de sobte viuen una feliç trobada amb els seus amics d'Alola, plena d'emocions.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-08T14:03:07+01:00",
-        "stop": "2026-12-08T14:48:33+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El barnús",
-        "description": "La societat es podria dividir de moltes maneres, i una seria entre els que fan servir tovallola i els que es posen barnús. Aquí l'equip de les tovalloles té l'Àlex de capità, i el barnús estaria capitanejat per l'Arnau. Amb qui aneu vosaltres? Dediquem el capítol al barnús, més endavant ja el farem de la tovallola. Entra al local, a sobre d'una bicicleta i espantant tota la parròquia, Eloi Palau, campió del món de bicitrial. I sortim a passejar amb en Nevat per la tragèdia del Batàvia, un vaixell comercial neerlandès.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-09T01:02:03+01:00",
+        "stop": "2026-12-09T02:25:31+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "- Prometo fer bondat",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-08T14:48:33+01:00",
-        "stop": "2026-12-08T15:34:56+01:00",
-        "title": "La Renaixença",
-        "subtitle": "Millors moments - setmana 25",
-        "description": "Hem parlat del pírcing, el marcapassos, la torratxa i el barnús. Quatre objectes que aparentment no tenen res a veure, per això els hi hem dedicat capítols diferents. Hem rebut la visita de Patrick Urbano, Mariona Moya (funambulista), David Carabén i Eloi Palau (rider de bicitrial). I en aquest capítol de millors moments, hi trobareu alguns fragments de tots aquests moments perquè pugueu decidir per quin dels capítols d'aquesta setmana voleu començar a fer el repàs de tot el que ens ha passat.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-09T02:25:31+01:00",
+        "stop": "2026-12-09T02:47:09+01:00",
+        "title": "Roni",
+        "subtitle": "Visca l'art, fills de puta",
+        "description": "El Roni necessita calma i tranquil·litat per crear una pintura per a un important concurs. Fugint del seu taller i el seu nou veí, decideix anar a un retir artístic al Berguedà. El que havia de ser un lloc idíl·lic de pau i creació aviat es converteix en un malson quan els policies comencen a rodejar l'edifici amb intenció de detenir un artista. ",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       }
     ],
     "oca1": [],
