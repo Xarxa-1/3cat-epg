@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T02:13:33.093244+00:00",
+  "updated": "2026-12-10T16:53:23.729718+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-10T02:35:44+01:00",
-        "stop": "2026-12-10T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-10T17:37:05+01:00",
+        "stop": "2026-12-10T19:13:58+01:00",
+        "title": "La Selva",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.",
+        "genre": "MAGAZINE",
+        "image": "https://img.3cat.cat/multimedia/jpg/6/3/1725871608136.jpg"
       },
       {
-        "start": "2026-12-10T04:00:00+01:00",
-        "stop": "2026-12-10T04:59:59+01:00",
-        "title": "Blues a l'estudi",
-        "subtitle": "Cece Giannotti",
-        "description": "Cece Giannotti ja ens ha demostrat la seva destresa a l'hora de canviar d'estils i passar del rock al pop, o del jazz al blues sempre amb el seu segell inconfusible. Ara ens presenta el seu nou disc 'Deja Voodoo' amb arrels de Nova Orleans. L'acompanyen Francesc Chaparro a la percussió i teclats, Jordi Picazos a les guitarres i Matías Míguez al baix.",
-        "genre": "ALTRES",
+        "start": "2026-12-10T19:13:58+01:00",
+        "stop": "2026-12-10T20:15:00+01:00",
+        "title": "Atrapa'm si pots",
+        "subtitle": "",
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-10T01:00:00+01:00",
-        "stop": "2026-12-10T06:00:00+01:00",
+        "start": "2026-12-10T17:00:00+01:00",
+        "stop": "2026-12-10T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-10T06:00:00+01:00",
-        "stop": "2026-12-10T08:00:00+01:00",
+        "start": "2026-12-10T18:30:00+01:00",
+        "stop": "2026-12-10T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-10T02:53:25+01:00",
-        "stop": "2026-12-10T05:01:05+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Ratiopharm Ulm-Kids&Us Manresa / Eurocup / J9",
-        "description": "Els manresans, tercers classificats, visiten la pista d'un dels seus principals perseguidors. Al Nou Congost, es van imposar al conjunt alemany per 101 a 89. ",
+        "start": "2026-12-10T18:12:59+01:00",
+        "stop": "2026-12-10T20:00:13+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / 2n quarts de final femení",
+        "description": "La menorquina Gemma Triay i la madrilenya Alejandra Salazar s'enfronten a la portuguesa Sofia Araujo i la madrilenya Marta Ortega. La parella guanyadora es classifica per a la semifinal.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
       },
       {
-        "start": "2026-12-10T05:01:05+01:00",
-        "stop": "2026-12-10T06:43:10+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Zastal Zielona-FIATC Girona / Fiba Europe Cup / J8",
-        "description": "Els dos equips, empatats amb 5 victòries i 2 derrotes, necessiten guanyar per mantenir el liderat compartit del grup. A Fontajau, els gironins es van imposar als polonesos per 109-68. ",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/8/1791200744284.jpg"
+        "start": "2026-12-10T20:00:13+01:00",
+        "stop": "2026-12-10T21:40:46+01:00",
+        "title": "Pàdel",
+        "subtitle": "- Pàdel Premier Sant Jordi / 2n quarts de final masculí",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-10T03:10:31+01:00",
-        "stop": "2026-12-10T03:31:09+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Papa Ferotge",
-        "description": "Per evitar revelar la seva personalitat real, la Marinette li diu al Gat Noir que està enamorada d'ella. La confusió que es crea a continuació fa que el Tom, el pare de la Marinette, s'enfadi amb el Gat Noir, moment que aprofitarà l'Esfinx per convertir-lo en el Papa Ferotge, un malvat decidit a tenir captiva la seva filla per protegir-la de tots els mals.",
+        "start": "2026-12-10T17:48:09+01:00",
+        "stop": "2026-12-10T17:55:15+01:00",
+        "title": "Jasmine & Jambo",
+        "subtitle": "S'alça l'amor",
+        "description": "En Jambo sent una cançó que li recorda un antic amor i es queda encantat recordant vells temps. La Jasmine i els amics intenten fer-lo tornar a la realitat i li proposen tota mena de jocs, però no ho aconsegueixen. Al final, arriben a una conclusió: si ha sigut una música el que ha fet que en Jambo pugés als núvols, han de trobar una altra música que el faci baixar.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-10T03:31:09+01:00",
-        "stop": "2026-12-10T03:51:47+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Silenci",
-        "description": "Arriben a París el mànager Bob Roth i el seu fill, el discjòquei XY, un noi sense cap talent. Com que no tenen cap idea pel nou disc, acaben robant la melodia i els dissenys del grup que tenen la Rose, el Luka i els seus amics. Quan el Bob Roth es nega a reconèixer el robatori, el Luka s'enfada molt, i l'Esfinx aprofita aquesta ràbia per akumatitzar-lo.",
+        "start": "2026-12-10T17:55:15+01:00",
+        "stop": "2026-12-10T18:02:04+01:00",
+        "title": "Jasmine & Jambo",
+        "subtitle": "La gaita",
+        "description": "La MacLalalan és una Lalalà escocesa que visita Soundland i porta regals per a tothom. Però la Jasmine se sent molt decebuda amb el que li ha tocat, una gaita, perquè és un instrument que fa un so molt estrident i, quan sona, tothom fuig. La Jasmine haurà de parlar amb la MacLalalan per entendre l'instrument i saber com es toca. Gràcies a això, deixarà tothom meravellat.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-10T03:04:49+01:00",
-        "stop": "2026-12-10T03:27:32+01:00",
-        "title": "Roni",
-        "subtitle": "El quadern secret de Picasso",
-        "description": "Després d'un accident provocat pel Plensa que li deixa tot el material de pintura inservible, el Roni visita la seva botiga d'art de referència on per casualitat descobreix amagat un misteriós quadern escrit pel mateix Pablo Picasso amb indicacions per pintar una gran obra mestra. Gràcies al quadern, el Roni aconsegueix fer un quadre que deixa a tothom bocabadat. El problema és que pensant-se que era un trasto antic la seva mare li tira el quadern a les escombraries. El Roni i els seus amics viuran una gran aventura per trobar l'apreciat quadern al lloc més perillós i misteriós que existeix: L'abocador de Barcelona. ",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
-        "image": ""
+        "start": "2026-12-10T17:44:05+01:00",
+        "stop": "2026-12-10T17:59:37+01:00",
+        "title": "Les Feres",
+        "subtitle": "Los Sara Fontán",
+        "description": "La proposta musical de Los Sara Fontán parteix del diàleg imaginatiu i sempre en constant mutació de la bateria i les bases d'Edi Pou i el violí i els pedals de Sara Fontán. El duet ha trobat a través de nombrosos concerts pel territori i l'estranger un espai elàstic per improvisar, modular i fer créixer les seves composicions. Però encara que la naturalesa del seu so parteixi del moment capturat en viu, Los Sara Fontán tampoc han defugit les possibilitats d'experimentar dins de l'estudi amb el seu debut 'Queda pendiente'. Sara Fontán – violí i pedals Edi Pou – bateria i bases Clara Tena -moviment  'Elektra' 'Fats Cobra' 'Wall-E' 'Visita de obra'  Localització: enregistrat a Castellar de n'Hug, al Museu del Ciment Dia: dijous, 16 de maig del 2024    ",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"
       },
       {
-        "start": "2026-12-10T03:27:32+01:00",
-        "stop": "2026-12-10T03:50:15+01:00",
-        "title": "Roni",
-        "subtitle": "L'infern dels artistes",
-        "description": "És estiu i mentre tothom gaudeix la vida al màxim, el Roni està tancat al seu taller capficat a fer una gran obra mestra. És tal la seva obsessió per triomfar que acaba patint un greu accident pictòric i acaba a l'infern dels artistes. Un lloc on van a parar tots aquells artistes que han mort sense haver triomfat en vida. Però això el Roni no ho pot permetre i amb l'ajuda dels habitants d'aquell lloc viurà una gran aventura per intentar sortir d'aquell infern i complir el seu somni.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-10T17:59:37+01:00",
+        "stop": "2026-12-10T18:25:48+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Les illes Canàries. Els prodigis de l'enginy",
+        "description": "A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
