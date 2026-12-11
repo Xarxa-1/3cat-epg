@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T16:53:23.729718+00:00",
+  "updated": "2026-12-11T08:18:39.916803+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-10T17:37:05+01:00",
-        "stop": "2026-12-10T19:13:58+01:00",
-        "title": "La Selva",
+        "start": "2026-12-11T08:00:16+01:00",
+        "stop": "2026-12-11T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.",
-        "genre": "MAGAZINE",
-        "image": "https://img.3cat.cat/multimedia/jpg/6/3/1725871608136.jpg"
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-10T19:13:58+01:00",
-        "stop": "2026-12-10T20:15:00+01:00",
-        "title": "Atrapa'm si pots",
+        "start": "2026-12-11T10:30:00+01:00",
+        "stop": "2026-12-11T13:55:00+01:00",
+        "title": "Tot es mou",
         "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
+        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
+        "genre": "MAGAZINE",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-10T17:00:00+01:00",
-        "stop": "2026-12-10T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-11T08:00:00+01:00",
+        "stop": "2026-12-11T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-10T18:30:00+01:00",
-        "stop": "2026-12-10T20:00:00+01:00",
+        "start": "2026-12-11T10:30:00+01:00",
+        "stop": "2026-12-11T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,60 +83,60 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-10T18:12:59+01:00",
-        "stop": "2026-12-10T20:00:13+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / 2n quarts de final femení",
-        "description": "La menorquina Gemma Triay i la madrilenya Alejandra Salazar s'enfronten a la portuguesa Sofia Araujo i la madrilenya Marta Ortega. La parella guanyadora es classifica per a la semifinal.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
+        "start": "2026-12-11T08:45:33+01:00",
+        "stop": "2026-12-11T09:22:47+01:00",
+        "title": "Aire Lliure",
+        "subtitle": "Queralt Castellet",
+        "description": "Queralt Castellet, primera medalla catalana en uns jocs olímpics d'hivern, serà la convidada d''Aire lliure' deTV3. Núria Picas portarà la Queralt a escalar una de les agulles més carismàtiques de Montserrat, el Cavall Bernat. En la segona part del programa Castellet convencerà la Núria perquè es calci una taula de surf sobre aigua al pantà de Sau.",
+        "genre": "REPORTATGES",
+        "image": ""
       },
       {
-        "start": "2026-12-10T20:00:13+01:00",
-        "stop": "2026-12-10T21:40:46+01:00",
-        "title": "Pàdel",
-        "subtitle": "- Pàdel Premier Sant Jordi / 2n quarts de final masculí",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-11T09:22:47+01:00",
+        "stop": "2026-12-11T09:57:15+01:00",
+        "title": "Aire Lliure",
+        "subtitle": "Jordi Buch",
+        "description": "Jordi Buch, de 38 anys, té una pseudoacondroplàsia, una malaltia minoritària que afecta el creixement i que provoca tota mena de dolors muscular i malformacions.Malgrat els 1,45 m d'alçada, Jordi Buch és un ciclista consumat que ha participat en nombroses aventures per tot el mon, però que últimament ha saltat a la fama per les seves participacions en la Titan Desert, una de les competicions de BTT més dures.",
+        "genre": "REPORTATGES",
         "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-10T17:48:09+01:00",
-        "stop": "2026-12-10T17:55:15+01:00",
-        "title": "Jasmine & Jambo",
-        "subtitle": "S'alça l'amor",
-        "description": "En Jambo sent una cançó que li recorda un antic amor i es queda encantat recordant vells temps. La Jasmine i els amics intenten fer-lo tornar a la realitat i li proposen tota mena de jocs, però no ho aconsegueixen. Al final, arriben a una conclusió: si ha sigut una música el que ha fet que en Jambo pugés als núvols, han de trobar una altra música que el faci baixar.",
+        "start": "2026-12-11T09:04:27+01:00",
+        "stop": "2026-12-11T09:27:16+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i els set samurais",
+        "description": "Després d'haver llegit una història dels samurais a l'escola, la Teresa s'obsessiona per saber què és un samurai. És per això que la Bruixa Avorrida decideix enviar les tres nenes al conte dels set samurais. Allà es trobaran amb l'heroi de la història, un jove aspirant a samurai que viu en una ciutat que contínuament és saquejada pels bandits.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-10T17:55:15+01:00",
-        "stop": "2026-12-10T18:02:04+01:00",
-        "title": "Jasmine & Jambo",
-        "subtitle": "La gaita",
-        "description": "La MacLalalan és una Lalalà escocesa que visita Soundland i porta regals per a tothom. Però la Jasmine se sent molt decebuda amb el que li ha tocat, una gaita, perquè és un instrument que fa un so molt estrident i, quan sona, tothom fuig. La Jasmine haurà de parlar amb la MacLalalan per entendre l'instrument i saber com es toca. Gràcies a això, deixarà tothom meravellat.",
+        "start": "2026-12-11T09:27:16+01:00",
+        "stop": "2026-12-11T09:49:54+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i Gutenberg",
+        "description": "Gràcies a la Bruixa Avorrida, les Bessones ajuden un extravagant professor a guanyar una estranya carrera per la història de la impremta. Des d'Egipte, passant per més de mil peripècies, les nenes arribaran a casa del professor Gutenberg. I faran tots els possibles perquè sigui ell, i no el trampós del Doctor Klaus, qui guanyi el gran premi.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-10T17:44:05+01:00",
-        "stop": "2026-12-10T17:59:37+01:00",
-        "title": "Les Feres",
-        "subtitle": "Los Sara Fontán",
-        "description": "La proposta musical de Los Sara Fontán parteix del diàleg imaginatiu i sempre en constant mutació de la bateria i les bases d'Edi Pou i el violí i els pedals de Sara Fontán. El duet ha trobat a través de nombrosos concerts pel territori i l'estranger un espai elàstic per improvisar, modular i fer créixer les seves composicions. Però encara que la naturalesa del seu so parteixi del moment capturat en viu, Los Sara Fontán tampoc han defugit les possibilitats d'experimentar dins de l'estudi amb el seu debut 'Queda pendiente'. Sara Fontán – violí i pedals Edi Pou – bateria i bases Clara Tena -moviment  'Elektra' 'Fats Cobra' 'Wall-E' 'Visita de obra'  Localització: enregistrat a Castellar de n'Hug, al Museu del Ciment Dia: dijous, 16 de maig del 2024    ",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"
+        "start": "2026-12-11T08:25:30+01:00",
+        "stop": "2026-12-11T09:20:48+01:00",
+        "title": "Katalonski",
+        "subtitle": "Moscou",
+        "description": "El Halldor anirà a Moscou enmig d'una tempesta de neu històrica. El presentador regalarà flors a diverses noies, una tradició d'allà. Marina Barinova explicarà un conte de titelles en què en Halldor és el protagonista; Svetlana Rúdnik el meravellarà amb els seu art flamenc; amb Mikhail Khaminsky en Halldor jugarà a un joc de preguntes i respostes difícils i en rus; Alexnadra Freydkina explicarà el seu gran amor per Barcelona i, amb Diana Narodnaya, Halldor es batrà en un duel amb espasa a mort... de riure.",
+        "genre": "Docu-Entreteniment",
+        "image": ""
       },
       {
-        "start": "2026-12-10T17:59:37+01:00",
-        "stop": "2026-12-10T18:25:48+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Les illes Canàries. Els prodigis de l'enginy",
-        "description": "A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.",
+        "start": "2026-12-11T09:20:48+01:00",
+        "stop": "2026-12-11T09:47:44+01:00",
+        "title": "Viure als Pirineus",
+        "subtitle": "Un fotògraf dels Pirineus (Tardor - Hivern)",
+        "description": "Francesc Guillamet (Met ) és un fotògraf de prestigi i un home força solitari que viu intensament el territori comprès entre Figueres i Perpinyà.Malgrat l'experiència i ser el fotògraf de grans cuiners, a en Met no sempre li és fàcil trobar la inspiració i aconseguir les fotografies demanades. Avui ha de treballar amb unes oques rebels, demà ha d'encarar una altra sessió de fotografia de cuina a Perpinyà i amb la Maribel han de resoldre un nou repte amb models poc habituals.Una vegada fetes les fotografies cal fer els retocs, una part pràcticament desconeguda de la seva feina. Les de cuina les fa amb la Cati, una altra de les persones amb qui treballa des de fa molts anys. Una vegada lliurats els treballs d'encàrrec, en Met torna a l'altre tipus de fotografia que li agrada. Per fer-les, la moto li és essencial i el protagonista és el paisatge d'hivern. En la llum canviant troba la instantània del que vol transmetre i, alhora, decideix que ja té tot el material per a l'exposició que fa mesos que està preparant per a la llibreria Torcatis de Perpinyà.Sempre compta amb la complicitat del seu amic Roger i junts ultimen com mostraran al públic la filosofia i l'art que comparteixen.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
