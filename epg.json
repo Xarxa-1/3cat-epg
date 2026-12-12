@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T01:44:16.940757+00:00",
+  "updated": "2026-12-12T16:05:55.940440+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-12T01:40:05+01:00",
-        "stop": "2026-12-12T03:00:01+01:00",
-        "title": "Mésnit",
-        "subtitle": "",
-        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
-        "genre": "DEBAT",
+        "start": "2026-12-12T15:40:50+01:00",
+        "stop": "2026-12-12T17:57:34+01:00",
+        "title": "Tarda de cine",
+        "subtitle": "20.000 espècies d'abelles",
+        "description": "Cocó, de vuit anys, no encaixa amb les expecta6ves dels altres i no entén per què. Tots al seu voltant insisteixen a anomenar-lo Aitor però no es reconeix en aquest nom. La seva mare Ane aprofitarà les vacances per viatjar amb els seus tres fills a la casa materna, on resideix la seva mare Lita i la seva 6eta Lourdes, estretament lligada a la cria d'abelles. Aquest es6u, que canviarà les seves vides, obligarà aquestes dones de tres generacions molt diferents a enfrontar-se als dubtes i els temors.Guió i Direcció: Estibaliz Urresola SolagurenIntèrprets: Patrica López Arnaiz, Sofía Otero, Ane Gabarain, Itziar Lazkano, Martxelo Rubio, Unax HaydenDirecció fotografia: Gina FerrerCompositora: Aránzazu CallejaCoproducció de Gariza Films i Inicia Films?amb la producció associada de Sirimiri Films i la participació d'EITB, RTVE, Movistar Plus+, 3Cat, Govern Basc, Diputació Foral d'Àlava; el finançament de l'ICAA i la col·laboració de la Diputació Foral De Bizkaia.",
+        "genre": "PEL·LÍCULA / TELEFILM",
         "image": ""
       },
       {
-        "start": "2026-12-12T03:00:01+01:00",
-        "stop": "2026-12-12T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-12T17:57:05+01:00",
+        "stop": "2026-12-12T18:48:46+01:00",
+        "title": "Infidels",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "L'Arlet, obsessionada amb la Francina, i sentint-se culpable de cara a la Dani, decideix arribar a un punt intermedi i proposa a la Dani de fer un trio. La Lídia i el Toni discuteixen sobre la forma d'educar el Manu, cada cop més problemàtic. La Lídia acaba decidint que el millor és que el noi vagi a veure el Salva, el seu soci i expert en aquest tipus de temes. La Cruz i la Paula tornen a recuperar la confiança i la Paula torna a cuidar la nena. En una de les seves passejades pel parc, coneix un home atractiu que se li acosta... És el Jesús, a qui la Paula no coneix. La Joana decideix passar pàgina a la seva vida i, després d'aconseguir que el Pep faci de cangur dels seus fills, té una cita amb l'Hèctor, el monitor de la piscina... I aquest mateix dia, el Peter torna a la ciutat.",
+        "genre": "TELESÈRIE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-12T01:00:00+01:00",
-        "stop": "2026-12-12T06:00:00+01:00",
+        "start": "2026-12-12T16:30:00+01:00",
+        "stop": "2026-12-12T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-12T06:00:00+01:00",
-        "stop": "2026-12-12T07:00:00+01:00",
+        "start": "2026-12-12T18:30:00+01:00",
+        "stop": "2026-12-12T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,66 +83,86 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-12T02:34:57+01:00",
-        "stop": "2026-12-12T04:00:21+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Barça Atlètic-Reial Madrid B / Lliga U / J13",
-        "description": "Els filials s'enfronten al campionat que disputen les joves promeses júniors dels equips de la Lliga Endesa. Els blaugranes, que van guanyar 80-84 a Madrid, lideren el grup A amb dues victòries més que els blancs.",
+        "start": "2026-12-12T16:01:00+01:00",
+        "stop": "2026-12-12T17:30:00+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / 2a semifinal femenina",
+        "description": "Semifinal femenina del torneig barceloní, l'última prova del 2026 al campionat de Premier Padel. ",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/8/0/1698775546608.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
       },
       {
-        "start": "2026-12-12T04:00:21+01:00",
-        "stop": "2026-12-12T05:28:45+01:00",
-        "title": "Tot Costa",
-        "subtitle": "Flick, 2031?",
-        "description": "El president del Barça vol renovar Flick fins al 2031. En donem tots els detalls amb Ramon Salmurri i ho analitzem amb Bernat Soler, Gemma Herrero i Ferran Correas. Fem la prèvia del Màlaga-Barça amb Àngel Morales, que segueix l'equip andalús com a analista, i amb la caçatalents, Andrea Orts, investiguem els jugadors de futur del Mundial sub-17. ",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+        "start": "2026-12-12T17:30:00+01:00",
+        "stop": "2026-12-12T18:22:27+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Prèvia Màlaga-Barça / J16",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-12T02:30:11+01:00",
-        "stop": "2026-12-12T02:50:49+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Gamer 2.0",
-        "description": "El Max ha dissenyat un videojoc nou i té ganes de provar-lo amb els seus amics, però tots tenen unes vides molt atrafegades i no poden estar per ell. Això ho aprofita l'Esfinx per convertir el Max un altre cop en el malvat Gamer, però en una versió 2.0.",
+        "start": "2026-12-12T16:56:57+01:00",
+        "stop": "2026-12-12T17:19:16+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "El temible equip revelació!",
+        "description": "El Nankatsu i el Hirado s'enfronten per aconseguir un lloc a les semifinals. Encara que es pensen que el Hirado té poca eficàcia ofensiva, el Jito ataca amb la força d'un camió i fa una combinació amb el Sano per sorprendre el Nankatsu i marcar.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-12T02:50:49+01:00",
-        "stop": "2026-12-12T03:11:27+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Climatika 2",
-        "description": "En aquest episodi, que és una mena de resum d'episodis anteriors, torna a entrar en acció la Climatika, que provoca un caos a París després de ser akumatitzada, però al mateix temps l'Adrien es planteja si la noia que ha respost a la seva poesia de Sant Valentí podria ser la Marinette.",
+        "start": "2026-12-12T17:19:16+01:00",
+        "stop": "2026-12-12T17:39:39+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "El Tsubasa, el fènix",
+        "description": "Després que el Nankatsu hagi encaixat tres gols, el Tsubasa entén que l'única forma de remuntar és dominant el Xut amb Efecte. El Jito, impressionat pel xut del Tsubasa, decideix que és un rival a què paga la pena derrotar.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-12T01:52:00+01:00",
-        "stop": "2026-12-12T03:14:57+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "El rei dels assassins",
-        "description": "EL REI DELS ASSASSINS 'King of Killers'Direcció: Kevin GreviouxGuió: Kevin GreviouxProducció: BondIt, Buffalo 8 Productions, Channel 56 Films, Creative Tank Ink, Dovetale Media, Slater Brothers Entertainment, Red Sea Media, Redbox EntertainmentAny: 2023Durada: 92País: Estats UnitsMúsica: Kevon CroninFotografia: Paul SudermanIntèrprets: Frank Grillo, Stephen Dorff, Alain Moussi, Shannon Kook, Kevin Grevioux, Georges St-Pierre, Gianni Capaldi, Ryan TarranEl Garan forma part d'un grup de sicaris internacionals contractats per eliminar l'assassí més perillós del món, només per descobrir que són ells els que estan sent perseguits.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1755287293860.jpg"
+        "start": "2026-12-12T16:07:33+01:00",
+        "stop": "2026-12-12T17:06:36+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Copenhaguen",
+        "description": "A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-12T03:14:57+01:00",
-        "stop": "2026-12-12T04:52:47+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "Amanda",
-        "description": "AMANDA 'Amanda'Direcció: Mikhaël HersGuió: Maude Ameline, Mikhaël HersProducció: Nord-Ouest Films, arte France Cinéma, Pyramide Films, MK2 Films, Canal+, Ciné+, La Banque Postale Image, Sofica Manon, CNC, Région Languedoc-Roussillon-Midi PyrénéesAny: 2018Durada: 107País: FrançaMúsica: Anton SankoFotografia: Sébastien BuchmannIntèrprets: Vincent Lacoste, Isaure Multrier, Stacy Martin, Ophélia Kolb, Marianne Basler, Jonathan Cohen, Nabiha Akkari, Greta Scacchi, Bakary Sangaré, Claire Tran, Elli Medeiros, Zoe Bruneau, Lily Bensliman, Raphaël Thierry, Leah Lapiower, Luke Haines, Lawrence Valin, Carole Rochet, Jeanne Candel, Lisa Wisznia, Missia Piccoli, David Olivier Fischer, Christopher Koderisch, Lennart ZyngaEn David és un noi de 24 anys que viu a París i que es dedica a gaudir del present. Es guanya la vida amb feinetes i evita prendre decisions que l'obliguin a comprometre's. És solitari i somiador. Un dia s'enamora de la Léna, una veïna que acaba d'arribar a la ciutat. Però la seva tranquil·la vida canvia de cop quan la seva germana gran mor brutalment en un atemptat. De sobte, resulta que en David és l'única persona que es pot responsabilitzar de l'Amanda, la seva neboda de set anys.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/5/1787837660557.jpg"
+        "start": "2026-12-12T17:06:36+01:00",
+        "stop": "2026-12-12T17:57:20+01:00",
+        "title": "El gran camí",
+        "subtitle": "El Camí del Kumano",
+        "description": "Viatgem est enllà per descobrir el Kumano Kodo, una antiga ruta de pelegrinatge que travessa les muntanyes sagrades i els temples de Kumano, a la península de Kii, i que ens porta pel Japó antic i rural mitjançant un camí espiritual de purificació.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
-    "oca1": [],
-    "oca2": [],
+    "oca1": [
+      {
+        "start": "2026-12-12T16:22:00+01:00",
+        "stop": "2026-12-12T18:21:55+01:00",
+        "title": "E3D",
+        "subtitle": "- Pàdel Premier Sant Jordi / 2a semifinal femenina",
+        "description": "Semifinal masculina del torneig barceloní, que posa el punt final al circuit de Premier Padel 2026. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
+      }
+    ],
+    "oca2": [
+      {
+        "start": "2026-12-12T16:35:27+01:00",
+        "stop": "2026-12-12T18:35:22+01:00",
+        "title": "Futbol",
+        "subtitle": "- Madrid CFF-FC Badalona Women / Lliga F / J14",
+        "description": "Si aconsegueixen la victòria, que seria la 3a consecutiva, les badalonines podrien pujar fins a la 8a posició. Les madrilenyes són 5es amb 5 punts més.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/8/1730389343680.jpg"
+      }
+    ],
     "oca3": [],
     "oca4": []
   }
