@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T16:05:55.940440+00:00",
+  "updated": "2026-12-13T06:24:12.063681+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-12T15:40:50+01:00",
-        "stop": "2026-12-12T17:57:34+01:00",
-        "title": "Tarda de cine",
-        "subtitle": "20.000 espècies d'abelles",
-        "description": "Cocó, de vuit anys, no encaixa amb les expecta6ves dels altres i no entén per què. Tots al seu voltant insisteixen a anomenar-lo Aitor però no es reconeix en aquest nom. La seva mare Ane aprofitarà les vacances per viatjar amb els seus tres fills a la casa materna, on resideix la seva mare Lita i la seva 6eta Lourdes, estretament lligada a la cria d'abelles. Aquest es6u, que canviarà les seves vides, obligarà aquestes dones de tres generacions molt diferents a enfrontar-se als dubtes i els temors.Guió i Direcció: Estibaliz Urresola SolagurenIntèrprets: Patrica López Arnaiz, Sofía Otero, Ane Gabarain, Itziar Lazkano, Martxelo Rubio, Unax HaydenDirecció fotografia: Gina FerrerCompositora: Aránzazu CallejaCoproducció de Gariza Films i Inicia Films?amb la producció associada de Sirimiri Films i la participació d'EITB, RTVE, Movistar Plus+, 3Cat, Govern Basc, Diputació Foral d'Àlava; el finançament de l'ICAA i la col·laboració de la Diputació Foral De Bizkaia.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": ""
-      },
-      {
-        "start": "2026-12-12T17:57:05+01:00",
-        "stop": "2026-12-12T18:48:46+01:00",
-        "title": "Infidels",
-        "subtitle": "",
-        "description": "L'Arlet, obsessionada amb la Francina, i sentint-se culpable de cara a la Dani, decideix arribar a un punt intermedi i proposa a la Dani de fer un trio. La Lídia i el Toni discuteixen sobre la forma d'educar el Manu, cada cop més problemàtic. La Lídia acaba decidint que el millor és que el noi vagi a veure el Salva, el seu soci i expert en aquest tipus de temes. La Cruz i la Paula tornen a recuperar la confiança i la Paula torna a cuidar la nena. En una de les seves passejades pel parc, coneix un home atractiu que se li acosta... És el Jesús, a qui la Paula no coneix. La Joana decideix passar pàgina a la seva vida i, després d'aconseguir que el Pep faci de cangur dels seus fills, té una cita amb l'Hèctor, el monitor de la piscina... I aquest mateix dia, el Peter torna a la ciutat.",
-        "genre": "TELESÈRIE",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-12T16:30:00+01:00",
-        "stop": "2026-12-12T18:30:00+01:00",
+        "start": "2026-12-13T07:00:00+01:00",
+        "stop": "2026-12-13T09:30:01+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +52,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-12T18:30:00+01:00",
-        "stop": "2026-12-12T20:00:00+01:00",
+        "start": "2026-12-13T09:30:01+01:00",
+        "stop": "2026-12-13T14:30:00+01:00",
+        "title": "La Marató de 3Cat",
+        "subtitle": "La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars",
+        "description": "Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.",
+        "genre": "ESPECIALS",
+        "image": "https://img.3cat.cat/multimedia//jpg/6/8/1794311523986.jpg"
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-13T07:00:00+01:00",
+        "stop": "2026-12-13T10:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-13T10:00:00+01:00",
+        "stop": "2026-12-13T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,86 +83,66 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-12T16:01:00+01:00",
-        "stop": "2026-12-12T17:30:00+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / 2a semifinal femenina",
-        "description": "Semifinal femenina del torneig barceloní, l'última prova del 2026 al campionat de Premier Padel. ",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
-      },
-      {
-        "start": "2026-12-12T17:30:00+01:00",
-        "stop": "2026-12-12T18:22:27+01:00",
+        "start": "2026-12-13T06:51:22+01:00",
+        "stop": "2026-12-13T08:22:33+01:00",
         "title": "Gol a gol",
-        "subtitle": "Prèvia Màlaga-Barça / J16",
+        "subtitle": "Anàlisi de la jornada / J16 / Dissabte",
         "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
         "genre": "MAGAZINE",
         "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
+      },
+      {
+        "start": "2026-12-13T08:22:33+01:00",
+        "stop": "2026-12-13T08:44:11+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-12T16:56:57+01:00",
-        "stop": "2026-12-12T17:19:16+01:00",
-        "title": "Capità Tsubasa. Campions",
-        "subtitle": "El temible equip revelació!",
-        "description": "El Nankatsu i el Hirado s'enfronten per aconseguir un lloc a les semifinals. Encara que es pensen que el Hirado té poca eficàcia ofensiva, el Jito ataca amb la força d'un camió i fa una combinació amb el Sano per sorprendre el Nankatsu i marcar.",
+        "start": "2026-12-13T07:20:04+01:00",
+        "stop": "2026-12-13T07:31:10+01:00",
+        "title": "L'abella Maia",
+        "subtitle": "Polsim d'ales",
+        "description": "La Maia, sense voler, ha mullat les ales a la Beatrice. Però el pitjor de tot és que, quan ha intentat eixugar-les-hi, li ha fet perdre el polsim, que és el que fa que les ales de les papallones brillin al sol i els donin aquells colors tan bonics. Ara la Maia i en Willi l'hauran d'ajudar a trobar més polsim abans que arribi l'hora de fer el gran ball! Però d'on el trauran?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-12T17:19:16+01:00",
-        "stop": "2026-12-12T17:39:39+01:00",
-        "title": "Capità Tsubasa. Campions",
-        "subtitle": "El Tsubasa, el fènix",
-        "description": "Després que el Nankatsu hagi encaixat tres gols, el Tsubasa entén que l'única forma de remuntar és dominant el Xut amb Efecte. El Jito, impressionat pel xut del Tsubasa, decideix que és un rival a què paga la pena derrotar.",
+        "start": "2026-12-13T07:31:10+01:00",
+        "stop": "2026-12-13T07:42:18+01:00",
+        "title": "L'abella Maia",
+        "subtitle": "Ballant amb abelles",
+        "description": "Avui la Maia s'ha interessat per la dansa de les abelles, que és molt important a l'hora de sortir a recol·lectar pol·len. A més, ara hi ha tantes abelles menudes, que no hi ha menjar per a tothom! D'entrada, no se'n surt, però aviat en Flip li ensenyarà uns quants truquets que potser fins i tot l'ajudaran a descobrir un camp de flors que podria solucionar tots els problemes del rusc!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-12T16:07:33+01:00",
-        "stop": "2026-12-12T17:06:36+01:00",
-        "title": "Els caps de setmana llargs d'en Rick Stein",
-        "subtitle": "Copenhaguen",
-        "description": "A Copenhaguen, on s'allotja en una barca flotant, en Rick aprendrà unes quantes coses sobre la nova cuina nòrdica, un fenomen que ha portat la gastronomia danesa i l'interès dels danesos pel menjar a un altre nivell. Parlarà amb xefs innovadors, coneixerà una actriu que admira molt, visitarà un museu d'escultures, una església molt singular i els Jardins de Tivoli, i tastarà alguns plats emblemàtics del país, com l''smørrebrød' -pa amb coses- o els 'frikadellen' -bunyols de peix-.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-13T06:57:48+01:00",
+        "stop": "2026-12-13T07:23:02+01:00",
+        "title": "Quèquicom",
+        "subtitle": "qqc i ... Descobriments (1)",
+        "description": "'Quèquicom' tornarà dimecres amb un segon monogràfic del nou format titulat 'Quèquicom i...', que en dos capítols, emesos el primer dimecres de mes, permet als espectadors aprofundir en un tema específic a partir dels fragments de programes anteriors que s'hi refereixin. Si el primer monogràfic va ser sobre la masia, aquest es referirà als descobriments que han fet més còmoda la vida de les persones. Seran, en total, 25 descobriments.En aquest primer capítol del monogràfic 'Quèquicom i els descobriments' s'explica: que la idea del velcro neix imitant unes llavors; que del mata-rates se'n va fer anticoagulant d'ús medicinal gràcies a una història d'amor frustrat; que la comunitat científica va fer impossible la vida al doctor Semmelweiss, descobridor de l'asèpsia; la singular i tràgica història de Thomas Midgley, inventor de dues coses devastadores per al medi ambient (la gasolina amb plom, que és tòxic, i els gasos CFC, que provoquen efecte hivernacle); i el descobriment de la radiació atòmica.",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       },
       {
-        "start": "2026-12-12T17:06:36+01:00",
-        "stop": "2026-12-12T17:57:20+01:00",
-        "title": "El gran camí",
-        "subtitle": "El Camí del Kumano",
-        "description": "Viatgem est enllà per descobrir el Kumano Kodo, una antiga ruta de pelegrinatge que travessa les muntanyes sagrades i els temples de Kumano, a la península de Kii, i que ens porta pel Japó antic i rural mitjançant un camí espiritual de purificació.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-13T07:23:02+01:00",
+        "stop": "2026-12-13T07:49:27+01:00",
+        "title": "Quèquicom",
+        "subtitle": "No t'ho creguis a la primera",
+        "description": "La màgia dels efectes visuals serà mostrada a 'Quèquicom'. Amb el reportatge de Samantha Vall i Lluís de Baldomero, titulat 'No t'ho creguis a la primera', el programa científic del 33 explicarà els resultats de l'aplicació d'efectes visuals, molt de moda sobretot per internet.En una part del reportatge es veu com la reportera Samantha Vall és atropellada per un cotxe mentre està parlant a càmera. És un accident molt impactant perquè el cotxe l'arrossega carrer avall.... o potser no. Finalment, es veu que tot és mentida. A partir d'aquestes imatges, l'equip del programa ha recreat una situació per demostrar que no t'ho pots creure tot a la primera. Una empresa capdavantera en tractament d'imatge, Glassworks, ajuda l'equip de reporters a fer que tot sembli real.Cada vegada més, amb les noves tecnologies, és més fàcil crear històries, i fins i tot fer-les passar per reals. A 'Quèquicom' s'ensenyen alguns trucs per canviar la realitat que ens envolta i enganyar l'espectador.També donen una classe de llenguatge audiovisual a uns nens de l'escola Sant Ignasi de Barcelona. Un personatge que fa d'explorador actua davant dels nens mentre la Samantha el grava i les imatges també es reprodueixen en una televisió. El grup ha de comparar el que fa el personatge amb el que veuen per la tele. I s'adonen que escalar una paret és simplement arrossegar-se per terra i inclinar la càmera.Els efectes també poden ajudar a explicar millor una història sense tergiversar-la. És el cas del chroma que s'utilitza als informatius. La Samantha xerra amb el corresponsal a París de TV3, Toni Cruanyes, i explica per què es pot incrustar la imatge que es vulgui damunt un color predeterminat. Habitualment, aquest color predeterminat és un to de verd que costa de trobar a la natura. Per exemple, la pell humana no el té, aquest to. Electrònicament, es diu a la càmera que tot el que tingui aquest to de verd el faci transparent. A partir de llavors ja es pot incrustar la imat",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       }
     ],
-    "oca1": [
-      {
-        "start": "2026-12-12T16:22:00+01:00",
-        "stop": "2026-12-12T18:21:55+01:00",
-        "title": "E3D",
-        "subtitle": "- Pàdel Premier Sant Jordi / 2a semifinal femenina",
-        "description": "Semifinal masculina del torneig barceloní, que posa el punt final al circuit de Premier Padel 2026. ",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
-      }
-    ],
-    "oca2": [
-      {
-        "start": "2026-12-12T16:35:27+01:00",
-        "stop": "2026-12-12T18:35:22+01:00",
-        "title": "Futbol",
-        "subtitle": "- Madrid CFF-FC Badalona Women / Lliga F / J14",
-        "description": "Si aconsegueixen la victòria, que seria la 3a consecutiva, les badalonines podrien pujar fins a la 8a posició. Les madrilenyes són 5es amb 5 punts més.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/8/1730389343680.jpg"
-      }
-    ],
+    "oca1": [],
+    "oca2": [],
     "oca3": [],
     "oca4": []
   }
