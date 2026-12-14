@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T22:01:45.877843+00:00",
+  "updated": "2026-12-14T09:58:30.199965+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-13T22:09:01+01:00",
-        "stop": "2026-12-14T01:44:27+01:00",
-        "title": "La Marató de 3Cat",
-        "subtitle": "- La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-14T10:38:34+01:00",
+        "stop": "2026-12-14T13:55:00+01:00",
+        "title": "Tot es mou",
+        "subtitle": "",
+        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
+        "genre": "MAGAZINE",
         "image": ""
       },
       {
-        "start": "2026-12-14T01:44:27+01:00",
-        "stop": "2026-12-14T03:30:00+01:00",
-        "title": "Notícies 3/24",
+        "start": "2026-12-14T13:55:00+01:00",
+        "stop": "2026-12-14T14:30:00+01:00",
+        "title": "Telenotícies comarques",
         "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-13T23:00:00+01:00",
-        "stop": "2026-12-14T00:30:00+01:00",
+        "start": "2026-12-14T10:30:00+01:00",
+        "stop": "2026-12-14T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-14T00:30:00+01:00",
-        "stop": "2026-12-14T01:00:00+01:00",
+        "start": "2026-12-14T12:00:00+01:00",
+        "stop": "2026-12-14T13:55:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-13T22:56:55+01:00",
-        "stop": "2026-12-14T00:33:07+01:00",
+        "start": "2026-12-14T10:28:44+01:00",
+        "stop": "2026-12-14T11:12:58+01:00",
+        "title": "Els habitants de la fi del món",
+        "subtitle": "Irlanda",
+        "description": "En Ben viatja a l'illa Great Blasket, a la costa irlandesa. Allà passa uns dies amb en Dan i l'Emily, una parella londinenca que tenen una feina extraordinària: són els cuidadors de les illes de l'irregular frontera occidental d'Europa. Per aconseguir-la, han hagut de superar 40.000 candidats més. En Ben és testimoni de l'adaptació de la parella a la vida aïllada, tot el que han aconseguit sense cap mena d'experiència i, també, on els pot conduir aquest salt de fe. En Ben arregla una bomba d'aigua, agafa ovelles, recull algues i neda amb foques a les aigües clares de l'Atlàntic. També coneix el passat extraordinari de l'illa i l'home que va triar en Dan i l'Emily per dirigir l'illa, amb qui recorren el camí precari que cal fer per aconseguir subministraments per a l'illa. Envoltat de penya-segats i batut per les tempestes, en Ben s'adona que l'illa Great Blasket és un lloc que nodreix l'esperit i ens recorda el poder de la natura.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
+      },
+      {
+        "start": "2026-12-14T11:12:58+01:00",
+        "stop": "2026-12-14T12:57:00+01:00",
         "title": "Gol a gol",
         "subtitle": "Anàlisi de la jornada / J16 / Diumenge",
         "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
         "genre": "MAGAZINE",
         "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
-      },
-      {
-        "start": "2026-12-14T00:33:07+01:00",
-        "stop": "2026-12-14T00:49:58+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-13T22:55:24+01:00",
-        "stop": "2026-12-13T23:06:09+01:00",
-        "title": "La tropa del corral",
-        "subtitle": "Com un conill dalt d'un arbre",
-        "description": "Les cacatues truquen la Tropa del Corral perquè en Prince s'ha quedat atrapat dalt de tot d'un arbre a la plaça major i els seus miols les faran parar boges. La Maggie, sense pensar-ho gaire, puja l'arbre per salvar el Prince, però un cop dalt de tot descobreix que li fan por les altures i no en pot baixar! Ara la Tropa haurà de buscar la manera de salvar-los a tots dos.",
+        "start": "2026-12-14T10:51:15+01:00",
+        "stop": "2026-12-14T11:01:48+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "La Patrulla queda clavada",
+        "description": "El camió de bombers d'en Marshall es torna magnètic i provoca un autèntic caos metàl·lic!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-13T23:06:09+01:00",
-        "stop": "2026-12-13T23:16:59+01:00",
-        "title": "La tropa del corral",
-        "subtitle": "Perduda a Correus",
-        "description": "L'Agnes truca molt nerviosa. Els seus amos han confós la closca d'en Reggie amb un bol i l'han enviat com a regal de noces. La Flo, la Maggie i en Jo passen a l'acció i decideixen buscar el carter per canviar la closca per un altre paquet. Mentrestant, en Clive i en Billy vigilen en Reggie, que vol recuperar la closca tot sol com sigui.",
+        "start": "2026-12-14T11:01:48+01:00",
+        "stop": "2026-12-14T11:12:21+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "La Patrulla rescata el Patrullabús",
+        "description": "En Danny torna a fer-ne una de les seves i va a parar al mar amb el Patrullabús, però per sort els cadells poden salvar-lo a ell abans que s'enfonsi.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-13T22:04:16+01:00",
-        "stop": "2026-12-13T23:32:46+01:00",
-        "title": "L'últim iglú",
-        "subtitle": "L'últim iglú",
-        "description": "Documentar l'enginyós ofici de la construcció d'iglús abans que sigui massa tard; aquesta pel·lícula és una extraordinària i poètica immersió sensorial en un paisatge de gel i neu. L'últim iglú explica la història d'un dia a la vida d'un caçador inuit a Groenlàndia i l'iglú que construeix a la tundra gelada. Filmades per revelar la bellesa dels detalls del dia a dia del caçador i de la construcció d'iglús, les impressionants imatges es veuen millorades per un disseny sonor que captura cada tros de neu i gel, així com el paisatge sonor del desert àrtic. En el fons, aquesta pel·lícula és una celebració absorbent i meditativa d'una forma d'art juntament amb el seu entorn i un recordatori commovedor del que aviat pot desaparèixer.",
+        "start": "2026-12-14T10:15:14+01:00",
+        "stop": "2026-12-14T11:02:31+01:00",
+        "title": "This Is Art",
+        "subtitle": "Solitud",
+        "description": "Per a Franz Schubert, la solitud va ser un camí pel qual transitar per tal de trobar-se amb si mateix. El nostre programa es converteix, també, en un passeig per la solitud amb artistes sublims i salvatges, en què l'home es troba sol davant de la natura. I Edward Hopper ens portarà a la solitud de les seves escenes urbanes, carregades de malenconia.La solitud no sempre és negativa. I per això visitem, a una eremita del segle XXI, una dona que viu allunyada del món per alimentar el seu esperit. I la psicòloga Patricia Ramírez ens explicarà com la solitud és una gran aliada de l'art. Segons ens diu, per crear és millor allunyar-se del soroll.El nostre camí ens portarà fins a les coves rupestres de Chauvet–Pont d'Arc, on unes magnífiques pintures rupestres van estar, durant segles, lluny de les mirades dels homes. I prenent-ne exemple, anirem fins a un altre tipus de cova: les sales de reserva d'un gran museu. Buscarem una obra solitària i l'alliberarem, traient-la al carrer, mostrant-la al públic i deixant que se'n gaudeixi.També ens endinsarem en la cara més cruel de la solitud. Parlarem amb Joaquín José Martínez, excondemnat a mort, que va viure aïllat de tots i abandonat per tots. Amb ell ens acostarem a Joan Miró, a la recerca d'un bàlsam per a la solitud.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/1/1787640386215.jpg"
+        "image": ""
       },
       {
-        "start": "2026-12-13T23:32:46+01:00",
-        "stop": "2026-12-13T23:58:14+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Xile. Els tresors del desert d'Atacama",
-        "description": "El desert d'Atacama és una de les regions més àrides del planeta, però la combinació d'aigua i volcans ha proporcionat a la gent els recursos necessaris per viure i prosperar en aquest territori inhòspit des de fa milers d'anys. Els habitants de la regió viuen en harmonia amb aquesta terra viva i demostren un respecte profund per l'entorn. D'altra banda, també exploten els tresors que s'amaguen al subsol d'aquest desert volcànic.Página 1 de 1",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-14T11:02:31+01:00",
+        "stop": "2026-12-14T11:28:08+01:00",
+        "title": "Òpera en texans",
+        "subtitle": "Porgy and Bess",
+        "description": "Si us agrada el jazz, els musicals de Broadway o les pel·lícules de Hollywood us agradarà 'Porgy and Bess'. Perquè aquesta és una òpera diferent, una òpera que sembla un musical i que porta els ritmes afroamericans a la sang. Escrita el 1935 per un dels genis de la música del segle XX, George Gershwin, i estrenada només una sola vegada a Barcelona, el 1955. Si Mozart fos viu, possiblement escriuria 'Porgy and Bess'.",
+        "genre": "ÒPERA",
         "image": ""
       }
     ],
