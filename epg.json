@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T14:17:50.146745+00:00",
+  "updated": "2026-12-16T22:15:37.016416+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,117 +43,107 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-16T14:30:00+01:00",
-        "stop": "2026-12-16T15:30:09+01:00",
-        "title": "Telenotícies migdia",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "start": "2026-12-16T22:51:38+01:00",
+        "stop": "2026-12-16T23:38:15+01:00",
+        "title": "El suplent",
+        "subtitle": "Gerard Quintana",
+        "description": "Gerard Quintana té una trajectòria heterogènia. És músic, escriptor, periodista, actor... però mai abans havia fet de professor, que és el repte que li proposa 'El suplent'. L'institut va ser l'escenari de la seva revolució personal. Hi va tenir els primers contactes amb la música, va començar a escriure per a la revista de l'escola i, també, feia perdre els nervis al mestres tot sovint. Més de trenta anys després, torna al seu institut, el Jaume Vicens Vives de Girona, per fer de professor suplent a un grup d'alumnes de segon de batxillerat. En Gerard haurà de substituir la Pilar Escriche, la professora d'anglès, malgrat que mai l'ha estudiat. Ell, com molts altres, el va aprendre amb les cançons: Beatles, Dylan, Clapton... però en Gerard Quintana no farà una classe de llengua a l'ús, sinó que els vol parlar de 'fracàs' i la música en serà el fil conductor. En una societat on només es premia l'èxit i el reconeixement immediat, ell voldrà donar-los el seu punt de vista sobre com n'és de vital assumir el fracàs com a part indispensable de la vida. Malgrat tot, serà una classe molt optimista, que acabarà parlant de l'amor, una altra de les temàtiques que l'apassionen. ",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-16T15:30:09+01:00",
-        "stop": "2026-12-16T15:51:54+01:00",
-        "title": "Cuines",
-        "subtitle": "Espaguetis amb llagostins i fonoll",
-        "description": "Avui, Marc Ribas ens proposa un plat absolutament guanyador. Aquests espaguetis de pasta fresca, acompanyats de llagostins i una salsa de fonoll i ametlles torrades són un èxit rotund. Un èxit en temps de preparació, en senzillesa i, sobretot, en sabor! Un plat de festa brutal!",
-        "genre": "CUINA",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
+        "start": "2026-12-16T23:38:15+01:00",
+        "stop": "2026-12-16T23:56:24+01:00",
+        "title": "Marcians",
+        "subtitle": "Nosaltres, els llatins",
+        "description": "A Barcelona hi viuen més de 300.00 persones nascudes a l'Amèrica Llatina. Però on són les seves músiques? I quines són? Pedro Strukelj, dibuixant i cronista musical, recorre la ciutat per trobar-se amb artistes llatins que l'ajudin a respondre aquestes preguntes. Amb un quadern de dibuix sota el braç, Strukelj visita clubs i sales de concert per parlar amb el veterà Papa Orbe, una institució de la música llatina a Barcelona, amb la jove compositora xilena Lucía Jiménez, amb la cantant argentina Belén Natalí i amb músics tot terreny com Juan Pablo Balcázar i Juan Rodríguez Berbín. 'Busco quin lloc tenen aquestes músiques a la ciutat', diu el Pedro 'perquè això vol dir, també, descobrir quin lloc ens donem els uns als altres'.",
+        "genre": "ALTRES",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-16T14:30:00+01:00",
-        "stop": "2026-12-16T15:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-16T22:05:00+01:00",
+        "stop": "2026-12-17T00:00:00+01:00",
+        "title": "Mésnit",
         "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
+        "genre": "DEBAT",
+        "image": ""
       },
       {
-        "start": "2026-12-16T15:30:00+01:00",
-        "stop": "2026-12-16T16:00:00+01:00",
-        "title": "3CatInfo en aranès",
+        "start": "2026-12-17T00:00:00+01:00",
+        "stop": "2026-12-17T00:30:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/png/5/8/1758125433085.png"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-16T15:02:24+01:00",
-        "stop": "2026-12-16T15:29:50+01:00",
-        "title": "GR Barcelona",
-        "subtitle": "El viatge de la carxofa",
-        "description": "'Una ciutat sense vegetació és sinònim d'un lloc sense vida'.Poca gent relacionaria un terreny de conreu amb la ciutat, o un hort o un parc agrícola. Però la realitat és que Barcelona està plena d'horts, però urbans. Se'n poden trobar molts, més dels que es pensa, i aquest gran recorregut portarà a conèixer-los. Es començarà a la Verneda, al Parc de Sant Martí, ajudant el Joan a conrear el seu hortet, a continuació un passeig en bicicleta pel Parc Agrari del Llobregat, el més gran de Catalunya, i es colliran carxofes del Prat; després al 'GR Barcelona's'aprendrà com es construeix un hort a la teulada d'un edifici amb un autèntic pagès urbà, el Rubèn; i el programa acabarà a la Boqueria, perseguint una carxofa entre les parades i cuinant amb el xef Òscar Manresa al seu restaurant.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-16T23:00:00+01:00",
+        "stop": "2026-12-17T00:30:48+01:00",
+        "title": "Onze",
+        "subtitle": "Catalanofòbia desfermada; 'El Predicador' i 'Onzeclopèdia'",
+        "description": "Jordi Costa, Joan Poquí, Juli Garcia i Ivan San Antonio comenten el que va succeir a Saragossa en el partit de copa contra el Barça. L'Òscar Pérez-Dolz predica els manaments del bon culer. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       },
       {
-        "start": "2026-12-16T15:29:50+01:00",
-        "stop": "2026-12-16T15:55:15+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Nàpols. Un volcà en pot amagar un altre",
-        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Nàpols, a Itàlia. Entre d'altres coses, l'acompanyarem en la seva visita al Vesuvi, que, en realitat, no és l'autèntic culpable de la destrucció de Pompeia, Stabia i Herculà, veurem les explicacions de vulcanòlegs sobre els núvols roents i visitarem els Camps Flegreus i la Solfatara, per conèixer de prop el fenomen del bradisisme, que l'any 1970 va obligar a l'evacuació i l'abandó de tot un barri de Pozzuoli.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-17T00:30:48+01:00",
+        "stop": "2026-12-17T00:49:36+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-16T15:12:14+01:00",
-        "stop": "2026-12-16T15:34:32+01:00",
-        "title": "Bola de drac",
-        "subtitle": "El senglar alat",
-        "description": "En Son Goku ha descobert el truc que fan servir en Ten Shin Han i en Xaos, dos nois que es dediquen a aterrir un poble fent veure que en salven els habitants d'un monstre terrible, el senglar alat. Decidit a desemmascarar-los, en Son Goku es dirigeix cap al poble sense saber que li estan a punt de parar una trampa perquè sembli que és ell el que enreda els vilatans.",
+        "start": "2026-12-16T22:58:09+01:00",
+        "stop": "2026-12-16T23:19:39+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "La veritat de fa disset anys. El dimoni de l’ull expert.",
+        "description": "En Conan desxifra el missatge en clau que ha deixat la víctima abans de morir i li demana al doctor Agasa que vagi cap a l'escenari del crim per demostrar amb un senzill experiment el mètode que ha utilitzat l'assassí d'en Kishitani. Un cop resolt el cas, el superintendent Kuroda li demana a en Conan que l'ajudi a desxifrar un altre missatge d'un assassinat que va tenir lloc disset anys enrere als Estats Units.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-16T15:34:32+01:00",
-        "stop": "2026-12-16T15:55:04+01:00",
-        "title": "Bola de drac",
-        "subtitle": "Cap al gran Torneig Mundial d'Arts Marcials",
-        "description": "Han passat tres anys des que el Follet Tortuga va enviar en Son Goku a aprendre del mestre més gran que hi pot haver: la vida. Aviat comença el 22è Torneig Mundial d'Arts Marcials, però el nostre heroi encara ha d'aprendre una lliçó molt important sobre la traïció amb en Konkixi, un noi amb un secret que podria fer que en Goku no arribés a temps al gran torneig.",
+        "start": "2026-12-16T23:19:39+01:00",
+        "stop": "2026-12-16T23:41:23+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Els castors constructors",
+        "description": "Tot fent piragüisme pels rius nord-americans, els germans Kratt han fet malbé la presa d'una família de castors. Ara els hauran d'ajudar a refer-la i s'adonaran del que són capaços. Hi ha un munt d'animals que viuen a l'estany que es forma gràcies a la presa dels castors, com ara els talps de musell estrellat, les granotes bramadores, els ànecs carolins... Els vols conèixer?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-16T14:31:18+01:00",
-        "stop": "2026-12-16T15:17:44+01:00",
-        "title": "La Renaixença",
-        "subtitle": "L'agulla de cosir",
-        "description": "Quant temps podeu estar entretinguts intentant enfilar una agulla? Sabeu que de mitjana una persona (una persona a qui li agradi cosir) pot perdre unes 20 agulles per casa? Llavors seus al sofà i qui sap si seuràs en un lloc tou o en un lloc punxant! Dediquem el capítol a les agulles de cosir. Ens visita en Joel Díaz, humorista i presentador de televisió (quan el deixen i mentre el deixen). Parlar amb ell és garantia de passar una estona entretinguda, creieu-nos. A 'Històries per passejar el gos', sortim amb la Thaïs per l'accident ferroviari d'Amagasaki.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-16T22:54:29+01:00",
+        "stop": "2026-12-16T23:44:26+01:00",
+        "title": "L'ascens dels Nazis",
+        "subtitle": "Stalingrad",
+        "description": "Els nazis han perdut a Moscou. Hitler i Stalin assumeixen el comandament dels seus exèrcits respectius, sense ningú que els pugui retenir. Hitler ha trobat el seu digne oponent en Stalin. Ara es una lluita a mort.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"
       },
       {
-        "start": "2026-12-16T15:17:44+01:00",
-        "stop": "2026-12-16T16:03:49+01:00",
-        "title": "La Renaixença",
-        "subtitle": "La videoconsola",
-        "description": "Siguis de la generació que siguis, tots hem tingut una videoconsola a les mans. Ara, potser la discussió vindria en el moment en què s'hagi de decidir quina és la millor videoconsola de tots els temps. Estigueu alerta, perquè els catalans vam tenir un pes important a la primera videoconsola europea. Li dediquem el capítol. Rebem la visita d'en Piti Español. És guionista, i tothom es podria creure que ha escrit un guió sobre la seva vida, perquè és ben bé una pel·lícula. A 'Històries per passejar el gos', anem amb l'Alfy per la Venècia del 1666.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-16T23:44:26+01:00",
+        "stop": "2026-12-17T00:32:54+01:00",
+        "title": "L'ascens dels Nazis",
+        "subtitle": "El front domèstic",
+        "description": "Davant la desfeta al front oriental, Hitler es retira. Apareixen esquerdes profundes, i el seu cercle íntim competeix pel poder. La resistència dona veu a una estudiant i un enemic intern planeja matar Hitler.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [
-      {
-        "start": "2026-12-16T08:54:12+01:00",
-        "stop": "2026-12-16T18:54:12+01:00",
-        "title": "Capella ardent del president Maragall",
-        "subtitle": "",
-        "description": "",
-        "genre": "RETRANSMISSIONS ACTUALITAT",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/5/1797359899553.jpg"
-      }
-    ],
+    "oca3": [],
     "oca4": []
   }
 }
