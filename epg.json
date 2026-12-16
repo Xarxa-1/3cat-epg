@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T03:03:10.642457+00:00",
+  "updated": "2026-12-16T14:17:50.146745+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,107 +43,117 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-16T04:00:00+01:00",
-        "stop": "2026-12-16T05:00:04+01:00",
-        "title": "Blues a l'estudi",
-        "subtitle": "David Giorcelli",
-        "description": "Amb un estil enèrgic i desenfadat, Giorcelli repassa el seu repertori, que evoca l'ambient dels Honky Tonks i Barrelhouse a l'Amèrica dels anys 50. Avui ens presenta una formació molt original, amb Llorenç Barceló a l'orgue Hammond; Jordi Llaurens a la guitarra, veu i harmònica; Reginal Vilardell a la bateria i la presència de la seductora Ster Wax.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-16T14:30:00+01:00",
+        "stop": "2026-12-16T15:30:09+01:00",
+        "title": "Telenotícies migdia",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       },
       {
-        "start": "2026-12-16T05:00:04+01:00",
-        "stop": "2026-12-16T05:59:40+01:00",
-        "title": "Jazz a l'estudi",
-        "subtitle": "Clara Luna",
-        "description": "Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. ",
-        "genre": "JAZZ",
-        "image": ""
+        "start": "2026-12-16T15:30:09+01:00",
+        "stop": "2026-12-16T15:51:54+01:00",
+        "title": "Cuines",
+        "subtitle": "Espaguetis amb llagostins i fonoll",
+        "description": "Avui, Marc Ribas ens proposa un plat absolutament guanyador. Aquests espaguetis de pasta fresca, acompanyats de llagostins i una salsa de fonoll i ametlles torrades són un èxit rotund. Un èxit en temps de preparació, en senzillesa i, sobretot, en sabor! Un plat de festa brutal!",
+        "genre": "CUINA",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-16T01:00:00+01:00",
-        "stop": "2026-12-16T06:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-16T14:30:00+01:00",
+        "stop": "2026-12-16T15:30:00+01:00",
+        "title": "Telenotícies migdia",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       },
       {
-        "start": "2026-12-16T06:00:00+01:00",
-        "stop": "2026-12-16T08:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-16T15:30:00+01:00",
+        "stop": "2026-12-16T16:00:00+01:00",
+        "title": "3CatInfo en aranès",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/png/5/8/1758125433085.png"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-16T03:29:06+01:00",
-        "stop": "2026-12-16T05:25:45+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Kids&Us Manresa-Bahçesehir / Eurocup / J10",
-        "description": "Els del Bages, 5 victòries i 4 derrotes, afronten el repte de jugar contra el líder del grup. Els turcs, 8 victòries i 1 derrota, es van imposar en el precedent d'Istanbul per 100 a 88.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
+        "start": "2026-12-16T15:02:24+01:00",
+        "stop": "2026-12-16T15:29:50+01:00",
+        "title": "GR Barcelona",
+        "subtitle": "El viatge de la carxofa",
+        "description": "'Una ciutat sense vegetació és sinònim d'un lloc sense vida'.Poca gent relacionaria un terreny de conreu amb la ciutat, o un hort o un parc agrícola. Però la realitat és que Barcelona està plena d'horts, però urbans. Se'n poden trobar molts, més dels que es pensa, i aquest gran recorregut portarà a conèixer-los. Es començarà a la Verneda, al Parc de Sant Martí, ajudant el Joan a conrear el seu hortet, a continuació un passeig en bicicleta pel Parc Agrari del Llobregat, el més gran de Catalunya, i es colliran carxofes del Prat; després al 'GR Barcelona's'aprendrà com es construeix un hort a la teulada d'un edifici amb un autèntic pagès urbà, el Rubèn; i el programa acabarà a la Boqueria, perseguint una carxofa entre les parades i cuinant amb el xef Òscar Manresa al seu restaurant.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-16T05:25:45+01:00",
-        "stop": "2026-12-16T06:05:24+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-16T15:29:50+01:00",
+        "stop": "2026-12-16T15:55:15+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Nàpols. Un volcà en pot amagar un altre",
+        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Nàpols, a Itàlia. Entre d'altres coses, l'acompanyarem en la seva visita al Vesuvi, que, en realitat, no és l'autèntic culpable de la destrucció de Pompeia, Stabia i Herculà, veurem les explicacions de vulcanòlegs sobre els núvols roents i visitarem els Camps Flegreus i la Solfatara, per conèixer de prop el fenomen del bradisisme, que l'any 1970 va obligar a l'evacuació i l'abandó de tot un barri de Pozzuoli.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-16T03:53:17+01:00",
-        "stop": "2026-12-16T04:14:51+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "La reina Banana",
-        "description": "La Marinette ha dissenyat el vestuari d'una pel·lícula en què la Zoé, la mitja germana de la Chloé, interpreta el paper principal. Gelosa, la Chloé fa servir els seus contactes per robar la pel·lícula i fer que sigui com ella vol. Però els membres de l'equip de la pel·lícula, animats per la Marinette, es rebel·len contra la Chloé i acaben fent la pel·lícula sense ella. L'Esfinx Fosc akumatitza la Chloé i la transforma en la Reina Banana. Per fi pot convertir la vida real en la pel·lícula que hauria volgut, i l'Esfinx Fosc espera poder veure com derrota Ladybug i el Gat Noir. Però Ladybug dona el paper del prodigi de l'abella a una actriu nova i molt prometedora.",
+        "start": "2026-12-16T15:12:14+01:00",
+        "stop": "2026-12-16T15:34:32+01:00",
+        "title": "Bola de drac",
+        "subtitle": "El senglar alat",
+        "description": "En Son Goku ha descobert el truc que fan servir en Ten Shin Han i en Xaos, dos nois que es dediquen a aterrir un poble fent veure que en salven els habitants d'un monstre terrible, el senglar alat. Decidit a desemmascarar-los, en Son Goku es dirigeix cap al poble sense saber que li estan a punt de parar una trampa perquè sembli que és ell el que enreda els vilatans.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-16T04:14:51+01:00",
-        "stop": "2026-12-16T04:26:46+01:00",
-        "title": "La família Teixó-Guineu",
-        "subtitle": "En Timbal, l'heroi",
-        "description": "En Timbal pensa que els seus amics del bosc no acaben de reconèixer la seva valentia, perquè sempre és en Pinxo qui fa les coses extraordinàries i qui s'endú tots els elogis i les felicitacions. Cansat d'aquesta situació, en Timbal decideix fer una gran proesa, perquè finalment els seus amics vegin que ell també pot ser un heroi.",
+        "start": "2026-12-16T15:34:32+01:00",
+        "stop": "2026-12-16T15:55:04+01:00",
+        "title": "Bola de drac",
+        "subtitle": "Cap al gran Torneig Mundial d'Arts Marcials",
+        "description": "Han passat tres anys des que el Follet Tortuga va enviar en Son Goku a aprendre del mestre més gran que hi pot haver: la vida. Aviat comença el 22è Torneig Mundial d'Arts Marcials, però el nostre heroi encara ha d'aprendre una lliçó molt important sobre la traïció amb en Konkixi, un noi amb un secret que podria fer que en Goku no arribés a temps al gran torneig.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-16T03:28:36+01:00",
-        "stop": "2026-12-16T04:11:51+01:00",
-        "title": "Els habitants de la fi del món",
-        "subtitle": "Tailàndia",
-        "description": "Acompanyem en Ben al sud-est asiàtic per conèixer en Niall, un emprenedor que va deixar la seva carrera prometedora per anar-se'n a les platges de Tailàndia a ajudar els gossos de carrer que, a la vegada, l'han salvat a ell. En Ben es troba amb el seu amfitrió al seu tros de selva salvatge i al santuari per a gossos que ell mateix ha construït a l'illa de Koh Samui. En Ben passa uns dies amb voluntaris i altres vilatans amants dels gossos i els ajuda amb les tasques diàries, prepara menjar per a 800 gossos i acompanyà en Niall a fer rondes per la muntanya per alimentar-los. La parella construeix llits per a gossos amb bidons d'oli i una piscina canina mentre en Ben s'assabenta que el seu amfitrió era un xef expert en xarxes socials que voltava pel món. També descobreix que en Niall va estar a punt de morir, i la visita del seu pare confirma que ha trobat la seva autèntica vocació amb una ambició que no té límits.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-16T14:31:18+01:00",
+        "stop": "2026-12-16T15:17:44+01:00",
+        "title": "La Renaixença",
+        "subtitle": "L'agulla de cosir",
+        "description": "Quant temps podeu estar entretinguts intentant enfilar una agulla? Sabeu que de mitjana una persona (una persona a qui li agradi cosir) pot perdre unes 20 agulles per casa? Llavors seus al sofà i qui sap si seuràs en un lloc tou o en un lloc punxant! Dediquem el capítol a les agulles de cosir. Ens visita en Joel Díaz, humorista i presentador de televisió (quan el deixen i mentre el deixen). Parlar amb ell és garantia de passar una estona entretinguda, creieu-nos. A 'Històries per passejar el gos', sortim amb la Thaïs per l'accident ferroviari d'Amagasaki.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       },
       {
-        "start": "2026-12-16T04:11:51+01:00",
-        "stop": "2026-12-16T04:59:01+01:00",
+        "start": "2026-12-16T15:17:44+01:00",
+        "stop": "2026-12-16T16:03:49+01:00",
         "title": "La Renaixença",
-        "subtitle": "La medalla",
-        "description": "Els esportistes, quan guanyen medalles, molt sovint es fan fotos mossegant-les. Sabeu que això es va començar a fer amb l'objectiu de comprovar si la medalla era d'or real? Si quan la mossegues és tova, vol dir que és or verdader. Heu de saber que no són d'or, només n'estan recobertes. Dediquem aquest capítol a la medalla. Ens visita l'Anna Barrachina, amb qui repassem la seva carrera com a actriu i els seus personatges més recordats. A 'Històries per passejar el gos' sortim amb la Neula pel descobriment del tresor de Hoxne, el 1992.",
+        "subtitle": "La videoconsola",
+        "description": "Siguis de la generació que siguis, tots hem tingut una videoconsola a les mans. Ara, potser la discussió vindria en el moment en què s'hagi de decidir quina és la millor videoconsola de tots els temps. Estigueu alerta, perquè els catalans vam tenir un pes important a la primera videoconsola europea. Li dediquem el capítol. Rebem la visita d'en Piti Español. És guionista, i tothom es podria creure que ha escrit un guió sobre la seva vida, perquè és ben bé una pel·lícula. A 'Històries per passejar el gos', anem amb l'Alfy per la Venècia del 1666.",
         "genre": "ALTRES",
         "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [],
+    "oca3": [
+      {
+        "start": "2026-12-16T08:54:12+01:00",
+        "stop": "2026-12-16T18:54:12+01:00",
+        "title": "Capella ardent del president Maragall",
+        "subtitle": "",
+        "description": "",
+        "genre": "RETRANSMISSIONS ACTUALITAT",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/5/1797359899553.jpg"
+      }
+    ],
     "oca4": []
   }
 }
