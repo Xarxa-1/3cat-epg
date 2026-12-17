@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T22:15:37.016416+00:00",
+  "updated": "2026-12-17T02:38:57.461905+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-16T22:51:38+01:00",
-        "stop": "2026-12-16T23:38:15+01:00",
-        "title": "El suplent",
-        "subtitle": "Gerard Quintana",
-        "description": "Gerard Quintana té una trajectòria heterogènia. És músic, escriptor, periodista, actor... però mai abans havia fet de professor, que és el repte que li proposa 'El suplent'. L'institut va ser l'escenari de la seva revolució personal. Hi va tenir els primers contactes amb la música, va començar a escriure per a la revista de l'escola i, també, feia perdre els nervis al mestres tot sovint. Més de trenta anys després, torna al seu institut, el Jaume Vicens Vives de Girona, per fer de professor suplent a un grup d'alumnes de segon de batxillerat. En Gerard haurà de substituir la Pilar Escriche, la professora d'anglès, malgrat que mai l'ha estudiat. Ell, com molts altres, el va aprendre amb les cançons: Beatles, Dylan, Clapton... però en Gerard Quintana no farà una classe de llengua a l'ús, sinó que els vol parlar de 'fracàs' i la música en serà el fil conductor. En una societat on només es premia l'èxit i el reconeixement immediat, ell voldrà donar-los el seu punt de vista sobre com n'és de vital assumir el fracàs com a part indispensable de la vida. Malgrat tot, serà una classe molt optimista, que acabarà parlant de l'amor, una altra de les temàtiques que l'apassionen. ",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-17T02:17:29+01:00",
+        "stop": "2026-12-17T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-16T23:38:15+01:00",
-        "stop": "2026-12-16T23:56:24+01:00",
-        "title": "Marcians",
-        "subtitle": "Nosaltres, els llatins",
-        "description": "A Barcelona hi viuen més de 300.00 persones nascudes a l'Amèrica Llatina. Però on són les seves músiques? I quines són? Pedro Strukelj, dibuixant i cronista musical, recorre la ciutat per trobar-se amb artistes llatins que l'ajudin a respondre aquestes preguntes. Amb un quadern de dibuix sota el braç, Strukelj visita clubs i sales de concert per parlar amb el veterà Papa Orbe, una institució de la música llatina a Barcelona, amb la jove compositora xilena Lucía Jiménez, amb la cantant argentina Belén Natalí i amb músics tot terreny com Juan Pablo Balcázar i Juan Rodríguez Berbín. 'Busco quin lloc tenen aquestes músiques a la ciutat', diu el Pedro 'perquè això vol dir, també, descobrir quin lloc ens donem els uns als altres'.",
+        "start": "2026-12-17T04:00:00+01:00",
+        "stop": "2026-12-17T05:00:00+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "Mario Cobo",
+        "description": "Quan parlem d'aquest guitarrista ens ve al cap un so genuí que ens evoca 'música d'arrel' i una autenticitat en el seu discurs fora de dubte. En la sessió d'avui, Mario Cobo ens presenta el seu repertori, on repassa les seves infuències, que van del rock'a'billy al western-swing o del blues al country. Josep Lluís Pérez a la guitarra, Daniel Nunes al contrabaix i Marco Antonio López a la bateria.",
         "genre": "ALTRES",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-16T22:05:00+01:00",
-        "stop": "2026-12-17T00:00:00+01:00",
-        "title": "Mésnit",
+        "start": "2026-12-17T01:00:00+01:00",
+        "stop": "2026-12-17T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
-        "genre": "DEBAT",
-        "image": ""
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-17T00:00:00+01:00",
-        "stop": "2026-12-17T00:30:00+01:00",
+        "start": "2026-12-17T06:00:00+01:00",
+        "stop": "2026-12-17T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-16T23:00:00+01:00",
-        "stop": "2026-12-17T00:30:48+01:00",
-        "title": "Onze",
-        "subtitle": "Catalanofòbia desfermada; 'El Predicador' i 'Onzeclopèdia'",
-        "description": "Jordi Costa, Joan Poquí, Juli Garcia i Ivan San Antonio comenten el que va succeir a Saragossa en el partit de copa contra el Barça. L'Òscar Pérez-Dolz predica els manaments del bon culer. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-17T02:44:43+01:00",
+        "stop": "2026-12-17T04:25:25+01:00",
+        "title": "Futbol",
+        "subtitle": "Bayern de Múnic-FC Barcelona / Champions League / J6",
+        "description": "Última jornada amb la primera posició a la fase de Lliga en joc. Les blaugranes són líders amb 2 punts més que les bavareses, i empatades amb el Lió.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/0/1702464930005.jpg"
       },
       {
-        "start": "2026-12-17T00:30:48+01:00",
-        "stop": "2026-12-17T00:49:36+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-17T04:25:25+01:00",
+        "stop": "2026-12-17T06:00:14+01:00",
+        "title": "Bàsquet",
+        "subtitle": "FIATC Girona-NHSZ Szolnoki / Fiba Europe Cup / J9",
+        "description": "Partit vital per als gironins que amb la victòria, en aquesta penúltima jornada, se situarien a la segona posició que dona accés a la següent fase. En el precedent, a Hongria, el Szolnoki es va imposar per 81 a 79.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/8/1791200744284.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-16T22:58:09+01:00",
-        "stop": "2026-12-16T23:19:39+01:00",
-        "title": "El detectiu Conan",
-        "subtitle": "La veritat de fa disset anys. El dimoni de l’ull expert.",
-        "description": "En Conan desxifra el missatge en clau que ha deixat la víctima abans de morir i li demana al doctor Agasa que vagi cap a l'escenari del crim per demostrar amb un senzill experiment el mètode que ha utilitzat l'assassí d'en Kishitani. Un cop resolt el cas, el superintendent Kuroda li demana a en Conan que l'ajudi a desxifrar un altre missatge d'un assassinat que va tenir lloc disset anys enrere als Estats Units.",
+        "start": "2026-12-17T03:28:04+01:00",
+        "stop": "2026-12-17T03:48:57+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Cocoduo",
+        "description": "La Marinette està convençuda que al Luka l'han akumatitzat diverses vegades per culpa seva, perquè el Luka està enamorat d'ella però ella n'està de l'Adrien. Des que el Luka li va dir que l'estimava, la Marinette l'evita per protegir-lo, però evidentment aquesta situació els fa mal a tots dos. Per això els seus amics decideixen organitzar una trobada entre ells dos aprofitant la festa d'aniversari de la Juleka, la germana bessona del Luka. Però quan la Marinette s'adona que és un parany, se li acut un pla condemnat a causar més d'un desastre i una akumatització inesperada.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-16T23:19:39+01:00",
-        "stop": "2026-12-16T23:41:23+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Els castors constructors",
-        "description": "Tot fent piragüisme pels rius nord-americans, els germans Kratt han fet malbé la presa d'una família de castors. Ara els hauran d'ajudar a refer-la i s'adonaran del que són capaços. Hi ha un munt d'animals que viuen a l'estany que es forma gràcies a la presa dels castors, com ara els talps de musell estrellat, les granotes bramadores, els ànecs carolins... Els vols conèixer?!",
+        "start": "2026-12-17T03:48:57+01:00",
+        "stop": "2026-12-17T04:09:35+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Optigami",
+        "description": "L'Esfinx Fosc coneix la identitat secreta d'alguns aliats de Ladybug i decideix tramar un pla per treure'n profit. I per estar segur de tenir èxit, fa tornar la seva akumatitzada més temible. Per la seva banda, a la Marinette i els seus amics els conviden a una cerimònia en què l'Adrien ha de rebre un premi atorgat per la revista de moda de l'Audrey Bourgeois. Però el que havia de ser una festa es convertirà en un malson quan l'Audrey es torni a transformar en la Style Queen i l'Adrien i la Marinette quedin tancats a dins d'un ascensor junts, sense poder transformar-se en Ladybug i el Gat Noir...",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-16T22:54:29+01:00",
-        "stop": "2026-12-16T23:44:26+01:00",
-        "title": "L'ascens dels Nazis",
-        "subtitle": "Stalingrad",
-        "description": "Els nazis han perdut a Moscou. Hitler i Stalin assumeixen el comandament dels seus exèrcits respectius, sense ningú que els pugui retenir. Hitler ha trobat el seu digne oponent en Stalin. Ara es una lluita a mort.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"
+        "start": "2026-12-17T02:10:19+01:00",
+        "stop": "2026-12-17T03:42:13+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "- Assassinats a Bayeux",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-16T23:44:26+01:00",
-        "stop": "2026-12-17T00:32:54+01:00",
-        "title": "L'ascens dels Nazis",
-        "subtitle": "El front domèstic",
-        "description": "Davant la desfeta al front oriental, Hitler es retira. Apareixen esquerdes profundes, i el seu cercle íntim competeix pel poder. La resistència dona veu a una estudiant i un enemic intern planeja matar Hitler.",
+        "start": "2026-12-17T03:42:13+01:00",
+        "stop": "2026-12-17T04:26:21+01:00",
+        "title": "Els habitants de la fi del món",
+        "subtitle": "Lincolnshire",
+        "description": "En Ben es queda al Regne Unit i es dirigeix al nord d'Anglaterra per conèixer un altre estil de vida: la vida en furgoneta. Passa uns dies amb el seu amfitrió, en Paul, per saber per què va canviar la vida en una casa per la vida a la carretera. Descobreix que en Paul es va unir a una comunitat de nòmades a temps complet que viuen a la carretera i fora del sistema, al Regne Unit, i també s'adona dels reptes que comporta aquest moviment en auge. En Ben es troba amb en Paul al seu camió militar de 30 anys reconvertit, la Roxy. Junts, viatgen cap a la costa per passar la nit a la platja. En Ben està familiaritzat amb la gent que viu en furgonetes als Estats Units, però té curiositat per saber com és possible aquest estil de vida al Regne Unit amb les estrictes lleis d'acampada que té el país.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"
+        "image": ""
       }
     ],
     "oca1": [],
