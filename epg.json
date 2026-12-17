@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T19:58:36.053978+00:00",
+  "updated": "2026-12-17T23:26:12.469443+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,19 +43,19 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-17T21:00:00+01:00",
-        "stop": "2026-12-17T22:00:06+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "start": "2026-12-17T23:50:42+01:00",
+        "stop": "2026-12-18T00:36:30+01:00",
+        "title": "Nervi",
+        "subtitle": "El pitjor i millor de l'any, amb Marc Sarrats",
+        "description": "Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-17T22:00:06+01:00",
-        "stop": "2026-12-17T22:07:44+01:00",
-        "title": "De primera!",
-        "subtitle": "- Molt més que un model",
+        "start": "2026-12-18T00:36:30+01:00",
+        "stop": "2026-12-18T05:16:45+01:00",
+        "title": "Mésnit",
+        "subtitle": "",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
@@ -63,8 +63,8 @@
     ],
     "324": [
       {
-        "start": "2026-12-17T20:00:00+01:00",
-        "stop": "2026-12-17T21:00:00+01:00",
+        "start": "2026-12-18T00:00:00+01:00",
+        "stop": "2026-12-18T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,70 +72,70 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-17T21:00:00+01:00",
-        "stop": "2026-12-17T22:05:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-18T00:30:00+01:00",
+        "stop": "2026-12-18T01:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-17T20:30:43+01:00",
-        "stop": "2026-12-17T21:04:31+01:00",
-        "title": "Esport Club",
-        "subtitle": "La Copa, derrota del Barça a Múnic i tertúlia",
-        "description": "Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "start": "2026-12-17T23:00:00+01:00",
+        "stop": "2026-12-18T00:30:54+01:00",
+        "title": "Onze",
+        "subtitle": "Balde, futur incert; pendents de la copa",
+        "description": "Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       },
       {
-        "start": "2026-12-17T21:04:31+01:00",
-        "stop": "2026-12-17T21:30:09+01:00",
-        "title": "E3",
-        "subtitle": "Matchday Champions Women J6",
-        "description": "El desenllaç de la fase lliga a la Champions femenina de futbol.",
-        "genre": "REPORTATGES",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/7/1765293437977.jpg"
+        "start": "2026-12-18T00:30:54+01:00",
+        "stop": "2026-12-18T00:51:33+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-17T20:39:13+01:00",
-        "stop": "2026-12-17T21:00:05+01:00",
-        "title": "Henry Danger",
-        "subtitle": "Escales amunt!",
-        "description": "En Henry i en Ray intenten superar una interminable pujada d'escales per arribar a temps a un programa de cuina que s'està gravant a Andròmines i Més.",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-18T00:05:45+01:00",
+        "stop": "2026-12-18T00:26:44+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Un elefant a casa",
+        "description": "En Chris i en Martin s'han trobat una cria d'elefant i l'han dut a la nau Tortuga perquè estigui fora de perill fins que trobin la seva manada. Aviat descobriran que les cries d'elefant poden arribar a ser molt trapelles, i que, si no troben aviat la mare, es poden quedar sense nau Tortuga! Sort que també n'aprendran moltes coses, dels elefants! Sobretot de la trompa! No t'ho perdis!",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-17T21:00:05+01:00",
-        "stop": "2026-12-17T21:22:53+01:00",
-        "title": "One piece",
-        "subtitle": "La princesa guaridora! Salveu la Manchérie!",
-        "description": "Cauen els oficials de la família Donquixote, però la Giolla posa en marxa un pla secret que els ajudarà a recuperar-se ben aviat. En Leo s'envalenteix i es prepara per parar-li els peus!",
+        "start": "2026-12-18T00:26:44+01:00",
+        "stop": "2026-12-18T00:47:44+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "A la càrrega, rinoceronts!",
+        "description": "Avui, els germans Kratt han anat de missió a la sabana africana a descobrir com és que estan desapareixent tants rinoceronts. Aviat descobriran que és cosa d'en Zach, que els està segrestant per construir l'invent més genial de tots: el rinodòzer! Però també descobriran com es defensen els rinoceronts... i potser fins i tot ho faran servir! T'ho perdràs?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-17T20:09:04+01:00",
-        "stop": "2026-12-17T20:59:50+01:00",
-        "title": "El gran camí",
-        "subtitle": "El Camí de Sant Jaume",
-        "description": "El camí de Santiago és la ruta de pelegrinatge més important d'Europa. L'han fet milions de persones durant segles per arribar fins a Santiago de Compostel·la i Fisterra (la fi del món), a Espanya. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-17T23:40:13+01:00",
+        "stop": "2026-12-18T01:06:31+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "Un per a tots",
+        "description": "UN PER A TOTSProductora: Inicia Films, Fasten Films, A Contracorriente Films, Bolo Audiovisual i Uno para todos AIE i Amalur AIE, 2020Direcció: David IlundainGuionistes: Coral Cruz i Valentina VisoDirectora de fotografia: Bet RourichIntèrprets: David Verdaguer (Áleix), Patricia López (Ana), Ana Labordeta (Carmen), Clara Segura (Clara) i Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula, es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/0/1796891174605.jpg"
       },
       {
-        "start": "2026-12-17T20:59:50+01:00",
-        "stop": "2026-12-17T21:02:07+01:00",
-        "title": "SENSE FI CANAL 33",
-        "subtitle": "",
+        "start": "2026-12-18T01:06:31+01:00",
+        "stop": "2026-12-18T03:04:38+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "- Viudes",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
