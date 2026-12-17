@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T15:34:06.708808+00:00",
+  "updated": "2026-12-17T19:58:36.053978+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-17T16:07:14+01:00",
-        "stop": "2026-12-17T16:47:16+01:00",
-        "title": "Com si fos ahir",
+        "start": "2026-12-17T21:00:00+01:00",
+        "stop": "2026-12-17T22:00:06+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "La confessió de la Cloe obliga la Foix a afrontar el mal que ha fet no creient la Itziar. Les confessions de la Sabina i la Cèlia converteixen un intent de reconciliació en un nou enfrontament. L'Andreu acompanya la Ruth a acomiadar-se del noi que li agrada i es guanya una confiança inesperada.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-17T16:40:48+01:00",
-        "stop": "2026-12-17T17:19:25+01:00",
-        "title": "La Riera",
-        "subtitle": "",
-        "description": "La Mireia troba un condó a la cartera de l'Oriol i decideix seguir-lo. A la cuina hi ha problemes perquè tornen uns plats per massa salats. A casa de la Maribel, els germans enfoquen els problemes del pare de maneres oposades. Mentrestant, en Lluís continua aprofitant la crisi entre la Marina i en Nil en benefici seu. Per la seva banda, la Mercè continua disposada a ajudar en Mauri.",
-        "genre": "TELENOVEL·LA",
+        "start": "2026-12-17T22:00:06+01:00",
+        "stop": "2026-12-17T22:07:44+01:00",
+        "title": "De primera!",
+        "subtitle": "- Molt més que un model",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-17T16:00:00+01:00",
-        "stop": "2026-12-17T17:00:00+01:00",
+        "start": "2026-12-17T20:00:00+01:00",
+        "stop": "2026-12-17T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,72 +72,72 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-17T17:00:00+01:00",
-        "stop": "2026-12-17T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-17T21:00:00+01:00",
+        "stop": "2026-12-17T22:05:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-17T16:21:33+01:00",
-        "stop": "2026-12-17T16:46:10+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "El Santiaguito. Volcans en terra Maia",
-        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-17T20:30:43+01:00",
+        "stop": "2026-12-17T21:04:31+01:00",
+        "title": "Esport Club",
+        "subtitle": "La Copa, derrota del Barça a Múnic i tertúlia",
+        "description": "Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       },
       {
-        "start": "2026-12-17T16:46:10+01:00",
-        "stop": "2026-12-17T17:10:52+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Guatemala. Sota l'amenaça del gegant Fuego",
-        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, a l'Amèrica Central. Entre d'altres coses, l'acompanyarem en la seva visita als vessants del volcà Fuego, juntament amb un equip de vulcanòlegs. També veurem els efectes d'una colada de fang que va destruir uns edificis, i com es du a terme el manteniment de la ciutat d'Antigua, l'antiga capital de Guatemala, abandonada a causa dels terratrèmols i ara Patrimoni de la Humanitat. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-17T21:04:31+01:00",
+        "stop": "2026-12-17T21:30:09+01:00",
+        "title": "E3",
+        "subtitle": "Matchday Champions Women J6",
+        "description": "El desenllaç de la fase lliga a la Champions femenina de futbol.",
+        "genre": "REPORTATGES",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/7/1765293437977.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-17T16:26:15+01:00",
-        "stop": "2026-12-17T16:36:17+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "El llenyataire va pel camí de Nadal",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-17T20:39:13+01:00",
+        "stop": "2026-12-17T21:00:05+01:00",
+        "title": "Henry Danger",
+        "subtitle": "Escales amunt!",
+        "description": "En Henry i en Ray intenten superar una interminable pujada d'escales per arribar a temps a un programa de cuina que s'està gravant a Andròmines i Més.",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       },
       {
-        "start": "2026-12-17T16:36:17+01:00",
-        "stop": "2026-12-17T16:47:06+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "Cantem a dins el cotxe",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
+        "start": "2026-12-17T21:00:05+01:00",
+        "stop": "2026-12-17T21:22:53+01:00",
+        "title": "One piece",
+        "subtitle": "La princesa guaridora! Salveu la Manchérie!",
+        "description": "Cauen els oficials de la família Donquixote, però la Giolla posa en marxa un pla secret que els ajudarà a recuperar-se ben aviat. En Leo s'envalenteix i es prepara per parar-li els peus!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-17T16:18:32+01:00",
-        "stop": "2026-12-17T16:53:13+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Tinc la regla (o no...)",
-        "description": "Tres generacions de dones d'una mateixa família expliquen la seva primera menstruació. Odiada o desitjada, és un semàfor de fertilitat que desapareix amb la menopausa. La regla sovint es viu amb dolors, avorriment o indiferència. Però ja no és un secret. Donem les claus per reconèixer quan s'està ovulant. I això només passa entre 24 i 48 hores al mes. Perquè a diferència de la majoria de femelles del regne animal, la de les humanes és aparentment oculta. Però es pot aprendre a identificar. Fins i tot, hi ha estudis científics que demostren que les dones estan més boniques i tenen més desig sexual en els dies de l'ovulació. Aquesta qüestió l'aborda en Pere Estupinyà, bioquímic i divulgador científic, en el seu llibre S=EX2 . I tant la Montse Roura, empresària i fundadora d'Ella y el abanico, com l'actriu Mercè Espelleta i la Begoña Torres, taxista, parlen de la seva experiència amb la menopausa. Una etapa que també es viu com una alliberació o un torment. Però, sempre, amb un ventall a la mà. ",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-17T20:09:04+01:00",
+        "stop": "2026-12-17T20:59:50+01:00",
+        "title": "El gran camí",
+        "subtitle": "El Camí de Sant Jaume",
+        "description": "El camí de Santiago és la ruta de pelegrinatge més important d'Europa. L'han fet milions de persones durant segles per arribar fins a Santiago de Compostel·la i Fisterra (la fi del món), a Espanya. ",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-17T16:53:13+01:00",
-        "stop": "2026-12-17T17:27:32+01:00",
-        "title": "Quèquicom",
-        "subtitle": "ous al laboratori",
-        "description": "Els humans no ponem ous, però també ens reproduïm per mitjà d'ous. Veiem en primer pla la fecundació artificial d'un òvul femení. Els ous, a més de ser un deliciós recurs alimentari també són un medi privilegiat per fer recerca, són com un laboratori en miniatura per estudiar el càncer, la contaminació ambiental o l'època dels dinosaures. A plató 'Quèquicom' mostra un ou de Saltasaurus, un dinosaure de 8 tones que va viure fa més de 70 milions d'anys. El programa respon també a un vell enigma: què és primer, l'ou o la gallina?",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-17T20:59:50+01:00",
+        "stop": "2026-12-17T21:02:07+01:00",
+        "title": "SENSE FI CANAL 33",
+        "subtitle": "",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
