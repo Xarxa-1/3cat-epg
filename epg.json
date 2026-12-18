@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:03:32.196772+00:00",
+  "updated": "2026-12-18T23:40:48.054310+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-18T21:00:00+01:00",
-        "stop": "2026-12-18T22:04:57+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "start": "2026-12-18T23:54:27+01:00",
+        "stop": "2026-12-19T01:13:57+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "La plaga",
+        "description": "'LA PLAGA' (2013), una producció d'EL KINÒGRAF en coproducció amb TELEVISIÓ DE CATALUNYA, en associació amb ARTE FRANCE - La Lucarne i amb el suport de MEDIA, ICAA, ICEC, Màster en Documental de Creació (UPF) i Berlinale Talent Campus - Doc Station 2011Històries aparentment inconnexes es creuen a la perifèria de Barcelona: la d'un pagès amenaçat per la ruïna i la d'una dona filipina acabada d'arribar; la d'una anciana que afronta el final dels seus dies i la d'una prostituta que es queda sense clients; la d'un jove moldau que es prepara per a un combat de lluita lliure i la d'una plaga que assola els camps i les collites. Els protagonistes de la pel·lícula (no-actors que s'interpreten a si mateixos) veuen com els seus destins es van entreteixint mentre l'estiu avança.Més de quatre anys de treball amb la gent de la zona han servit a Ballús per construir aquest retrat commovedor de la vida que bull als afores de les grans ciutats, entre camps, autopistes i polígons industrials. Direcció: Neus BallúsAjudant de direcció: Maria AlcázarGuió: Neus Ballús, amb la col·laboració de Pau SubirósScrip editors: Isaki Lacuesta i Isa CampoMuntatge: Neus Ballús i Domi ParraDirector de fotografia: Diego DussuelMúsica: David CrespoProducció executiva: Pau SubirósDirectora de producció: Judit QuintanaProductor executiu TVC: Jordi AmbròsCommisioning editor ARTE FRANCE: Luciano RigoliniProductor delegat UPF: Jordi BalAmb la participació de: Raul Molist, Rosemarie Abella, Maria Ros, Iurie Timbur i Maribel Martí.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-18T22:00:27+01:00",
-        "stop": "2026-12-18T22:31:50+01:00",
-        "title": "Després de tu",
-        "subtitle": "El ganivet",
-        "description": "CAP 1. EL GANIVETA la tardor, Pau ingresa a un psiquiàtric. Què ha passat al llarg de l'estiu, després de la confessió a Valentí, que l'ha portat fins esta situació límit?",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-19T01:13:57+01:00",
+        "stop": "2026-12-19T02:06:29+01:00",
+        "title": "(S)avis",
+        "subtitle": "Pilarín Bayés",
+        "description": "Pilarín Bayés (1941), ninotaireDibuixar és la seva vida. Hi somia sovint i necessita fer-ho literalment a tothora. Segurament, és per aquest motiu que les il·lustracions d'aquesta (s)àvia han esdevingut a aquestes alçades tot un exemple de compromís amb els valors culturals, polítics, socials i religiosos del país. Besnéta del pintor Joaquim Vayreda, els seus dibuixos es caracteritzen sobretot per un to aparentment infantil i candorós que vessa gràcia i ironia. Sempre amb la difusió del coneixement com a via irrefutable, les seves obres ens mostren una visió desmitificada –i alhora prou engrescadora–, del món. Múrria, entremaliada, apassionada per l'art i per la història, hi ha qui la considera l'àvia de Catalunya. ",
+        "genre": "ENTREVISTES",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-18T21:00:00+01:00",
-        "stop": "2026-12-18T22:05:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-19T00:30:00+01:00",
+        "stop": "2026-12-19T01:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-18T22:05:00+01:00",
-        "stop": "2026-12-18T23:30:00+01:00",
-        "title": "Mésnit",
+        "start": "2026-12-19T01:00:00+01:00",
+        "stop": "2026-12-19T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
-        "genre": "DEBAT",
-        "image": ""
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-18T20:25:00+01:00",
-        "stop": "2026-12-18T22:24:40+01:00",
-        "title": "Futbol",
-        "subtitle": "FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final",
-        "description": "Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
+        "start": "2026-12-19T00:35:14+01:00",
+        "stop": "2026-12-19T00:51:03+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       },
       {
-        "start": "2026-12-18T22:24:40+01:00",
-        "stop": "2026-12-18T23:00:00+01:00",
-        "title": "Esport Club",
-        "subtitle": "Sortejos de Copa i Champions, i tertúlia",
-        "description": "El sorteig dels vuitens de final de la Copa del Rei amb l'Europa i el Barça al bombo. El sorteig de la Champions femenina. Es dissenyarà el camí cap a la final de Varsòvia. A la tertúlia ens acompanyen Gemma Mallorca, David Sánchez i Nacho Peña.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "start": "2026-12-19T00:51:03+01:00",
+        "stop": "2026-12-19T03:21:40+01:00",
+        "title": "Onze",
+        "subtitle": "Europa-Madrid, regal de reis; Barça-Reial Societat, partit trampa; Fàbregas, Delmàs i Cazorla",
+        "description": "Míriam Riau condueix la tertúlia amb Carles Fité, Edgar Fornós, Laia Tudel i Juli Garcia. Analitzem l'enfrontament de Copa entre l'Europa i el Madrid amb el capità escapulat, Àlex Cano i el nostre analista i excapità de l'equip, Àlex Delmàs. També fem la prèvia del Barça-Reial Societat i acabem amb el 'Que n'aprenguin' de Xavi Cazorla.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-18T21:00:07+01:00",
-        "stop": "2026-12-18T21:22:54+01:00",
-        "title": "One piece",
-        "subtitle": "El Trueno bastardo! L'escomesa de la fúria d'en Kyros!",
-        "description": "En Kyros no es deixa intimidar pels atacs despietats d'en Diamante i contraataca amb ira i desig de venjança. Ja queden dempeus pocs oficials de la família d'en Doflamingo, i en Ruffy i els seus aliats sembla que tenen la victòria a tocar.",
+        "start": "2026-12-19T00:27:28+01:00",
+        "stop": "2026-12-19T00:48:28+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Un nas com un cabàs",
+        "description": "En Chris i en Martin, que estan estudiant els nassuts, uns micos amb un nas molt gros de la selva de Borneo, de sobte s'han convertit en els caps d'un dels grups de nassuts. El Nàpia, el cap de debò, ha quedat ferit quan rescatava una de les cries d'un cocodril gavial. Mentre l'Aviva mira de curar-lo, els germans Kratt hauran de protegir la resta de nassuts. Vols saber per què serveix el nas tan gros?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-18T21:22:54+01:00",
-        "stop": "2026-12-18T21:40:45+01:00",
-        "title": "One piece",
-        "subtitle": "Moviment sota terra! La maniobra sorpresa de l'estàtua d'en Pica!",
-        "description": "En Pica deixa caure tota la seva ira sobre el rei Riku, a qui espera destruir per tal de posar fi a la revolució contra en Doflamingo. Mentrestant, en Zoro, que ha quedat molt allunyat del seu oponent, ha d'idear un pla per salvar el rei!",
+        "start": "2026-12-19T00:48:28+01:00",
+        "stop": "2026-12-19T01:10:23+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Imitadors",
+        "description": "Després de descobrir que hi ha mosques que imiten abelles i serps que imiten altres serps verinoses, els germans Kratt han vist com la Donita Donata capturava una mare guepard per la seva línia de roba de safari d'hivern. Mentre la rescaten, també hauran de protegir el seu cadell, que aviat els ensenyarà que també és un gran imitador! No t'ho perdis!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-18T21:02:26+01:00",
-        "stop": "2026-12-18T21:35:22+01:00",
-        "title": "Jet lag",
-        "subtitle": "La substituta",
-        "description": "La Mariona encara treballa d'agent immobiliària, per la qual cosa el Mario va molt atrafegat al bar i decideix fer proves per agafar nou cambrer. Troba una cambrera genial! Una dona molt atractiva i eficient. La Mariona, però, creu que té conductes estranyes...La Carla és incapaç de treure's el carnet de conduir i la Sílvia i l'Esther estan disposades a ajudar-la.Actors convidats: Nora Navas, Jordi Domènech, Pep Papell, Marta Altimira, Josep Lorente, Antonio Palermo i Marta Krcmova.",
-        "genre": "TELESÈRIE",
+        "start": "2026-12-19T00:39:32+01:00",
+        "stop": "2026-12-19T01:04:52+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "L'Equador, els irreductibles del Tungurahua",
+        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'Equador, a l'Amèrica del Sud. Entre d'altres coses, l'acompanyarem en la seva visita al poble de Palictahua, al peu del volcà Tungurahua, on, tot i les tragèdies patides a causa del volcà, els habitants s'han organitzat per vigilar-lo i han creat un sistema comunitari de funcionament econòmic. També coneixerem la importància de les aigües termals a la regió i veurem la fe dels fidels en la Virgen del Rosario de Agua Santa a la ciutat de Baños. ",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-18T21:35:22+01:00",
-        "stop": "2026-12-18T22:08:21+01:00",
-        "title": "Jet lag",
-        "subtitle": "Doble vida",
-        "description": "La Diana descobreix que ella no és l'única viuda d'en Rafael...!El Mario i la Sílvia fan una aposta per veure qui lliga més i guanya el Mario, però serà víctima d'una atracció fatal! Actors convidats: Lluïsa Mallol, Clara Segura, Genis Hernández i Olga Blanco, i amb la col·laboració especial de Muntsa Alcañiz",
-        "genre": "TELESÈRIE",
+        "start": "2026-12-19T01:04:52+01:00",
+        "stop": "2026-12-19T01:48:45+01:00",
+        "title": "Ben Fogle: Retorn a la fi del món",
+        "subtitle": "Àrtic de Noruega",
+        "description": "En Ben viatja a Noruega, al cercle polar àrtic per posar-se al dia amb en Randi cinc anys més tard.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
