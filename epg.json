@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T23:26:12.469443+00:00",
+  "updated": "2026-12-18T02:35:35.121293+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-17T23:50:42+01:00",
-        "stop": "2026-12-18T00:36:30+01:00",
-        "title": "Nervi",
-        "subtitle": "El pitjor i millor de l'any, amb Marc Sarrats",
-        "description": "Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!",
-        "genre": "ALTRES",
-        "image": ""
-      },
-      {
-        "start": "2026-12-18T00:36:30+01:00",
-        "stop": "2026-12-18T05:16:45+01:00",
-        "title": "Mésnit",
-        "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-18T00:00:00+01:00",
-        "stop": "2026-12-18T00:30:00+01:00",
+        "start": "2026-12-18T02:30:00+01:00",
+        "stop": "2026-12-18T04:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +52,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-18T00:30:00+01:00",
-        "stop": "2026-12-18T01:00:00+01:00",
+        "start": "2026-12-18T04:00:00+01:00",
+        "stop": "2026-12-18T05:00:12+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "Quico Pi de la Serra",
+        "description": "Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.",
+        "genre": "ALTRES",
+        "image": ""
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-18T01:00:00+01:00",
+        "stop": "2026-12-18T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-18T06:00:00+01:00",
+        "stop": "2026-12-18T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,17 +83,17 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-17T23:00:00+01:00",
-        "stop": "2026-12-18T00:30:54+01:00",
-        "title": "Onze",
-        "subtitle": "Balde, futur incert; pendents de la copa",
-        "description": "Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-18T02:26:47+01:00",
+        "stop": "2026-12-18T03:57:41+01:00",
+        "title": "Tot Costa",
+        "subtitle": "Naufragi a Múnic",
+        "description": "El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
       },
       {
-        "start": "2026-12-18T00:30:54+01:00",
-        "stop": "2026-12-18T00:51:33+01:00",
+        "start": "2026-12-18T03:57:41+01:00",
+        "stop": "2026-12-18T04:09:09+01:00",
         "title": "3CatInfo Esports",
         "subtitle": "",
         "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
@@ -103,41 +103,41 @@
     ],
     "sx3": [
       {
-        "start": "2026-12-18T00:05:45+01:00",
-        "stop": "2026-12-18T00:26:44+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Un elefant a casa",
-        "description": "En Chris i en Martin s'han trobat una cria d'elefant i l'han dut a la nau Tortuga perquè estigui fora de perill fins que trobin la seva manada. Aviat descobriran que les cries d'elefant poden arribar a ser molt trapelles, i que, si no troben aviat la mare, es poden quedar sense nau Tortuga! Sort que també n'aprendran moltes coses, dels elefants! Sobretot de la trompa! No t'ho perdis!",
+        "start": "2026-12-18T03:32:17+01:00",
+        "stop": "2026-12-18T03:52:59+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Simplificador",
+        "description": "La Marinette és una adolescent molt normal que està enamorada de l'Adrien, un company de classe. Però sense que ells dos en siguin conscients, tots dos es converteixen en superherois quan hi ha problemes a París, normalment provocats per l'odi del súpermalvat Esfinx. Aleshores, la Marinette es converteix en Ladybug i l'Adrien en el Gat Negre, dos herois capaços de fer tornar la normalitat a la ciutat.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-18T00:26:44+01:00",
-        "stop": "2026-12-18T00:47:44+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "A la càrrega, rinoceronts!",
-        "description": "Avui, els germans Kratt han anat de missió a la sabana africana a descobrir com és que estan desapareixent tants rinoceronts. Aviat descobriran que és cosa d'en Zach, que els està segrestant per construir l'invent més genial de tots: el rinodòzer! Però també descobriran com es defensen els rinoceronts... i potser fins i tot ho faran servir! T'ho perdràs?!",
+        "start": "2026-12-18T03:52:59+01:00",
+        "stop": "2026-12-18T04:14:21+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Qilin",
+        "description": "La Marinette té una mare increïble. La Sabine té el do de crear harmonia al seu voltant d'una manera senzilla i serena. Cada dia fa servir aquest do per ajudar a créixer la seva filla despistada i pocatraça. I precisament per culpa d'una badada de la Marinette, acusen la Sabine d'haver comès un delicte. Ella prou que defensa la seva innocència, però no se la creu ningú. Un profund sentiment d'injustícia s'apodera d'ella i l'Esfinx Fosc l'akumatitza. Aquesta vegada serà Ladybug qui haurà d'ajudar la seva mare.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-17T23:40:13+01:00",
-        "stop": "2026-12-18T01:06:31+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "Un per a tots",
-        "description": "UN PER A TOTSProductora: Inicia Films, Fasten Films, A Contracorriente Films, Bolo Audiovisual i Uno para todos AIE i Amalur AIE, 2020Direcció: David IlundainGuionistes: Coral Cruz i Valentina VisoDirectora de fotografia: Bet RourichIntèrprets: David Verdaguer (Áleix), Patricia López (Ana), Ana Labordeta (Carmen), Clara Segura (Clara) i Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula, es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/0/1796891174605.jpg"
+        "start": "2026-12-18T03:04:41+01:00",
+        "stop": "2026-12-18T03:56:41+01:00",
+        "title": "La Camarga, salvatge i fràgil",
+        "subtitle": "El regne de l'aigua dolça",
+        "description": "L'Alta Camarga és el regne de l'aigua dolça, amb una densa xarxa de canals que abasteixen cultius, i zones protegides amb la seva fauna i flora. Al delta del Roine hi fan escala moltes aus migratòries, que conviuen amb espècies amenaçades que pateixen els efectes de la contaminació ambiental i de les espècies invasores. El futur de la Camarga d'aigua dolça depèn, doncs, de l'equilibri entre l'activitat humana i la conservació de la natura.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-18T01:06:31+01:00",
-        "stop": "2026-12-18T03:04:38+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "- Viudes",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-18T03:56:41+01:00",
+        "stop": "2026-12-18T04:40:57+01:00",
+        "title": "Els habitants de la fi del món",
+        "subtitle": "Sri Lanka",
+        "description": "En Ben Fogle es dirigeix a la joia de l'oceà Índic, Sri Lanka, per conviure amb en Naveen i l'Anke, que han instal·lat la seva llar a les terres altes del país. Allà, descobrirà per què van canviar una de les ciutats del món per una existència autosuficient a quilòmetres de la civilització. Aprendrà els problemes que van tenir per establir-se a la seva nova vida, i veurà si volen trencar del tot els seus vincles amb el món exterior per apropar-se més a la natura.Els amfitrions d'en Ben s'han establert a les silencioses ruïnes d'una plantació de te. Les cabines de vidre, que són del tot autosuficients, ofereixen als viatgers que 's'allunyen del circuit turístic' un lloc únic per dormir. En Ben hi arregla una canonada trencada, construeix parets amb fems de vaca, baixa a la ciutat a carregar provisions i s'uneix a una petita empresa que sustenta la comunitat local. També descobreix que, tot i els anys complicats, els seus amfitrions ara aprofiten aquest nou equilibri entre la vida laboral i la vida personal que els aporta calma i satisfacció.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
