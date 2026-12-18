@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T15:33:13.196233+00:00",
+  "updated": "2026-12-18T20:03:32.196772+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-18T16:05:27+01:00",
-        "stop": "2026-12-18T16:50:39+01:00",
-        "title": "Com si fos ahir",
+        "start": "2026-12-18T21:00:00+01:00",
+        "stop": "2026-12-18T22:04:57+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "El canvi d'actitud de la Ruth obre la porta a una nova oportunitat entre la Neus i l'Andreu. L'Agustí se sent cada vegada més feble i comparteix amb l'Eva una certesa difícil d'acceptar. Mentre la Lena busca com recuperar en Valeri, la Marga li fa una oferta perquè se n'allunyi. ",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-19T01:06:54+01:00",
-        "stop": "2026-12-19T01:46:46+01:00",
-        "title": "La Riera",
-        "subtitle": "El problema d'en Casellas",
-        "description": "Es fa evident que a en Casellas li passa alguna cosa greu, per molt que ho negui. Decidida a ajudar en Mauri, la Mercè topa amb la part més cruel del seu passat. Per la seva banda, la Mireia explica als seus pares l'afer del psicòleg i aconsegueix que hi hagi baralla a can Flaquer. La Marina explica a en Lluís més coses del compte, i en Lluís sabrà com utilitzar-les.",
-        "genre": "TELENOVEL·LA",
+        "start": "2026-12-18T22:00:27+01:00",
+        "stop": "2026-12-18T22:31:50+01:00",
+        "title": "Després de tu",
+        "subtitle": "El ganivet",
+        "description": "CAP 1. EL GANIVETA la tardor, Pau ingresa a un psiquiàtric. Què ha passat al llarg de l'estiu, després de la confessió a Valentí, que l'ha portat fins esta situació límit?",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-18T16:00:00+01:00",
-        "stop": "2026-12-18T17:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-18T21:00:00+01:00",
+        "stop": "2026-12-18T22:05:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-18T17:00:00+01:00",
-        "stop": "2026-12-18T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-18T22:05:00+01:00",
+        "stop": "2026-12-18T23:30:00+01:00",
+        "title": "Mésnit",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
+        "genre": "DEBAT",
+        "image": ""
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-18T16:20:23+01:00",
-        "stop": "2026-12-18T16:45:05+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "L'Equador, sota la glacera del Cotopaxi",
-        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'Equador, a l'Amèrica del Sud. Entre d'altres coses, l'acompanyarem en la seva visita a l'inici de les glaceres del volcà Cotopaxi, coneixerem la manera de treballar dels chagras, una mena de cow-boys equatorians que condueixen el bestiar boví a cavall; veurem enormes roques arrossegades pels lahars i assistirem a la construcció d'un temazcal i el posterior ritual de purificació per mitjà del vapor que s'hi du a terme.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-18T20:25:00+01:00",
+        "stop": "2026-12-18T22:24:40+01:00",
+        "title": "Futbol",
+        "subtitle": "FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final",
+        "description": "Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
       },
       {
-        "start": "2026-12-18T16:45:05+01:00",
-        "stop": "2026-12-18T17:10:07+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "L'Equador, els irreductibles del Tungurahua",
-        "description": "En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'Equador, a l'Amèrica del Sud. Entre d'altres coses, l'acompanyarem en la seva visita al poble de Palictahua, al peu del volcà Tungurahua, on, tot i les tragèdies patides a causa del volcà, els habitants s'han organitzat per vigilar-lo i han creat un sistema comunitari de funcionament econòmic. També coneixerem la importància de les aigües termals a la regió i veurem la fe dels fidels en la Virgen del Rosario de Agua Santa a la ciutat de Baños. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-18T22:24:40+01:00",
+        "stop": "2026-12-18T23:00:00+01:00",
+        "title": "Esport Club",
+        "subtitle": "Sortejos de Copa i Champions, i tertúlia",
+        "description": "El sorteig dels vuitens de final de la Copa del Rei amb l'Europa i el Barça al bombo. El sorteig de la Champions femenina. Es dissenyarà el camí cap a la final de Varsòvia. A la tertúlia ens acompanyen Gemma Mallorca, David Sánchez i Nacho Peña.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-18T16:25:31+01:00",
-        "stop": "2026-12-18T16:35:39+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "Les taronges del camí de Nadal",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
+        "start": "2026-12-18T21:00:07+01:00",
+        "stop": "2026-12-18T21:22:54+01:00",
+        "title": "One piece",
+        "subtitle": "El Trueno bastardo! L'escomesa de la fúria d'en Kyros!",
+        "description": "En Kyros no es deixa intimidar pels atacs despietats d'en Diamante i contraataca amb ira i desig de venjança. Ja queden dempeus pocs oficials de la família d'en Doflamingo, i en Ruffy i els seus aliats sembla que tenen la victòria a tocar.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-18T16:35:39+01:00",
-        "stop": "2026-12-18T16:46:14+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "Disfresses d'animals",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
+        "start": "2026-12-18T21:22:54+01:00",
+        "stop": "2026-12-18T21:40:45+01:00",
+        "title": "One piece",
+        "subtitle": "Moviment sota terra! La maniobra sorpresa de l'estàtua d'en Pica!",
+        "description": "En Pica deixa caure tota la seva ira sobre el rei Riku, a qui espera destruir per tal de posar fi a la revolució contra en Doflamingo. Mentrestant, en Zoro, que ha quedat molt allunyat del seu oponent, ha d'idear un pla per salvar el rei!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-18T16:05:41+01:00",
-        "stop": "2026-12-18T16:37:03+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Ales al vent",
-        "description": "L'home sempre ha volgut volar com un ocell. Volarem amb helicòpters, avionetes, ales delta, copilotarem un avió i entendrem com funcionen.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-18T21:02:26+01:00",
+        "stop": "2026-12-18T21:35:22+01:00",
+        "title": "Jet lag",
+        "subtitle": "La substituta",
+        "description": "La Mariona encara treballa d'agent immobiliària, per la qual cosa el Mario va molt atrafegat al bar i decideix fer proves per agafar nou cambrer. Troba una cambrera genial! Una dona molt atractiva i eficient. La Mariona, però, creu que té conductes estranyes...La Carla és incapaç de treure's el carnet de conduir i la Sílvia i l'Esther estan disposades a ajudar-la.Actors convidats: Nora Navas, Jordi Domènech, Pep Papell, Marta Altimira, Josep Lorente, Antonio Palermo i Marta Krcmova.",
+        "genre": "TELESÈRIE",
         "image": ""
       },
       {
-        "start": "2026-12-18T16:37:03+01:00",
-        "stop": "2026-12-18T17:06:30+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Gibraltar un límit natural.",
-        "description": "L'estret de Gibraltar és el límit de distribució mundial de diverses espècies, tant de vegetals com d'animals. Hi trobem micos, camaleons, ibis eremita, els últims boscos de laurisilva d'Europa i les darreres restes dels nostres cosins neandertals. En coneixem també la història geològica recent.Hi intervenen Eric Shaw, encarregat dels micos de Gibraltar, Clive Finlayson, director del Museu de Gibraltar, el biòleg i etnobotànic Jesús Sánchez i l'ornitòleg Yeray Seminario.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-18T21:35:22+01:00",
+        "stop": "2026-12-18T22:08:21+01:00",
+        "title": "Jet lag",
+        "subtitle": "Doble vida",
+        "description": "La Diana descobreix que ella no és l'única viuda d'en Rafael...!El Mario i la Sílvia fan una aposta per veure qui lliga més i guanya el Mario, però serà víctima d'una atracció fatal! Actors convidats: Lluïsa Mallol, Clara Segura, Genis Hernández i Olga Blanco, i amb la col·laboració especial de Muntsa Alcañiz",
+        "genre": "TELESÈRIE",
         "image": ""
       }
     ],
