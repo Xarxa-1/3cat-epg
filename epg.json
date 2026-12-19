@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T08:36:19.925393+00:00",
+  "updated": "2026-12-19T14:39:15.429448+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-19T07:00:00+01:00",
-        "stop": "2026-12-19T10:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-19T15:37:12+01:00",
+        "stop": "2026-12-19T17:03:21+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "La dona del segle",
+        "description": "LA DONA DEL SEGLEProductores: Televisió de Catalunya, Distinto Films, RTVE, en coproducció amb Voramar Films i À Punt Mèdia, amb el suport del Departament de Cultura de la Generalitat de Catalunya. 2018Directora: Sílvia QuerProductora : Miriam PortéProductors executius : Gerard Marginedas, Pedro PastorProductors executius TVC: Oriol Sala-Patau i Cruz RodríguezProductotora Executiva RTVE: Maite PisoneroProductora Executiva À Punt Media: Ana AlemanyGuió: Margarita MelgarBasat en la novel·la ' la mujer del siglo' de Margarita MelgarDirector de fotografia : David ValldepérezComposició musical : Òscar SenénIntèrprets : Elena Martín ( Consuelo Deulofeu i Consuelo Musa), Nora Navas (Clara Morgadas ), Bruna Cusí (Teresa Pou ), Àlex Monner (Lluís Martí) ) Julio Manrique (Isidre Nonell) , Maria Morato (Antònia Pairó), Javier Beltrán (Juli Vallmitjana), Pablo Derqui (Faustino Morgadas)Als magatzems El Siglo, el paradís del luxe de la Barcelona del 1919, s'inaugura l'exposició d'Isidre Nonell, el pintor dels marginats, una aposta atrevida i polèmica de Clara Morgadas, la directora de l'establiment. Per error, confonen Consuelo Deulofeu amb una de les dependentes. La jove se'n surt tan bé d'aquest malentès que li acaben oferint feina. Però hi ha un problema: les ' sigleres ' són noies de casa bona, i ella és una òrfena a qui van abandonar a la Casa de la Caritat. La Consuelo no vol rendir-se sense intentar-ho i demana la seva documentació a la monja de l'orfenat. És llavors quan descobreix que és gitana i, per tant, mai podrà treballar a El Siglo. Acudeix al Sindicat de l'Agulla i demana a la seva companya d'orfenat Teresa Pou que li deixi la seva documentació a canvi d'una part del sou que rebrà a El Siglo. La Teresa accepta: és el moment de la vaga de la Canadenca i tothom passa necessitat. La Consuelo entra a treballar a El Siglo. ",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": ""
       },
       {
-        "start": "2026-12-19T10:00:00+01:00",
-        "stop": "2026-12-19T11:52:12+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-19T17:03:21+01:00",
+        "stop": "2026-12-19T17:57:51+01:00",
+        "title": "Infidels",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "La Dani s'ofereix per treballar al bar de la Paula, que, en veure que la noia té tanta mala sort a la vida com ella, decideix contractar-la. La Joana ha d'afrontar el retorn del Peter, que arriba acompanyat per la seva nova dona (una argentina que va conèixer als Estats Units), i les ganes que l'Oriol i la Marina tenen de veure'l, fet que provocarà que els dos nens maquinin contra la nouvinguda. La Cruz discuteix amb el Jesús quan aquest vol acostar-se a la seva filla. La Lídia prova de guanyar-se el Manu i li compra roba nova, sense adonar-se que amb això està trencant els símbols del passat del noi. L'Arlet segueix trobant-se amb la Francina d'amagat de la Dani. La Paula, beguda, descuida la Clàudia, que ingereix unes pastilles i ha de ser hospitalitzada. A l'hospital es troben tots, fins i tot el Jesús.",
+        "genre": "TELESÈRIE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-19T07:00:00+01:00",
-        "stop": "2026-12-19T10:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-19T14:30:00+01:00",
+        "stop": "2026-12-19T16:30:00+01:00",
+        "title": "Telenotícies migdia",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       },
       {
-        "start": "2026-12-19T10:00:00+01:00",
-        "stop": "2026-12-19T12:00:00+01:00",
+        "start": "2026-12-19T16:30:00+01:00",
+        "stop": "2026-12-19T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,8 +83,8 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-19T09:17:06+01:00",
-        "stop": "2026-12-19T10:09:29+01:00",
+        "start": "2026-12-19T15:26:21+01:00",
+        "stop": "2026-12-19T16:20:00+01:00",
         "title": "Billar a 3 bandes",
         "subtitle": "Dani Sánchez - Min-jun Han / PBA Tour",
         "description": "El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).",
@@ -92,53 +92,53 @@
         "image": "https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"
       },
       {
-        "start": "2026-12-19T10:09:29+01:00",
-        "stop": "2026-12-19T12:05:41+01:00",
-        "title": "Futbol",
-        "subtitle": "FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final",
-        "description": "Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).",
+        "start": "2026-12-19T16:20:00+01:00",
+        "stop": "2026-12-19T17:10:37+01:00",
+        "title": "Hoquei patins",
+        "subtitle": "Igualada HC-CP Calafell / OK Lliga / J9",
+        "description": "Setè classificat contra sisè. L'Igualada Rigat HC té 11 punts, i el CP Calafell La Menorquina en té 14.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1758291200775.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-19T09:26:29+01:00",
-        "stop": "2026-12-19T09:49:11+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "- Rescats extrems: La Patrulla salva un monstre de pel·lícula",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-19T15:33:43+01:00",
+        "stop": "2026-12-19T15:45:14+01:00",
+        "title": "Les Sisters",
+        "subtitle": "La passota",
+        "description": "La Wendy i les seves amigues publiquen una selfie cada dia exactament a les 12 del matí. Però quan la Marine intenta amagar una marca de coixí que li ha quedat a la Wendy a la cara, li acaba dibuixant una flor a la galta... amb un retolador permanent! La Wendy es posa feta un fera, però també enveja la seva germana, perquè no li importa el que pensi la gent. La Marine ensenya a la Wendy a passar dels altres...",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-19T09:49:11+01:00",
-        "stop": "2026-12-19T09:59:44+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "- Missió Peluda: La Patrulla salva el concert reial",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2026-12-19T15:45:14+01:00",
+        "stop": "2026-12-19T15:56:45+01:00",
+        "title": "Les Sisters",
+        "subtitle": "Operació: controlar la mama",
+        "description": "La mare de les Sisters s'ha torçat el turmell i s'ha de quedar a casa descansant. La Marine vol jugar a pirates amb les seves amigues i la Wendy ha convidat el Maxence d'amagat. Cap de les dues no vol renunciar als seus plans! L'únic que vol la seva mare és una mica de repòs, però les dues germanes faran el que calgui per treure-se-la de sobre. La situació s'acaba descontrolant.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-19T08:47:36+01:00",
-        "stop": "2026-12-19T09:28:50+01:00",
-        "title": "Estàs igual!",
-        "subtitle": "Matrimoni olímpic",
-        "description": "'Estàs igual!', un espai de televisió original, emotiu i sorprenent, en què els protagonistes tindran l'oportunitat de retrobar-se amb el seu passat.Presentat per l'actriu Cristina Brondo, l'objectiu de cada capítol és repetir una fotografia de grup que es va fer anys enrere. Les persones que protagonitzen el programa es van perdre la pista fa molt de temps, i per aconseguir reunir-les, ha calgut investigar, viatjar i convèncer-les.Pel camí, 'Estàs igual!' descobrirà com han canviat les vides dels protagonistes, comprovarà si tots afrontem amb la mateixa il·lusió la retrobada i també retirarà l'època en què es va fer la fotografia.",
-        "genre": "ALTRES",
+        "start": "2026-12-19T15:34:29+01:00",
+        "stop": "2026-12-19T16:00:23+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "L'illa de Montserrat. Una ciutat fantasma al Carib",
+        "description": "A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-19T09:28:50+01:00",
-        "stop": "2026-12-19T10:03:31+01:00",
-        "title": "Històries del Liceu",
-        "subtitle": "El Liceu abans del Liceu",
-        "description": "En el primer capítol, 'El Liceu abans del Liceu', expliquem què va motivar el naixement de l'actual Gran Teatre del Liceu, i per tant, l'enfocament ens portarà a conèixer el Liceu de Montsió, la gènesi de l'actual teatre, la rivalitat amb el Teatre Principal (de la Santa Creu), i sobretot, el perquè del nom 'Liceu' i la seva vinculació amb el Conservatori. També viurem quin és el procés que segueix el muntatge d'una òpera com Norma de Bellini -la primera que es va interpretar al Liceu de Montsió- des dels seus inicis fins a l'estrena i coneixerem també la gènesi de la dramatúrgia de la producció, i també veurem com la soprano protagonista comença a preparar-se el personatge principal d'aquesta òpera belcantista.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/4/2/1731078426224.jpg"
+        "start": "2026-12-19T16:00:23+01:00",
+        "stop": "2026-12-19T16:26:13+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Mayotte. El naixement d'un gegant submarí",
+        "description": "Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat.Página 1 de 1",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
     "oca1": [],
