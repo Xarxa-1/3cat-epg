@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T14:39:15.429448+00:00",
+  "updated": "2026-12-19T18:50:12.995401+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-19T15:37:12+01:00",
-        "stop": "2026-12-19T17:03:21+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "La dona del segle",
-        "description": "LA DONA DEL SEGLEProductores: Televisió de Catalunya, Distinto Films, RTVE, en coproducció amb Voramar Films i À Punt Mèdia, amb el suport del Departament de Cultura de la Generalitat de Catalunya. 2018Directora: Sílvia QuerProductora : Miriam PortéProductors executius : Gerard Marginedas, Pedro PastorProductors executius TVC: Oriol Sala-Patau i Cruz RodríguezProductotora Executiva RTVE: Maite PisoneroProductora Executiva À Punt Media: Ana AlemanyGuió: Margarita MelgarBasat en la novel·la ' la mujer del siglo' de Margarita MelgarDirector de fotografia : David ValldepérezComposició musical : Òscar SenénIntèrprets : Elena Martín ( Consuelo Deulofeu i Consuelo Musa), Nora Navas (Clara Morgadas ), Bruna Cusí (Teresa Pou ), Àlex Monner (Lluís Martí) ) Julio Manrique (Isidre Nonell) , Maria Morato (Antònia Pairó), Javier Beltrán (Juli Vallmitjana), Pablo Derqui (Faustino Morgadas)Als magatzems El Siglo, el paradís del luxe de la Barcelona del 1919, s'inaugura l'exposició d'Isidre Nonell, el pintor dels marginats, una aposta atrevida i polèmica de Clara Morgadas, la directora de l'establiment. Per error, confonen Consuelo Deulofeu amb una de les dependentes. La jove se'n surt tan bé d'aquest malentès que li acaben oferint feina. Però hi ha un problema: les ' sigleres ' són noies de casa bona, i ella és una òrfena a qui van abandonar a la Casa de la Caritat. La Consuelo no vol rendir-se sense intentar-ho i demana la seva documentació a la monja de l'orfenat. És llavors quan descobreix que és gitana i, per tant, mai podrà treballar a El Siglo. Acudeix al Sindicat de l'Agulla i demana a la seva companya d'orfenat Teresa Pou que li deixi la seva documentació a canvi d'una part del sou que rebrà a El Siglo. La Teresa accepta: és el moment de la vaga de la Canadenca i tothom passa necessitat. La Consuelo entra a treballar a El Siglo. ",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": ""
-      },
-      {
-        "start": "2026-12-19T17:03:21+01:00",
-        "stop": "2026-12-19T17:57:51+01:00",
-        "title": "Infidels",
-        "subtitle": "",
-        "description": "La Dani s'ofereix per treballar al bar de la Paula, que, en veure que la noia té tanta mala sort a la vida com ella, decideix contractar-la. La Joana ha d'afrontar el retorn del Peter, que arriba acompanyat per la seva nova dona (una argentina que va conèixer als Estats Units), i les ganes que l'Oriol i la Marina tenen de veure'l, fet que provocarà que els dos nens maquinin contra la nouvinguda. La Cruz discuteix amb el Jesús quan aquest vol acostar-se a la seva filla. La Lídia prova de guanyar-se el Manu i li compra roba nova, sense adonar-se que amb això està trencant els símbols del passat del noi. L'Arlet segueix trobant-se amb la Francina d'amagat de la Dani. La Paula, beguda, descuida la Clàudia, que ingereix unes pastilles i ha de ser hospitalitzada. A l'hospital es troben tots, fins i tot el Jesús.",
-        "genre": "TELESÈRIE",
+        "start": "2026-12-19T19:45:39+01:00",
+        "stop": "2026-12-19T19:57:11+01:00",
+        "title": "Talent creatiu",
+        "subtitle": "Héctor Moreno, il·lustrador gràfic",
+        "description": "L'Héctor compagina la feina de creatiu amb la seva incipient però talentosa carrera com a artista gràfic. Pinta, dissenya i adora els skates. Signa les seves obres com a H.E.K.O.R.",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-19T14:30:00+01:00",
-        "stop": "2026-12-19T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-19T18:30:00+01:00",
+        "stop": "2026-12-19T20:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-19T16:30:00+01:00",
-        "stop": "2026-12-19T18:30:00+01:00",
+        "start": "2026-12-19T20:00:00+01:00",
+        "stop": "2026-12-19T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,60 +74,60 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-19T15:26:21+01:00",
-        "stop": "2026-12-19T16:20:00+01:00",
-        "title": "Billar a 3 bandes",
-        "subtitle": "Dani Sánchez - Min-jun Han / PBA Tour",
-        "description": "El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"
+        "start": "2026-12-19T19:42:27+01:00",
+        "stop": "2026-12-19T20:00:00+01:00",
+        "title": "Sala de Premsa",
+        "subtitle": "Hansi Flick / Prèvia Barça-R. Societat / J17",
+        "description": "Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/4/1778665728847.jpg"
       },
       {
-        "start": "2026-12-19T16:20:00+01:00",
-        "stop": "2026-12-19T17:10:37+01:00",
-        "title": "Hoquei patins",
-        "subtitle": "Igualada HC-CP Calafell / OK Lliga / J9",
-        "description": "Setè classificat contra sisè. L'Igualada Rigat HC té 11 punts, i el CP Calafell La Menorquina en té 14.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1758291200775.jpg"
+        "start": "2026-12-19T20:00:00+01:00",
+        "stop": "2026-12-19T20:51:40+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Prèvia Barça-R. Societat / J17",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-19T15:33:43+01:00",
-        "stop": "2026-12-19T15:45:14+01:00",
-        "title": "Les Sisters",
-        "subtitle": "La passota",
-        "description": "La Wendy i les seves amigues publiquen una selfie cada dia exactament a les 12 del matí. Però quan la Marine intenta amagar una marca de coixí que li ha quedat a la Wendy a la cara, li acaba dibuixant una flor a la galta... amb un retolador permanent! La Wendy es posa feta un fera, però també enveja la seva germana, perquè no li importa el que pensi la gent. La Marine ensenya a la Wendy a passar dels altres...",
+        "start": "2026-12-19T19:33:56+01:00",
+        "stop": "2026-12-19T19:55:10+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "El destí encreuat de dues persones",
+        "description": "Un lladre que fuig corrents després de robar a casa d'una dona gran topa amb en Genta, que cau a terra i es fa un nyanyo al cap. El noi, enfadat, comença a empaitar-lo, però li acaba perdent la pista. Per localitzar-lo demana ajuda a la Lliga de Detectius Júnior. Finalment, quan el troben, descobreixen que no se'n recorda de res per culpa d'un cop al cap que s'ha donat quan ha caigut daltabaix d'un terraplè.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-19T15:45:14+01:00",
-        "stop": "2026-12-19T15:56:45+01:00",
-        "title": "Les Sisters",
-        "subtitle": "Operació: controlar la mama",
-        "description": "La mare de les Sisters s'ha torçat el turmell i s'ha de quedar a casa descansant. La Marine vol jugar a pirates amb les seves amigues i la Wendy ha convidat el Maxence d'amagat. Cap de les dues no vol renunciar als seus plans! L'únic que vol la seva mare és una mica de repòs, però les dues germanes faran el que calgui per treure-se-la de sobre. La situació s'acaba descontrolant.",
+        "start": "2026-12-19T19:55:10+01:00",
+        "stop": "2026-12-19T20:15:32+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "El punt cec de l'emprovador (1a part)",
+        "description": "La Ran, la Sonoko i la Masumi se'n van a una botiga per comprar-se un biquini. Quan en Conan veu el model que s'emprova la Masumi, de sobte li venen a la ment imatges d'un estiu llunyà, però no aconsegueix ubicar-les. Cansat d'esperar, se'n va a fer un tomb pel centre comercial. Quan es torna a reunir amb les noies se sent un crit. S'ha comès un crim en una de les botigues on havia entrat en Conan.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-19T15:34:29+01:00",
-        "stop": "2026-12-19T16:00:23+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "L'illa de Montserrat. Una ciutat fantasma al Carib",
-        "description": "A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
+        "start": "2026-12-19T19:08:21+01:00",
+        "stop": "2026-12-19T20:07:24+01:00",
+        "title": "Els caps de setmana llargs d'en Rick Stein",
+        "subtitle": "Bolonya",
+        "description": "A Bolonya, en Rick descobreix que els espaguetis a la bolonyesa, que per ell eren el plat bolonyès per excel·lència, allà són considerats gairebé una heretgia. Però aprendrà quina és la versió dels espaguetis que sí que mengen a Bolonya. Allà tastarà, entre altres plats, uns ravionlini deliciosos farcits de ceba dolça, calamarsos farcits, un parmesà madurat tretze anys, conill farcit de truita i pernil de Parma o la famosa mortadel·la. Per als bolonyesos, menjar bé és molt important.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-19T16:00:23+01:00",
-        "stop": "2026-12-19T16:26:13+01:00",
+        "start": "2026-12-19T20:07:24+01:00",
+        "stop": "2026-12-19T20:33:39+01:00",
         "title": "Volcans i homes",
-        "subtitle": "Mayotte. El naixement d'un gegant submarí",
-        "description": "Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat.Página 1 de 1",
+        "subtitle": "Santorini. Un cataclisme llegendari",
+        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
