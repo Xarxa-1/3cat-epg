@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T02:40:33.410050+00:00",
+  "updated": "2026-12-19T08:36:19.925393+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,8 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-19T03:30:00+01:00",
-        "stop": "2026-12-19T05:00:00+01:00",
+        "start": "2026-12-19T07:00:00+01:00",
+        "stop": "2026-12-19T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -52,19 +52,19 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-19T05:00:00+01:00",
-        "stop": "2026-12-19T06:00:00+01:00",
-        "title": "Jazz a l'estudi",
-        "subtitle": "Victor de Diego",
-        "description": "Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. ",
-        "genre": "JAZZ",
-        "image": ""
+        "start": "2026-12-19T10:00:00+01:00",
+        "stop": "2026-12-19T11:52:12+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-19T01:00:00+01:00",
-        "stop": "2026-12-19T06:00:00+01:00",
+        "start": "2026-12-19T07:00:00+01:00",
+        "stop": "2026-12-19T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-19T06:00:00+01:00",
-        "stop": "2026-12-19T07:00:00+01:00",
+        "start": "2026-12-19T10:00:00+01:00",
+        "stop": "2026-12-19T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-19T02:42:15+01:00",
-        "stop": "2026-12-19T04:38:30+01:00",
+        "start": "2026-12-19T09:17:06+01:00",
+        "stop": "2026-12-19T10:09:29+01:00",
+        "title": "Billar a 3 bandes",
+        "subtitle": "Dani Sánchez - Min-jun Han / PBA Tour",
+        "description": "El campió català Dani Sánchez i el sud-coreà Min-jun Han s'enfronten a la sisena prova de la temporada 2026-2027 del campionat de billar a tres bandes que organitza la PBA (Professional Billiards Association).",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"
+      },
+      {
+        "start": "2026-12-19T10:09:29+01:00",
+        "stop": "2026-12-19T12:05:41+01:00",
         "title": "Futbol",
         "subtitle": "FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final",
         "description": "Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).",
         "genre": "RETRANSMISSIONS ESPORTS",
         "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
-      },
-      {
-        "start": "2026-12-19T04:38:30+01:00",
-        "stop": "2026-12-19T04:55:00+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-19T03:34:00+01:00",
-        "stop": "2026-12-19T03:55:26+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Risc (L'últim atac de l'Esfinx Fosc - 1a part)",
-        "description": "Conscient que Ladybug sempre guanya gràcies a la seva prudència, l'Esfinx Fosc concep un pla diabòlic que inclou un supermalvat que té el poder d'empènyer totes les seves víctimes a córrer riscos. Quan la Marinette s'assabenta que l'Adrien ha de marxar de París durant unes quantes setmanes amb la Lila, la nova musa de la marca Agreste, està disposada a fer el que calgui per impedir-ho. Fins on serà capaç d'arribar? S'arriscarà a trair la seva identitat secreta per amor? I l'Adrien, s'arriscarà per fi a plantar cara al seu pare?",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-19T09:26:29+01:00",
+        "stop": "2026-12-19T09:49:11+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "- Rescats extrems: La Patrulla salva un monstre de pel·lícula",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-19T03:55:26+01:00",
-        "stop": "2026-12-19T04:17:04+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Rèplica (L'últim atac de l'Esfinx Fosc - 2a part)",
-        "description": "Sense sospitar que es troben sota la influència d'un akumatitzat molt perillós, Ladybug i el Gat Noir estan disposats a arriscar-se tant com calgui per tornar de seguida que puguin a la seva vida normal, on s'està a punt de capgirar el seu destí. Els nostres superherois subestimen un sentimonstre invulnerable, que a més es pensen que és l'únic enemic que tenen, i ells es van tornant cada vegada més vulnerables. I des de l'ombra, l'Esfinx Fosc espera que el seu últim pla surti bé i pugui aconseguir la seva primera victòria.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-19T09:49:11+01:00",
+        "stop": "2026-12-19T09:59:44+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "- Missió Peluda: La Patrulla salva el concert reial",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-19T03:14:09+01:00",
-        "stop": "2026-12-19T03:57:19+01:00",
-        "title": "Ben Fogle: Retorn a la fi del món",
-        "subtitle": "Tailàndia",
-        "description": "En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-19T08:47:36+01:00",
+        "stop": "2026-12-19T09:28:50+01:00",
+        "title": "Estàs igual!",
+        "subtitle": "Matrimoni olímpic",
+        "description": "'Estàs igual!', un espai de televisió original, emotiu i sorprenent, en què els protagonistes tindran l'oportunitat de retrobar-se amb el seu passat.Presentat per l'actriu Cristina Brondo, l'objectiu de cada capítol és repetir una fotografia de grup que es va fer anys enrere. Les persones que protagonitzen el programa es van perdre la pista fa molt de temps, i per aconseguir reunir-les, ha calgut investigar, viatjar i convèncer-les.Pel camí, 'Estàs igual!' descobrirà com han canviat les vides dels protagonistes, comprovarà si tots afrontem amb la mateixa il·lusió la retrobada i també retirarà l'època en què es va fer la fotografia.",
+        "genre": "ALTRES",
         "image": ""
       },
       {
-        "start": "2026-12-19T03:57:19+01:00",
-        "stop": "2026-12-19T04:43:59+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El globus aerostàtic",
-        "description": "Vic i Igualada podrien ser dues capitals del globus aerostàtic a Catalunya. Estem segurs que els viatges en globus és de les coses que has de fer un cop a la vida, però si això comporta llevar-se de matinada per no sé què dels vents, potser més d'un és baixa. Avui dediquem el capítol al globus aerostàtic. Ens visita en Toni Arbonés, un escalador català que ha obert més de 1.000 vies d'escalada arreu del món. Sortim a passejar en Patxi, un teckel de Barcelona, per la rebel·lió de Sobibor, el 1943.",
+        "start": "2026-12-19T09:28:50+01:00",
+        "stop": "2026-12-19T10:03:31+01:00",
+        "title": "Històries del Liceu",
+        "subtitle": "El Liceu abans del Liceu",
+        "description": "En el primer capítol, 'El Liceu abans del Liceu', expliquem què va motivar el naixement de l'actual Gran Teatre del Liceu, i per tant, l'enfocament ens portarà a conèixer el Liceu de Montsió, la gènesi de l'actual teatre, la rivalitat amb el Teatre Principal (de la Santa Creu), i sobretot, el perquè del nom 'Liceu' i la seva vinculació amb el Conservatori. També viurem quin és el procés que segueix el muntatge d'una òpera com Norma de Bellini -la primera que es va interpretar al Liceu de Montsió- des dels seus inicis fins a l'estrena i coneixerem també la gènesi de la dramatúrgia de la producció, i també veurem com la soprano protagonista comença a preparar-se el personatge principal d'aquesta òpera belcantista.",
         "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/4/2/1731078426224.jpg"
       }
     ],
     "oca1": [],
