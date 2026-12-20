@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T16:06:55.039179+00:00",
+  "updated": "2026-12-20T20:01:32.231569+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-20T17:04:42+01:00",
-        "stop": "2026-12-20T17:58:25+01:00",
-        "title": "Temps de silenci",
-        "subtitle": "Eleccions",
-        "description": "Tot i la a tragèdia, la vida continua. S'acosten les primeres eleccions generals democràtiques. La implicació és generalitzada. El partit comunista ha estat legalitzat, Joan de Borbó abdica dels seus drets dinàstics... En Ramon, tot i el delicat estat de salut, serà candidat. A la família, les coses no van bé. En Jaume se sent cada cop més menystingut pel seu pare adoptiu. I en Ramon força la màquina... Alguns, com l'Albert, hi participaran d'una manera activa, sense haver-s'ho proposat: és el joc democràtic. Altres, com la Núria, ho viuran d'una manera molt agredolça: la policia no té pressa per resoldre segons quins assumptes...",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "start": "2026-12-20T21:00:00+01:00",
+        "stop": "2026-12-20T22:06:35+01:00",
+        "title": "Telenotícies vespre",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-20T17:58:25+01:00",
-        "stop": "2026-12-20T18:48:38+01:00",
-        "title": "Temps de silenci",
-        "subtitle": "L'endemà",
-        "description": "La tragèdia ha unit la Isabel i la Núria, mentre el país celebra el retorn de la democràcia. A Catalunya, els resultats són molt diferents de la resta d'Espanya. Les coses comencen a canviar. Tot i que encara fan pinya, els franquistes perden suport en les instàncies de poder. La seva lluita comença a ser desesperada. Els qui els persegueixen estan en perill, encara...",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-20T22:06:35+01:00",
+        "stop": "2026-12-21T04:21:07+01:00",
+        "title": "Vèrtex",
+        "subtitle": "",
+        "description": "Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.",
+        "genre": "ENTREVISTES",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-20T16:30:00+01:00",
-        "stop": "2026-12-20T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-20T21:00:00+01:00",
+        "stop": "2026-12-20T23:00:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-20T18:30:00+01:00",
-        "stop": "2026-12-20T20:00:00+01:00",
+        "start": "2026-12-20T23:00:00+01:00",
+        "stop": "2026-12-21T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-20T17:03:08+01:00",
-        "stop": "2026-12-20T17:55:00+01:00",
-        "title": "Futbol",
-        "subtitle": "Calamocha CF-Barça Atlètic / Segona Federació / J16",
-        "description": "Els blaugranes, que tenen 30 punts i lluiten per l'ascens directe, visiten el camp del cuer. El conjunt aragonès només ha sumat 6 punts.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
+        "start": "2026-12-20T20:52:02+01:00",
+        "stop": "2026-12-20T21:04:16+01:00",
+        "title": "Esport Club Cap de Setmana",
+        "subtitle": "Esport Club",
+        "description": "Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
       },
       {
-        "start": "2026-12-20T17:55:00+01:00",
-        "stop": "2026-12-20T18:51:37+01:00",
+        "start": "2026-12-20T21:04:16+01:00",
+        "stop": "2026-12-20T22:01:22+01:00",
         "title": "Futbol",
-        "subtitle": "CE Europa-Gimnàstic de Tarragona / Primera Federació / J17",
-        "description": "Sumar és urgent per als dos equips, que es volen allunyar del descens. Els graciencs, que afronten el matx amb la injecció moral de la classificació a la Copa, tenen 19 punts. Els tarragonins, 17.",
+        "subtitle": "Logronyo-FC Barcelona / Copa de la Reina / Vuitens de final",
+        "description": "Les blaugranes comencen a la Rioja la defensa del títol, que han guanyat consecutivament en les 3 últimes edicions.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-20T16:56:15+01:00",
-        "stop": "2026-12-20T17:18:25+01:00",
-        "title": "Capità Tsubasa. Campions",
-        "subtitle": "Un nou desafiament",
-        "description": "El Tsubasa no participa a la concentració de la selecció júnior japonesa perquè es va lesionar al Campionat Nacional. Pel que fa al Hyuga, demostra que té un nivell molt alt fins i tot quan juga contra jugadors de preparatòria.",
+        "start": "2026-12-20T21:00:08+01:00",
+        "stop": "2026-12-20T21:21:01+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Hèrcules, l'escarabat gegant",
+        "description": "L'equip dels germans Kratt és a la selva pluvial de l'Amèrica Central per estudiar les característiques de l'escarabat hèrcules, l'escarabat més gros i més fort que hi ha. A causa d'un accident amb el miniaturitzador, un escarabat d'aquests es fa més gros i es transforma en un escarabat gegant que amenaça de destruir la selva i una ciutat que hi ha a prop. L'equip dels germans Kratt haurà de trobar la manera d'evitar-ho i de fer-lo tornar a la mida normal. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-20T17:18:25+01:00",
-        "stop": "2026-12-20T17:39:34+01:00",
-        "title": "Capità Tsubasa. Campions",
-        "subtitle": "Un antic rival",
-        "description": "El Tsubasa promet que es recuperarà de la lesió abans del torneig de França, que té lloc en dues setmanes. La selecció viatja fins a Alemanya, on es retroba amb el Wakabayashi, que serà el seu rival al partit amistós contra l'Hamburg.",
+        "start": "2026-12-20T21:21:01+01:00",
+        "stop": "2026-12-20T21:41:10+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Conills de primavera",
+        "description": "Els germans Kratt tenen feina pintant ous de colors per Pasqua. El Chris i el Martin decideixen que seria una aventura genial buscar l'autèntic conill de Pasqua. El Chris creu que hauria de ser una llebre americana, mentre que el Martin creu que hauria de ser una llebre antílop. Decideixen separar-se i el primer es dirigeix al nord, mentre que el segon es dirigeix al sud per mirar de trobar el conill de Pasqua ideal.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-20T15:36:05+01:00",
-        "stop": "2026-12-20T17:05:49+01:00",
-        "title": "Teatre",
-        "subtitle": "Escape Room",
-        "description": "Dues parelles d'amics de tota la vida, queden per fer un escape room (el joc de moda del moment) al barri d'Hostafrancs on recentment s'ha trobat, en un contenidor, el cadàver d'un home esquarterat... Els quatre amics es pensen que els espera un joc divertit per passar l'estona, posar a prova la seva intel·ligència i riure una miqueta. Però tan bon punt la porta de l'habitació es tanca hermèticament al seu darrere i comença el compte enrere, comencen a passar coses estranyes. Sortir d'aquell escape room no serà gens fàcil, i el joc es convertirà en un infern que posarà a prova la seva amistat fins a límits insospitats. Encara que no ho sembli això és una comèdia... una comèdia de por! Direcció: JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWEGIntèrprets: JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA, SL ",
-        "genre": "TEATRE",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/2/1687531038929.jpg"
+        "start": "2026-12-20T21:02:05+01:00",
+        "stop": "2026-12-20T21:31:47+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Zika: mare contra mare",
+        "description": "El virus del Zika s'ha convertit en un perill per a les dones gestants, que són la veritable població sensible. Si el virus passa a la placenta de l'embrió o del fetus, al cordó umbilical, al cos de l'encara nonat i finalment arriba al cervell, pot causar-hi diverses malformacions i la temuda microcefàlia.Les femelles de mosquit són les úniques que ens piquen i poden transmetre la malaltia. Son vegetarianes, però per fer els ous necessiten, imperativament, una proteïna que només tenen els animals de sang calenta. És per això que aquesta malaltia s'ha acabat convertint en una lluita de mare contra mare. En un adult sa, aquest virus provoca una mena de grip lleu. Es transmet per una picada del mosquit de la febre groga (aedes aegypti) tot i que també es pot contagiar per via sanguínia i sexual. De moment, el vector del Zika no ha arribat a l'estat espanyol però s'està propagant ràpidament per Amèrica. A Catalunya, un total de 21 dones gestants ha patit la febre del Zika en viatjar a Amèrica. I d'aquestes, cinc han donat a llum nadons sans. Només hi ha hagut un únic cas de microcefàlia i malformacions en un bebè. Per evitar la propagació d'aquesta febre és imprescindible controlar l'expansió del mosquit de la febre groga i reduir la població del mosquit tigre a Europa. ",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       },
       {
-        "start": "2026-12-20T17:05:49+01:00",
-        "stop": "2026-12-20T18:40:19+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "Fènix 11*23",
-        "description": "Fènix 11*23Productores: Benecé Produccions SL i Arriska en producció associada amb Televisió de Catalunya, 2012Directors: Joel Joan i Sergi LaraGuionistes: Albert Plans i Hèctor HernándezDirector de fotografia: Elisabet RourichCompositor música: Roger JuliàIntèrprets: Nil Cardoner (Èric), Rosa Gàmiz (Rosa Mari), Alex Casanovas (Ferran), Pau Poch (Àdam), Lluis Villanueva (Emilio), Adrià Garcia (Pau), Mireia Vilapuig (Mireia), Roberto Martinez (Cardeñosa), Ana Garcia (fiscal), Oriol Blasco (Eduard) i Anna Paniagua (Rosario)A la tardor de l'any 2004, l'Èric Bertran, un nen de 14 anys, crea una web inspirada en Harry Potter i l'Orde del Fènix per defensar la llengua catalana.Una nit, trenta guàrdies civils de la brigada antiterrorista de Madrid, irrompen a casa seva i l'acusen de terrorista informàtic. El seu crim; enviar un mail a uns supermercats demanant l'etiquetatge en català.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1750238204861.jpg"
+        "start": "2026-12-20T21:31:47+01:00",
+        "stop": "2026-12-20T22:01:14+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Arribarem a centenaris?",
+        "description": "Un equip d'investigadors de la Universitat de Lleida, l'IRB Lleida i la Universitat de València ha comparat els greixos del plasma sanguini d'una trentena de persones centenàries amb la d'octogenaris i d'adults joves sans. I ha descobert que la longevitat extrema en humans també s'associa a una major resistència a l'oxidació. Els famosos radicals lliures són extremadament reactius, tant que acaben fent petites, però constants, lesions cel·lulars. I la cèl·lula envelleix. Es pot retardar el procés? La metionina ens és fonamental per viure, però si n'hi ha massa, es dispara la fabricació de radicals lliures. Què és? En quins aliments es troba? I si vivim cada cop més, quants centenaris hi haurà a Catalunya d'aquí a pocs anys?",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       }
     ],
     "oca1": [],
