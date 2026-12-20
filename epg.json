@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T20:01:32.231569+00:00",
+  "updated": "2026-12-20T23:30:12.172665+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-20T21:00:00+01:00",
-        "stop": "2026-12-20T22:06:35+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-21T00:30:00+01:00",
+        "stop": "2026-12-21T00:59:58+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-20T22:06:35+01:00",
-        "stop": "2026-12-21T04:21:07+01:00",
-        "title": "Vèrtex",
+        "start": "2026-12-21T00:59:58+01:00",
+        "stop": "2026-12-21T02:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.",
-        "genre": "ENTREVISTES",
-        "image": ""
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-20T21:00:00+01:00",
-        "stop": "2026-12-20T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-21T00:30:00+01:00",
+        "stop": "2026-12-21T01:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-20T23:00:00+01:00",
-        "stop": "2026-12-21T00:30:00+01:00",
+        "start": "2026-12-21T01:00:00+01:00",
+        "stop": "2026-12-21T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-20T20:52:02+01:00",
-        "stop": "2026-12-20T21:04:16+01:00",
-        "title": "Esport Club Cap de Setmana",
-        "subtitle": "Esport Club",
-        "description": "Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"
+        "start": "2026-12-20T22:55:00+01:00",
+        "stop": "2026-12-21T00:31:17+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Anàlisi de la jornada / J17 / Diumenge",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       },
       {
-        "start": "2026-12-20T21:04:16+01:00",
-        "stop": "2026-12-20T22:01:22+01:00",
-        "title": "Futbol",
-        "subtitle": "Logronyo-FC Barcelona / Copa de la Reina / Vuitens de final",
-        "description": "Les blaugranes comencen a la Rioja la defensa del títol, que han guanyat consecutivament en les 3 últimes edicions.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
+        "start": "2026-12-21T00:31:17+01:00",
+        "stop": "2026-12-21T00:47:56+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-20T21:00:08+01:00",
-        "stop": "2026-12-20T21:21:01+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Hèrcules, l'escarabat gegant",
-        "description": "L'equip dels germans Kratt és a la selva pluvial de l'Amèrica Central per estudiar les característiques de l'escarabat hèrcules, l'escarabat més gros i més fort que hi ha. A causa d'un accident amb el miniaturitzador, un escarabat d'aquests es fa més gros i es transforma en un escarabat gegant que amenaça de destruir la selva i una ciutat que hi ha a prop. L'equip dels germans Kratt haurà de trobar la manera d'evitar-ho i de fer-lo tornar a la mida normal. ",
+        "start": "2026-12-21T00:08:33+01:00",
+        "stop": "2026-12-21T00:30:36+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Passió",
+        "description": "La Marinette intenta convence's que estima el Gat Noir per treure's l'Adrien del cap. L'Adrien, que ha renunciat a estimar Ladybug, intenta trobar la manera de declarar els seus sentiments a la Marinette. Quan tot se'ls hi capgira, Ladybug i el Gat Noir intercanvien els seus prodigis per fugir d'una malvada despietada. Però el retorn de Mister Bug encara farà que Lady Noire tingui les coses menys clares.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-20T21:21:01+01:00",
-        "stop": "2026-12-20T21:41:10+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Conills de primavera",
-        "description": "Els germans Kratt tenen feina pintant ous de colors per Pasqua. El Chris i el Martin decideixen que seria una aventura genial buscar l'autèntic conill de Pasqua. El Chris creu que hauria de ser una llebre americana, mentre que el Martin creu que hauria de ser una llebre antílop. Decideixen separar-se i el primer es dirigeix al nord, mentre que el segon es dirigeix al sud per mirar de trobar el conill de Pasqua ideal.",
+        "start": "2026-12-21T00:30:36+01:00",
+        "stop": "2026-12-21T00:51:36+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Reunió",
+        "description": "Mentre visita el museu del Louvre, la Marinette fa un doble descobriment. Primer, s'adona que la seva amiga Alix, a qui va confiar el prodigi del conill, ha descobert una manera de comunicar-se amb els seus éssers estimats sense tornar al present. Segon, la Marinette s'assabenta que ella també pot fer servir el seu kwagatama per comunicar-se amb els records dels antics guardians dels prodigis. Potser això l'ajudarà a salvar-se de la trampa que li ha parat el Monarca?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-20T21:02:05+01:00",
-        "stop": "2026-12-20T21:31:47+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Zika: mare contra mare",
-        "description": "El virus del Zika s'ha convertit en un perill per a les dones gestants, que són la veritable població sensible. Si el virus passa a la placenta de l'embrió o del fetus, al cordó umbilical, al cos de l'encara nonat i finalment arriba al cervell, pot causar-hi diverses malformacions i la temuda microcefàlia.Les femelles de mosquit són les úniques que ens piquen i poden transmetre la malaltia. Son vegetarianes, però per fer els ous necessiten, imperativament, una proteïna que només tenen els animals de sang calenta. És per això que aquesta malaltia s'ha acabat convertint en una lluita de mare contra mare. En un adult sa, aquest virus provoca una mena de grip lleu. Es transmet per una picada del mosquit de la febre groga (aedes aegypti) tot i que també es pot contagiar per via sanguínia i sexual. De moment, el vector del Zika no ha arribat a l'estat espanyol però s'està propagant ràpidament per Amèrica. A Catalunya, un total de 21 dones gestants ha patit la febre del Zika en viatjar a Amèrica. I d'aquestes, cinc han donat a llum nadons sans. Només hi ha hagut un únic cas de microcefàlia i malformacions en un bebè. Per evitar la propagació d'aquesta febre és imprescindible controlar l'expansió del mosquit de la febre groga i reduir la població del mosquit tigre a Europa. ",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": ""
+        "start": "2026-12-20T23:36:40+01:00",
+        "stop": "2026-12-21T01:10:02+01:00",
+        "title": "Visca els microbis",
+        "subtitle": "Visca els microbis",
+        "description": "Des de la dècada de 1960, la prevalença de les anomenades malalties atòpiques, com ara les al·lèrgies al pol·len i a certs aliments, així com l'asma i l'èczema, s'ha duplicat cada deu anys als països industrialitzats. Fa 50 anys, aquestes afeccions les patia el 5% de la població, en comparació amb el 35% actual. En aquest documental, la directora Marie-Monique Robin entrevista una vintena d'investigadors capdavanters per esbrinar els motius d'aquest canvi. Tot indica que l'exposició als microbis, especialment a la infància, podria tenir un efecte protector davant d'aquestes malalties que l'estil de vida urbà ens ha fet perdre.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1797324098865.jpg"
       },
       {
-        "start": "2026-12-20T21:31:47+01:00",
-        "stop": "2026-12-20T22:01:14+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Arribarem a centenaris?",
-        "description": "Un equip d'investigadors de la Universitat de Lleida, l'IRB Lleida i la Universitat de València ha comparat els greixos del plasma sanguini d'una trentena de persones centenàries amb la d'octogenaris i d'adults joves sans. I ha descobert que la longevitat extrema en humans també s'associa a una major resistència a l'oxidació. Els famosos radicals lliures són extremadament reactius, tant que acaben fent petites, però constants, lesions cel·lulars. I la cèl·lula envelleix. Es pot retardar el procés? La metionina ens és fonamental per viure, però si n'hi ha massa, es dispara la fabricació de radicals lliures. Què és? En quins aliments es troba? I si vivim cada cop més, quants centenaris hi haurà a Catalunya d'aquí a pocs anys?",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": ""
+        "start": "2026-12-21T01:10:02+01:00",
+        "stop": "2026-12-21T01:59:41+01:00",
+        "title": "1979: L'any de la Revolució Islamista",
+        "subtitle": "1r episodi: Del gener al juny",
+        "description": "Aquesta primera part del documental explica que la dècada del 1970 va portar una ràpida modernització i una ràpida liberalització social als països de l'Orient Mitjà. Però l'any 1979, un seguit d'esdeveniments van esvair les ideologies que ho havien fet possible. L'Iran, sumit en l'anarquia després del col·lapse del règim prooccidental del xa, va viure el retorn triomfal de Ruhollah Khomeini, que tornava de l'exili. Els islamistes de tota la regió estaven exultants. Mentrestant, a Egipte, la tensa preparació de la firma d'un tractat de pau amb Israel per part del president Sadat va desencadenar una violenta reacció dels islamistes egipcis. En aquest context, van sorgir dues crisis més: una al govern comunista de l'Afganistan, s'havia d'enfrontar amb els insurgents, i una altra al govern de l'Aràbia Saudita, que havia d'afrontar les conseqüències de la Revolució Iraniana a casa seva.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1743670818060.jpg"
       }
     ],
     "oca1": [],
