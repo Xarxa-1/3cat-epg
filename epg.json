@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T00:22:48.448651+00:00",
+  "updated": "2026-12-20T05:28:00.789904+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-20T00:56:20+01:00",
-        "stop": "2026-12-20T02:19:18+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "El criminal",
-        "description": "EL CRIMINALProductora: Televisió de Catalunya, Dream Team Concept, S.L, Televisió Valenciana, Malvarrosa Producciones, Kalida Producciones i Luna de Itaca, 2010Director: Carles VilaGuió: Luis Marias Director de fotografia: Cesar HernandoMúsica: Constantino Martinez-OrtsIntèrprets: Jose Luis García-Pérez (Daniel), Rebeca Badía (Clara), Ivana Miño (Ileana) i Maria Espejo (Patricia)Com pot afectar en la vida d'una persona normal i corrent el fet de cometre un assassinat?. Un assassinat involuntari, i sense testimonis. Un assassinat en el que res ens acusa. Ho diríem a la policia? Ens arrossegaria el penediment, o potser la por de ser castigats? Tractaríem de guardar el secret?. Ho confessarem a les persones més properes?. En el criminal es plantegen aquesta situació i quina serà la reacció del protagonista i el seu entorn davant d'aquest dubte.",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": ""
-      },
-      {
-        "start": "2026-12-20T02:19:18+01:00",
-        "stop": "2026-12-20T02:30:00+01:00",
-        "title": "Talent creatiu",
-        "subtitle": "Oscar D'Aniello, ciclista i raper",
-        "description": "Nom artístic d'Oscar D'Aniello, músic conegut per formar part actualment de la banda Delafé y las Flores Azules juntament amb Helena Miquel. La seva música bascula entre el pop, l'indie, el hip hop i el trip hop. A la sèrie explica els seus inicis com a músic, el seu pas per Mishima, les claus de l'èxit, de la indústria musical, de la seva manera de crear i de com arribar a ser feliç.",
-        "genre": "ALTRES",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-20T01:00:00+01:00",
-        "stop": "2026-12-20T06:00:00+01:00",
+        "start": "2026-12-20T06:00:00+01:00",
+        "stop": "2026-12-20T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +52,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
+        "start": "2026-12-20T07:00:00+01:00",
+        "stop": "2026-12-20T10:12:40+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      }
+    ],
+    "324": [
+      {
         "start": "2026-12-20T06:00:00+01:00",
         "stop": "2026-12-20T07:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-20T07:00:00+01:00",
+        "stop": "2026-12-20T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-20T00:57:04+01:00",
-        "stop": "2026-12-20T02:27:41+01:00",
-        "title": "Gol a gol",
-        "subtitle": "Post Barça-R. Societat / J17",
-        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
-      },
-      {
-        "start": "2026-12-20T02:27:41+01:00",
-        "stop": "2026-12-20T02:46:08+01:00",
+        "start": "2026-12-20T06:27:14+01:00",
+        "stop": "2026-12-20T06:45:58+01:00",
         "title": "3CatInfo Esports",
         "subtitle": "",
         "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+      },
+      {
+        "start": "2026-12-20T06:45:58+01:00",
+        "stop": "2026-12-20T08:17:31+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Post Barça-R. Societat / J17",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-20T01:11:28+01:00",
-        "stop": "2026-12-20T01:32:24+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Joia",
-        "description": "La Marinette descobreix sorpresa que una excompanya d'escola que es diu Socqueline es fa passar per Ladybug. Intenta dissuadir-la de posar-se en perill d'aquesta manera, però el Monarca la persegueix, convençut que és l'autèntica Ladybug. El Monarca confia a un malvat akumatitzat el poder del prodigi de la joia, que revela els secrets més amagats de la gent. Podran l'autèntica Ladybug i el Gat Noir esquivar aquest poder?",
+        "start": "2026-12-20T06:22:58+01:00",
+        "stop": "2026-12-20T06:43:49+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i Bufalo Bill",
+        "description": "Les Tres Bessones es queden soles a casa i decideixen jugar a indis i cowboys. Així, doncs, quan arriba la Bruixa Avorrida, la lliguen, canten i ballen com indis al seu voltant… Ella, sense miraments, les envia a l'Oest americà, on coneixeran en Buffalo Bill i viuran aventures increïbles amb ell.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-20T01:32:24+01:00",
-        "stop": "2026-12-20T01:54:18+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Il·lusió",
-        "description": "Tot i que Ladybug ja no li pot confiar cap prodigi, el Nino vol continuar ajudant la superheroïna i el Gat Noir. Decideix crear un grup de resistència a l'institut. La primera missió de l'organització secreta és esbrinar com funciona el poder del Monarca provocant deliberadament una akumatització. Però els primers membres de la resistència, la Marinette, l'Adrien i l'Alya, no ho veuen clar. Estarien d'acord amb el pla, Ladybug i el Gat Noir?",
+        "start": "2026-12-20T06:43:49+01:00",
+        "stop": "2026-12-20T07:05:22+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i l'home de Cromanyó",
+        "description": "Les bessones van a parar al Paleolític. Allà veuran com vivien els nostres avantpassats i descobriran noves maneres de sobreviure. L'experiència serà tan intensa, que ni s'adonaran que hi passaran tot un any.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-20T01:18:57+01:00",
-        "stop": "2026-12-20T01:44:09+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "El Perú. La ciutat blanca amenaçada",
-        "description": "La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-20T06:21:05+01:00",
+        "stop": "2026-12-20T06:47:06+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Nutrició: buscant l’equilibri",
+        "description": "Fa nou anys, en Joel Lafiguera era un nen obès. Va arribar a pesar 95 quilos. Ara que té 18 anys, la reportera Georgina Pujol el retroba per veure com ha evolucionat. En aquest capítol, entenem per què els aliments més greixosos i calòrics, enganxen tant. I per què el sucre és l'enemic més dolç, que fins i tot altera l'estat anímic. Els nens canvien l'entrepà de berenar per brioixeria industrial. I aquest només és un dels motius que fan que a Catalunya, un de cada 4 nens, d'entre 3 i 12 anys, tingui un excés de pes i de greix.",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       },
       {
-        "start": "2026-12-20T01:44:09+01:00",
-        "stop": "2026-12-20T02:09:13+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Islàndia. La màgia de la lava de Reykjanes",
-        "description": "Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-20T06:47:06+01:00",
+        "stop": "2026-12-20T07:14:34+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Detecció precoç del càncer de còlon",
+        "description": "El càncer de còlon és el més freqüent i, en canvi, el més desconegut, tot i que a Catalunya cada any se'n diagnostiquen més de 4.500 casos nous. Diagnosticar-lo a temps és clau per poder-lo tractar. En Pedro Labrador té 63 anys i, gràcies a una nova prova de detecció precoç, ha descobert que té un tumor maligne a l'intestí gros. Cal extirpar-li el còlon sencer per evitar que es reprodueixi el tumor. De totes maneres, el que més angoixa en Pedro és la possibilitat que li facin un anus artificial. El Dr. Antoni Castells, del Clínic de Barcelona, explica que ara és molt fàcil prevenir el càncer colorectal. N'hi ha prou amb una petitíssima mostra per saber si la femta conté traces de sang. Si hi ha sang, pot ser que hi hagi un pòlip o bé un càncer. I per saber-ho es fa una colonoscòpia.Guiada pel Dr. Castells, la reportera Georgina Pujol practica sobre un model de plàstic la tècnica de la colonoscòpia, que és molt poc agressiva. Més tard entra al quiròfan amb el cirurgià Antonio de Lacy, que opera en Pedro amb una nova tècnica que permet veure l'interior del cos en tres dimensions. Això permet que l'operació sigui més ràpida i segura.",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       }
     ],
