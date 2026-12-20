@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T11:01:27.172535+00:00",
+  "updated": "2026-12-20T16:06:55.039179+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-20T12:00:00+01:00",
-        "stop": "2026-12-20T14:30:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-20T17:04:42+01:00",
+        "stop": "2026-12-20T17:58:25+01:00",
+        "title": "Temps de silenci",
+        "subtitle": "Eleccions",
+        "description": "Tot i la a tragèdia, la vida continua. S'acosten les primeres eleccions generals democràtiques. La implicació és generalitzada. El partit comunista ha estat legalitzat, Joan de Borbó abdica dels seus drets dinàstics... En Ramon, tot i el delicat estat de salut, serà candidat. A la família, les coses no van bé. En Jaume se sent cada cop més menystingut pel seu pare adoptiu. I en Ramon força la màquina... Alguns, com l'Albert, hi participaran d'una manera activa, sense haver-s'ho proposat: és el joc democràtic. Altres, com la Núria, ho viuran d'una manera molt agredolça: la policia no té pressa per resoldre segons quins assumptes...",
+        "genre": "SÈRIE DRAMÀTICA",
+        "image": ""
       },
       {
-        "start": "2026-12-20T14:30:00+01:00",
-        "stop": "2026-12-20T15:36:43+01:00",
-        "title": "Telenotícies migdia",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "start": "2026-12-20T17:58:25+01:00",
+        "stop": "2026-12-20T18:48:38+01:00",
+        "title": "Temps de silenci",
+        "subtitle": "L'endemà",
+        "description": "La tragèdia ha unit la Isabel i la Núria, mentre el país celebra el retorn de la democràcia. A Catalunya, els resultats són molt diferents de la resta d'Espanya. Les coses comencen a canviar. Tot i que encara fan pinya, els franquistes perden suport en les instàncies de poder. La seva lluita comença a ser desesperada. Els qui els persegueixen estan en perill, encara...",
+        "genre": "SÈRIE DRAMÀTICA",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-20T12:00:00+01:00",
-        "stop": "2026-12-20T14:30:00+01:00",
+        "start": "2026-12-20T16:30:00+01:00",
+        "stop": "2026-12-20T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,86 +72,76 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-20T14:30:00+01:00",
-        "stop": "2026-12-20T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-20T18:30:00+01:00",
+        "stop": "2026-12-20T20:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-20T10:53:20+01:00",
-        "stop": "2026-12-20T12:25:00+01:00",
-        "title": "Gol a gol",
-        "subtitle": "Post Barça-R. Societat / J17",
-        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
+        "start": "2026-12-20T17:03:08+01:00",
+        "stop": "2026-12-20T17:55:00+01:00",
+        "title": "Futbol",
+        "subtitle": "Calamocha CF-Barça Atlètic / Segona Federació / J16",
+        "description": "Els blaugranes, que tenen 30 punts i lluiten per l'ascens directe, visiten el camp del cuer. El conjunt aragonès només ha sumat 6 punts.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       },
       {
-        "start": "2026-12-20T12:25:00+01:00",
-        "stop": "2026-12-20T14:17:55+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Barça-Saragossa / Primera Divisió / J13",
-        "description": "La visita del cuer al Palau és una bona oportunitat perquè els blaugranes consolidin la segona posició a la taula. Els aragonesos només han sumat 1 punt de 36.",
+        "start": "2026-12-20T17:55:00+01:00",
+        "stop": "2026-12-20T18:51:37+01:00",
+        "title": "Futbol",
+        "subtitle": "CE Europa-Gimnàstic de Tarragona / Primera Federació / J17",
+        "description": "Sumar és urgent per als dos equips, que es volen allunyar del descens. Els graciencs, que afronten el matx amb la injecció moral de la classificació a la Copa, tenen 19 punts. Els tarragonins, 17.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-20T11:43:09+01:00",
-        "stop": "2026-12-20T12:07:15+01:00",
-        "title": "Pat, el gos (especials)",
-        "subtitle": "El Pat Noel",
-        "description": "És el dia abans de Nadal i a casa de la Lola enllesteixen els preparatius per mirar de passar unes festes fantàstiques. Però al Víctor li truquen els seus pares i li diuen que per culpa d'una nevada estan bloquejats a l'aeroport i no arribaran a temps per passar junts la nit de Nadal, i que s'haurà de quedar a casa de la Lola.",
+        "start": "2026-12-20T16:56:15+01:00",
+        "stop": "2026-12-20T17:18:25+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Un nou desafiament",
+        "description": "El Tsubasa no participa a la concentració de la selecció júnior japonesa perquè es va lesionar al Campionat Nacional. Pel que fa al Hyuga, demostra que té un nivell molt alt fins i tot quan juga contra jugadors de preparatòria.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-20T12:07:15+01:00",
-        "stop": "2026-12-20T12:14:09+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "Problemes dobles",
-        "description": "En Grizzy s'ha comprat una pantalla gegant de cinema per a la cabana que transforma el seu documental preferit en una experiència increïble de llum i so. Però la festa dels Lèmmings li arruïna la tranquil·litat. Mentre els persegueix per destrossar-los l'equip de música, descobreix perplex que un os i uns rosegadors igual a ells també estan involucrats en una persecució d'alta velocitat.",
+        "start": "2026-12-20T17:18:25+01:00",
+        "stop": "2026-12-20T17:39:34+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Un antic rival",
+        "description": "El Tsubasa promet que es recuperarà de la lesió abans del torneig de França, que té lloc en dues setmanes. La selecció viatja fins a Alemanya, on es retroba amb el Wakabayashi, que serà el seu rival al partit amistós contra l'Hamburg.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-20T11:55:38+01:00",
-        "stop": "2026-12-20T12:21:42+01:00",
-        "title": "Artistes",
-        "subtitle": "Laura Rosel",
-        "description": "En aquest capítol d'Artistes hem fet trobada amb la periodista Laura Rosel a Catalunya Ràdio.Descobrirem quines són les seves habilitats artístiques mentre pintem una rèplica del quadre 'La llibertat guiant el poble' d'Eugène Delacroix. L'obra serà el punt de partida per què la Laura faci una crida feminista. I també veurem com l'art és capaç de provocar canvis en un mateix i al món. Els nostres artistes també li faran retrats fotogràfics, caricatura, li dediquen una cançó i li fan un dibuix molt original del laberíntic edifici dels estudis de Catalunya Ràdio.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-20T15:36:05+01:00",
+        "stop": "2026-12-20T17:05:49+01:00",
+        "title": "Teatre",
+        "subtitle": "Escape Room",
+        "description": "Dues parelles d'amics de tota la vida, queden per fer un escape room (el joc de moda del moment) al barri d'Hostafrancs on recentment s'ha trobat, en un contenidor, el cadàver d'un home esquarterat... Els quatre amics es pensen que els espera un joc divertit per passar l'estona, posar a prova la seva intel·ligència i riure una miqueta. Però tan bon punt la porta de l'habitació es tanca hermèticament al seu darrere i comença el compte enrere, comencen a passar coses estranyes. Sortir d'aquell escape room no serà gens fàcil, i el joc es convertirà en un infern que posarà a prova la seva amistat fins a límits insospitats. Encara que no ho sembli això és una comèdia... una comèdia de por! Direcció: JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWEGIntèrprets: JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA, SL ",
+        "genre": "TEATRE",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/2/1687531038929.jpg"
       },
       {
-        "start": "2026-12-20T12:21:42+01:00",
-        "stop": "2026-12-20T12:49:57+01:00",
-        "title": "Animals arquitectes",
-        "subtitle": "Josep Bunyesc",
-        "description": "El lleidatà Josep Bunyesc és un arquitecte de natura i muntanya, el Kilian Jornet de l'arquitectura. Construeix els edificis més alts de Catalunya, a més de 2.000 m, i és l'ideòleg de les cases positives, construccions sostenibles que generen més energia que la que consumeixen. La seva arquitectura incorpora materials locals com la fusta, la palla o la pedra, i es caracteritza per un gran respecte per l'entorn.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/6/1698653096861.jpg"
+        "start": "2026-12-20T17:05:49+01:00",
+        "stop": "2026-12-20T18:40:19+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "Fènix 11*23",
+        "description": "Fènix 11*23Productores: Benecé Produccions SL i Arriska en producció associada amb Televisió de Catalunya, 2012Directors: Joel Joan i Sergi LaraGuionistes: Albert Plans i Hèctor HernándezDirector de fotografia: Elisabet RourichCompositor música: Roger JuliàIntèrprets: Nil Cardoner (Èric), Rosa Gàmiz (Rosa Mari), Alex Casanovas (Ferran), Pau Poch (Àdam), Lluis Villanueva (Emilio), Adrià Garcia (Pau), Mireia Vilapuig (Mireia), Roberto Martinez (Cardeñosa), Ana Garcia (fiscal), Oriol Blasco (Eduard) i Anna Paniagua (Rosario)A la tardor de l'any 2004, l'Èric Bertran, un nen de 14 anys, crea una web inspirada en Harry Potter i l'Orde del Fènix per defensar la llengua catalana.Una nit, trenta guàrdies civils de la brigada antiterrorista de Madrid, irrompen a casa seva i l'acusen de terrorista informàtic. El seu crim; enviar un mail a uns supermercats demanant l'etiquetatge en català.",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1750238204861.jpg"
       }
     ],
-    "oca1": [
-      {
-        "start": "2026-12-20T11:44:55+01:00",
-        "stop": "2026-12-20T13:59:50+01:00",
-        "title": "Bàsquet Lliga Endesa ACB Masculina",
-        "subtitle": "- Kids&Us Manresa-FIATC Girona / Lliga / J13",
-        "description": "Els dos equips afronten el derbi amb una trajectòria capicua. Els del Bages (5 victòries i 7 derrotes) reben el conjunt gironí (7 victòries i 5 derrotes).",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"
-      }
-    ],
+    "oca1": [],
     "oca2": [],
     "oca3": [],
     "oca4": []
