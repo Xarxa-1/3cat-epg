@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T09:40:39.279275+00:00",
+  "updated": "2026-12-21T19:27:20.789461+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-21T10:30:32+01:00",
-        "stop": "2026-12-21T13:55:00+01:00",
-        "title": "Tot es mou",
+        "start": "2026-12-21T19:53:55+01:00",
+        "stop": "2026-12-21T21:00:00+01:00",
+        "title": "Atrapa'm si pots",
         "subtitle": "",
-        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
-        "genre": "MAGAZINE",
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
         "image": ""
       },
       {
-        "start": "2026-12-21T13:55:00+01:00",
-        "stop": "2026-12-21T14:30:00+01:00",
-        "title": "Telenotícies comarques",
+        "start": "2026-12-21T21:00:00+01:00",
+        "stop": "2026-12-21T22:06:08+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
         "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-21T10:30:00+01:00",
-        "stop": "2026-12-21T12:00:00+01:00",
+        "start": "2026-12-21T20:00:00+01:00",
+        "stop": "2026-12-21T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,78 +72,88 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-21T12:00:00+01:00",
-        "stop": "2026-12-21T13:55:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-21T21:00:00+01:00",
+        "stop": "2026-12-21T22:05:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-21T10:20:51+01:00",
-        "stop": "2026-12-21T10:45:27+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Els llacs volcànics en terra maori",
-        "description": "En aquest episodi, Arnaud Guérin, fotògraf professional i geòleg apassionat per la vulcanologia, se'n va a Nova Zelanda, amb l'interès específic de visitar els àcids llacs de cràter. L'acompanyarem en la seva visita al llac volcànic de l'illa de White Island, el llac Taupo de l'illa del Nord i el llac del volcà Ruapehu, que els maoris consideren una muntanya sagrada.Això ens permetrà veure alhora el punt de vista dels científics que analitzen l'aigua i els gasos dels llacs, i també els estrats del terreny que mostren les diferents erupcions, i el punt de vista tradicional i religiós dels maoris.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-21T20:27:41+01:00",
+        "stop": "2026-12-21T21:02:23+01:00",
+        "title": "Zona zàping",
+        "subtitle": "",
+        "description": "El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
       },
       {
-        "start": "2026-12-21T10:45:27+01:00",
-        "stop": "2026-12-21T11:10:18+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Tresors per als homes",
-        "description": "En aquest episodi, Arnaud Guérin, fotògraf professional i geòleg apassionat per la vulcanologia, ens porta a Nova Zelanda. Visitarem amb ell l'illa de Mayor Island, un santuari natural ofert pels maoris a l'obsidiana, i veurem, per mitjà d'entrevistes a persones molt diverses, la gran importància que té a l'illa del Nord la geotèrmia, tant per als usos industrials i agrícoles, com per a la vida quotidiana de les persones que viuen a tocar dels guèisers i les fonts termals. A part dels estudis dels biòlegs i els microbiòlegs sobre les curioses formacions microbianes que es generen en aquests entorns extrems i que ofereixen noves interpretacions sobre l'origen de la vida a la Terra. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-21T21:02:23+01:00",
+        "stop": "2026-12-21T21:35:45+01:00",
+        "title": "La frontal",
+        "subtitle": "El creixement exponencial del CE Vallmoll",
+        "description": "Fundat el 1967, després de gairebé 60 anys el club de l'Alt Camp gaudeix d'un estat de salut immillorable amb 21 equips federats i al voltant de 250 llicències sense comptar els més petits de la casa. La perla del club, el seu futbol formatiu. Arran del canvi de sorra a gespa artificial i del treball conjunt amb l'Ajuntament de Vallmoll, en 5 anys han passat de tenir 10 nens en una pista de futbol sala a 18 equips base. Durant el programa, Carles Fité entrevista el president del CE Vallmoll, Tomás De La Torre; el coordinador general, Saül Garcia; i el coordinador de Futbol 7, Albert Martínez. I a més a més, els resums dels partits del cap de setmana.",
+        "genre": "ESPECIALS",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/4/1797439139545.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-21T10:33:44+01:00",
-        "stop": "2026-12-21T10:44:17+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "La Patrulla salva una gateta voladora",
-        "description": "La gateta Skye queda penjada al costat d'un niu d'àguila i la Patrulla l'ha d'ajudar a baixar.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-21T20:18:55+01:00",
+        "stop": "2026-12-21T20:39:53+01:00",
+        "title": "Henry Danger",
+        "subtitle": "Malalt i espiat",
+        "description": "Quan Henry es posa malalt i deixa de treballar, Ray sospita que l'està enganyant i decideix investigar-lo d'amagat.",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       },
       {
-        "start": "2026-12-21T10:44:17+01:00",
-        "stop": "2026-12-21T10:54:50+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "La Patrulla se'n va de marxa amb els ratpenats",
-        "description": "Mentre el DJ Rubble i els altres cadells preparen la festa del ball, uns ratpenats s'han ficat al saló de mascotes de la Katie!",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-21T20:39:53+01:00",
+        "stop": "2026-12-21T21:00:18+01:00",
+        "title": "Henry Danger",
+        "subtitle": "Combat a l'institut",
+        "description": "Quan una companya conflictiva desafia la Charlotte a una baralla a l'institut, els seus amics fan tot el possible per preparar-la per a l'enfrontament.",
+        "genre": "SÈRIE DRAMÀTICA",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-21T10:10:45+01:00",
-        "stop": "2026-12-21T10:59:02+01:00",
-        "title": "This Is Art",
-        "subtitle": "Dolor",
-        "description": "El dolor és molt present en les nostres vides, des que naixem fins que morim, i per això és un tema tan recurrent en l'art. Per fer aquest viatge cap a la part més fosca de la nostra ànima, ho farem al vehicle on es genera més dolor: en un llit. Un llit amb què recorrerem els diferents aspectes d'aquesta emoció tan negativa però, malgrat tot, tan necessària per crear. Analitzarem la vida i obra de diversos artistes que van passar per l'experiència del patiment: Frida Kahlo, que va suportar tant dolor, físic i emocional, i que tan bé va saber plasmar en la seva obra; Frédéric Chopin, malalt de tuberculosi, va saber expressar la seva angoixa vital en les seves composicions musicals, les millors, escrites en una cel·la de la cartoixa de Valldemossa; o Antoni Tàpies, que va tenir una malaltia pulmonar, i va arribar al convenciment que viure amb dolor és necessari i inevitable. Intentarem comprendre per què l'obra 'El crit', d'Edvard Munch, una icona de l'angoixa i del buit existencial en l'art, és tan coneguda arreu. I també reflexionarem sobre la relació entre dolor i creativitat amb el músic i escriptor James Rhodes. Però també veurem com altres artistes van reaccionar davant del dolor i el patiment, i van crear les seves millors obres, com ara el compositor Gaetano Donizetti o el pintor Rembrandt van Rijn. Alguna cosa unia tots aquests artistes: la certesa que, mentre hi ha dolor, hi ha vida. Perquè tots ells sabien, en el més profund dels seus cors, que, encara que la vida sigui dolorosa, val la pena viure-la. ",
+        "start": "2026-12-21T20:07:39+01:00",
+        "stop": "2026-12-21T20:33:54+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Santorini. Un cataclisme llegendari",
+        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-21T10:59:02+01:00",
-        "stop": "2026-12-21T11:24:38+01:00",
-        "title": "Òpera en texans",
-        "subtitle": "Bel canto",
-        "description": "'Casta Diva', 'Una furtiva lagrima'... les melodies més precioses de tots els temps. Així és el bel canto. Melodies, melodies i més melodies. No us perdeu aquest programa perquè us emocionarà i perquè coneixereu els secrets del Messi del bel canto, el millor del món, el peruà Juan Diego Flórez. Ha estat tot un plaer poder parlar amb ell asseguts al piano. Us explicarà com aconseguir que Rossini, Bellini i Donizetti ens facin plorar fins a la darrera llàgrima. I per acabar, una versió genial de Joan Garriga i La Troba Kung-Fú.",
-        "genre": "ÒPERA",
+        "start": "2026-12-21T20:33:54+01:00",
+        "stop": "2026-12-21T21:00:03+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "L'illa de Pantel·leria. La perla negra del Mediterrani",
+        "description": "A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [],
+    "oca3": [
+      {
+        "start": "2026-12-21T18:59:57+01:00",
+        "stop": "2026-12-21T20:30:57+01:00",
+        "title": "Tot Costa",
+        "subtitle": "",
+        "description": "El Barça marxa de vacances líder i amb Raphinha sumant més i més gols. Ho analitzem amb Dani Senabre, Anaïs Martí i Marcos López. Amb Ricard Torquemada ens preguntem per què el Barça no ha notat les baixes de Pedri i Lamine i amb Joan Creus analitzem què cal fer al Barça de bàsquet i si Sekulic està en perill.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+      }
+    ],
     "oca4": []
   }
 }
