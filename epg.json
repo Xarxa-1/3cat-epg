@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T23:30:12.172665+00:00",
+  "updated": "2026-12-21T02:39:51.393506+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-21T00:30:00+01:00",
-        "stop": "2026-12-21T00:59:58+01:00",
+        "start": "2026-12-21T01:54:08+01:00",
+        "stop": "2026-12-21T04:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-21T00:59:58+01:00",
-        "stop": "2026-12-21T02:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-21T04:00:00+01:00",
+        "stop": "2026-12-21T05:00:10+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "- Little Victor",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-21T00:30:00+01:00",
-        "stop": "2026-12-21T01:00:00+01:00",
+        "start": "2026-12-21T01:00:00+01:00",
+        "stop": "2026-12-21T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-21T01:00:00+01:00",
-        "stop": "2026-12-21T06:00:00+01:00",
+        "start": "2026-12-21T06:00:00+01:00",
+        "stop": "2026-12-21T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-20T22:55:00+01:00",
-        "stop": "2026-12-21T00:31:17+01:00",
-        "title": "Gol a gol",
-        "subtitle": "Anàlisi de la jornada / J17 / Diumenge",
-        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
+        "start": "2026-12-21T02:51:45+01:00",
+        "stop": "2026-12-21T04:10:20+01:00",
+        "title": "Futbol sala",
+        "subtitle": "Barça-Saragossa / Primera Divisió / J13",
+        "description": "La visita del cuer al Palau és una bona oportunitat perquè els blaugranes consolidin la segona posició a la taula. Els aragonesos només han sumat 1 punt de 36.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
       },
       {
-        "start": "2026-12-21T00:31:17+01:00",
-        "stop": "2026-12-21T00:47:56+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-21T04:10:20+01:00",
+        "stop": "2026-12-21T06:01:00+01:00",
+        "title": "Futbol",
+        "subtitle": "Logronyo-FC Barcelona / Copa de la Reina / Vuitens de final",
+        "description": "Les blaugranes comencen a la Rioja la defensa del títol, que han guanyat consecutivament en les 3 últimes edicions.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-21T00:08:33+01:00",
-        "stop": "2026-12-21T00:30:36+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Passió",
-        "description": "La Marinette intenta convence's que estima el Gat Noir per treure's l'Adrien del cap. L'Adrien, que ha renunciat a estimar Ladybug, intenta trobar la manera de declarar els seus sentiments a la Marinette. Quan tot se'ls hi capgira, Ladybug i el Gat Noir intercanvien els seus prodigis per fugir d'una malvada despietada. Però el retorn de Mister Bug encara farà que Lady Noire tingui les coses menys clares.",
+        "start": "2026-12-21T03:38:53+01:00",
+        "stop": "2026-12-21T03:48:53+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La banda del quiosc",
+        "description": "A l'aventura d'avui, la Mà Amiga ha fet un quiosc de música i la Mae-Mae decideix formar un grup amb els amics per tocar-hi. El Zip es mor de ganes de tocar un instrument, però la Mae-Mae només vol que escrigui la lletra de la cançó. El Zip se sent malament perquè la Mae-Mae no l'escolta i ho vol fer tot a la seva manera. Serà capaç la Mae-Mae d'escoltar els altres i treballar en equip?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-21T00:30:36+01:00",
-        "stop": "2026-12-21T00:51:36+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Reunió",
-        "description": "Mentre visita el museu del Louvre, la Marinette fa un doble descobriment. Primer, s'adona que la seva amiga Alix, a qui va confiar el prodigi del conill, ha descobert una manera de comunicar-se amb els seus éssers estimats sense tornar al present. Segon, la Marinette s'assabenta que ella també pot fer servir el seu kwagatama per comunicar-se amb els records dels antics guardians dels prodigis. Potser això l'ajudarà a salvar-se de la trampa que li ha parat el Monarca?",
+        "start": "2026-12-21T03:48:53+01:00",
+        "stop": "2026-12-21T03:59:23+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La jornada esportiva",
+        "description": "A l'aventura d'avui, la Mae-Mae organitza una jornada esportiva i ella hi farà de jutge, però no té cap premi per donar. Llavors se li acut fer una insígnia de paper per donar-la al que guanyi. Un cop fan les proves, a la Mae-Mae li costa decidir qui ha guanyat. Tothom s'esforça tant que no vol que ningú quedi decebut. Ja falta poc per l'entrega de premis. Arribarà a decidir bé qui ha guanyat, la Mae-Mae?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-20T23:36:40+01:00",
-        "stop": "2026-12-21T01:10:02+01:00",
-        "title": "Visca els microbis",
-        "subtitle": "Visca els microbis",
-        "description": "Des de la dècada de 1960, la prevalença de les anomenades malalties atòpiques, com ara les al·lèrgies al pol·len i a certs aliments, així com l'asma i l'èczema, s'ha duplicat cada deu anys als països industrialitzats. Fa 50 anys, aquestes afeccions les patia el 5% de la població, en comparació amb el 35% actual. En aquest documental, la directora Marie-Monique Robin entrevista una vintena d'investigadors capdavanters per esbrinar els motius d'aquest canvi. Tot indica que l'exposició als microbis, especialment a la infància, podria tenir un efecte protector davant d'aquestes malalties que l'estil de vida urbà ens ha fet perdre.",
+        "start": "2026-12-21T03:37:55+01:00",
+        "stop": "2026-12-21T04:03:04+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Les Açores. L'energia dels volcans",
+        "description": "A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1797324098865.jpg"
+        "image": ""
       },
       {
-        "start": "2026-12-21T01:10:02+01:00",
-        "stop": "2026-12-21T01:59:41+01:00",
-        "title": "1979: L'any de la Revolució Islamista",
-        "subtitle": "1r episodi: Del gener al juny",
-        "description": "Aquesta primera part del documental explica que la dècada del 1970 va portar una ràpida modernització i una ràpida liberalització social als països de l'Orient Mitjà. Però l'any 1979, un seguit d'esdeveniments van esvair les ideologies que ho havien fet possible. L'Iran, sumit en l'anarquia després del col·lapse del règim prooccidental del xa, va viure el retorn triomfal de Ruhollah Khomeini, que tornava de l'exili. Els islamistes de tota la regió estaven exultants. Mentrestant, a Egipte, la tensa preparació de la firma d'un tractat de pau amb Israel per part del president Sadat va desencadenar una violenta reacció dels islamistes egipcis. En aquest context, van sorgir dues crisis més: una al govern comunista de l'Afganistan, s'havia d'enfrontar amb els insurgents, i una altra al govern de l'Aràbia Saudita, que havia d'afrontar les conseqüències de la Revolució Iraniana a casa seva.",
+        "start": "2026-12-21T04:03:04+01:00",
+        "stop": "2026-12-21T04:28:14+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Santorini. Un cataclisme llegendari",
+        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1743670818060.jpg"
+        "image": ""
       }
     ],
     "oca1": [],
