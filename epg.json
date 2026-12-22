@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T07:58:59.626333+00:00",
+  "updated": "2026-12-22T15:41:32.943396+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-22T08:00:16+01:00",
-        "stop": "2026-12-22T10:30:00+01:00",
-        "title": "Matins",
+        "start": "2026-12-22T16:16:21+01:00",
+        "stop": "2026-12-22T17:00:06+01:00",
+        "title": "Com si fos ahir",
         "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
+        "description": "L'Agustí reuneix els seus en un berenar que amaga regals anticipats i una decisió sobre el seu comiat. La confessió d'en Fede sacseja la Gemma, mentre la Cinta encara espera una segona oportunitat. La por de decebre el pare porta en Sam a prendre unes pastilles i acaba fent aflorar el dolor que arrossega.",
+        "genre": "SÈRIE DRAMÀTICA",
+        "image": ""
       },
       {
-        "start": "2026-12-22T10:30:00+01:00",
-        "stop": "2026-12-22T13:55:00+01:00",
-        "title": "Tot es mou",
-        "subtitle": "",
-        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
-        "genre": "MAGAZINE",
+        "start": "2026-12-22T17:01:04+01:00",
+        "stop": "2026-12-22T17:38:51+01:00",
+        "title": "La Riera",
+        "subtitle": "En Lluís se surt amb la seva",
+        "description": "En Lluís va rebent informació de tot arreu i acaba empudegant del tot la relació Nil-Marina. La Maribel aconsella la Nora que no sigui tan submisa amb en Sergi. La Mireia explica el petó a l'Oriol. Ell s'empipa desproporcionadament i l'Albert hi ha d'intervenir. El pare de la Maribel se sent molt sol i vol fer alguna cosa per redreçar la seva situació.",
+        "genre": "TELENOVEL·LA",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-22T08:00:00+01:00",
-        "stop": "2026-12-22T10:30:00+01:00",
-        "title": "Matins",
+        "start": "2026-12-22T16:00:00+01:00",
+        "stop": "2026-12-22T17:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-22T10:30:00+01:00",
-        "stop": "2026-12-22T12:00:00+01:00",
+        "start": "2026-12-22T17:00:00+01:00",
+        "stop": "2026-12-22T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,76 +83,66 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-22T08:32:24+01:00",
-        "stop": "2026-12-22T09:11:14+01:00",
-        "title": "Aire Lliure",
-        "subtitle": "Ramon Mirabet",
-        "description": "Núria Picas portarà el cantant Ramon Mirabet a fer un bivac sota les estrelles en un dels cims de la vall de Núria, compartint l'experiència amb dos convidats més que es dediquen a ajudar gent sense sostre i joves amb un alt risc d'exclusió social. Ramon Mirabet va començar la seva carrera cantant al carrer i avui farà el mateix en acabar el programa 'Aire lliure'. ",
-        "genre": "REPORTATGES",
+        "start": "2026-12-22T16:38:57+01:00",
+        "stop": "2026-12-22T17:32:34+01:00",
+        "title": "Viure amb els volcans",
+        "subtitle": "Volcans beneficiosos",
+        "description": "Els volcans tenen la imatge de muntanyes de foc que amenacen l'entorn i que periòdicament causen una enorme destrucció. Tot i així, atreuen moltes persones que s'instal·len al seu voltant perquè els donen molt més del que els prenen. Emeten minerals molt importants per a l'agricultura, atreuen les pluges i també són una font d'energia que cada cop s'aprofita més arreu del món. En aquest episodi s'exploren els diversos factors beneficiosos dels volcans.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-22T09:11:14+01:00",
-        "stop": "2026-12-22T09:53:29+01:00",
-        "title": "Aire Lliure",
-        "subtitle": "Cami dels Monjos, amb Txarango",
-        "description": "El Camí dels Monjos és un sender amb gairebé mil anys d'història que enllaça St. Cugat i el cim de la Mola. Al bell mig del camí Núria Picas es trobarà amb l'Alguer Miquel i en Sergi Carbonell dos components de Txarango que convidaran a l'atleta a convertir-se en l' entrenadora personal del grup abans d'un concert.",
-        "genre": "REPORTATGES",
+        "start": "2026-12-22T17:32:34+01:00",
+        "stop": "2026-12-22T17:58:29+01:00",
+        "title": "Els hotels més remots del món",
+        "subtitle": "Kasbah du Toubkal",
+        "description": "L'alcassaba de Toubkal és l'epíleg d'una història familiar. La de dos germans, el Mike i el Chris, un aventurer i un home de negocis, i del seu soci, el Haj Maurice, que es van enamorar del Marroc i d'Imlil en particular. El 1995, van comprar l'antiga residència d'estiueig del Caid Souktani, que era pràcticament una runa. Per reconstruir-la van fer servir només recursos locals: mà d'obra, personal, menjar, plats, estores, coixins, olles. Les seves vistes impressionants sobre la vall, la converteixen en un lloc excepcional que atrau viatgers de tot el món. I la seva filosofia, que consisteix a viure en perfecta autonomia i harmonia amb el territori, en particular participant en projectes.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-22T08:54:51+01:00",
-        "stop": "2026-12-22T09:04:59+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "La nena juga pel camí de Nadal",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-22T16:09:00+01:00",
+        "stop": "2026-12-22T16:41:50+01:00",
+        "title": "Tik Tak Factory",
+        "subtitle": "Decoració per a l'arbre de Nadal",
+        "description": "Ja és Nadal al taller de Tik Tak Factory! I ho volem celebrar amb tres capítols especials carregats de reptes, manualitats i un munt de sorpreses nadalenques. Tant si ja heu guarnit l'arbre de casa com si no, atents perquè us donarem un munt d'idees per decorar-lo! La Daniela, el Ganeix i la Jana, tres dels millors tiktartistes de la darrera temporada, tornen al taller per competir per un repte molt nadalenc: crear la decoració més espectacular per a l'arbre de Nadal. L'hauran de fer seguint les consignes que els marqui la Crafty, que s'ha renovat per a l'ocasió. A més, hauran d'estar atents a les malifetes d'un nou personatge molt especial que no els hi posarà gens fàcil, el Follet Entremaliat, que a banda de ser especialista en Nadal, i a fer la guitza, també formarà part del jurat.",
+        "genre": "ALTRES",
         "image": ""
       },
       {
-        "start": "2026-12-22T09:04:59+01:00",
-        "stop": "2026-12-22T09:17:21+01:00",
+        "start": "2026-12-22T16:41:50+01:00",
+        "stop": "2026-12-22T16:51:27+01:00",
         "title": "El Mic i els seus amics",
-        "subtitle": "El Cargol, funàmbul",
-        "description": "A poc a poc, i amb molt de compte, el Cargol passa per una corda que travessa l'espai. Ha arribat a l'altra banda. Visca!",
+        "subtitle": "Els vellets passegen pel camí de Nadal",
+        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-22T08:15:27+01:00",
-        "stop": "2026-12-22T09:09:35+01:00",
-        "title": "Katalonski",
-        "subtitle": "Euskadi",
-        "description": "A Euskadi, també hi ha molts katalonskis. La periodista esportiva Janire Fraguas li explicarà els secrets de l'Athletic Club de Bilbao mentre en veuran un entrenament; visitaran EITB, la televisió basca, i coneixerà Haritz Karakuel, a qui parlar català li reporta satisfacció espiritual; en un paisatge de 'Joc de trons', amb Iker Iturrate pujarà a l'ermita de San Juan de Gaztelugatxe, on Halldor tocarà una campana de 'doble sentit'; l'alcalde d'Idiazabal, Ioritz Imaz, ensenyarà el poble al presentador per fer-lo un expert en formatges i mitjanes de vedella; i acabarà coneixent, a Sant Sebastià, Koldo Arakistain, que introduirà en Halldor als secrets de les acrobàcies de circ.",
-        "genre": "Docu-Entreteniment",
-        "image": ""
+        "start": "2026-12-22T15:47:10+01:00",
+        "stop": "2026-12-22T16:48:24+01:00",
+        "title": "Una altra història",
+        "subtitle": "Museu d'Art de Girona",
+        "description": "Des del Museu d'art de Girona, l'Albert Om amb els nostres historiadors descobriran la història del xofer d'en Josep Pla i com li va canviar la vida dinar un dia amb l'escriptor. També veuran els piolets que van participar al rescat de Balandrau o el casc militar que va acompanyar als primers objectors de consciència durant les manifestacions a finals dels 70.",
+        "genre": "CONCURS",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/2/1698049504229.jpg"
       },
       {
-        "start": "2026-12-22T09:09:35+01:00",
-        "stop": "2026-12-22T09:40:06+01:00",
-        "title": "Caçadors de bolets",
-        "subtitle": "Carme Ruscalleda",
-        "description": "Carme Ruscalleda és la dona amb més estrelles Michelin del món, però al seu cor té una espineta: quan va a collir bolets amb el seu marit i la seva filla, no en troba mai. Al tercer capítol de la temporada, l'equip de 'Caçadors de Bolets' li va proposar anar a la muntanya només amb el seu marit, en Toni, i veure si la seva sort canviava. No s'avançarà el final del capítol, però si que es pot dir el que va cuinar la Carme: una sopeta d'inspiració japonesa que porta bolets.",
-        "genre": "DOCUMENTAL DOCUDRAMA",
+        "start": "2026-12-22T16:48:24+01:00",
+        "stop": "2026-12-22T17:21:19+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Atrapa llamps",
+        "description": "A Catalunya cauen 64.000 llamps cada any. Què cal fer per evitar que ens caiguin al damunt? Pere Renom persegueix llamps durant una tempesta per gravar-los en alta velocitat, en segueix les pistes en els arbres i els minerals del subsòl i visita fabricants de parallamps. Jaume Vilalta explica que el plasma és el quart estat de la matèria i com es generen els llamps als núvols.",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       }
     ],
     "oca1": [],
-    "oca2": [
-      {
-        "start": "2026-12-22T08:55:00+01:00",
-        "stop": "2026-12-22T11:59:55+01:00",
-        "title": "Sorteig de la loteria de Nadal",
-        "subtitle": "",
-        "description": "",
-        "genre": "RETRANSMISSIONS ACTUALITAT",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1797508854252.jpg"
-      }
-    ],
+    "oca2": [],
     "oca3": [],
     "oca4": []
   }
