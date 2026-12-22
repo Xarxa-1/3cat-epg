@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T19:27:20.789461+00:00",
+  "updated": "2026-12-22T01:44:01.217497+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-21T19:53:55+01:00",
-        "stop": "2026-12-21T21:00:00+01:00",
-        "title": "Atrapa'm si pots",
+        "start": "2026-12-22T01:11:05+01:00",
+        "stop": "2026-12-22T03:00:00+01:00",
+        "title": "MÉS NIT",
         "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-21T21:00:00+01:00",
-        "stop": "2026-12-21T22:06:08+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-22T03:00:00+01:00",
+        "stop": "2026-12-22T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-21T20:00:00+01:00",
-        "stop": "2026-12-21T21:00:00+01:00",
+        "start": "2026-12-22T01:00:00+01:00",
+        "stop": "2026-12-22T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,88 +72,78 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-21T21:00:00+01:00",
-        "stop": "2026-12-21T22:05:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-22T06:00:00+01:00",
+        "stop": "2026-12-22T08:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-21T20:27:41+01:00",
-        "stop": "2026-12-21T21:02:23+01:00",
-        "title": "Zona zàping",
-        "subtitle": "",
-        "description": "El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
+        "start": "2026-12-22T02:30:46+01:00",
+        "stop": "2026-12-22T03:58:56+01:00",
+        "title": "Tot Costa",
+        "subtitle": "El Barça, líder d'hivern",
+        "description": "El Barça marxa de vacances líder i amb Raphinha sumant més i més gols. Ho analitzem amb Dani Senabre, Anaïs Martí i Marcos López. Amb Ricard Torquemada ens preguntem per què el Barça no ha notat les baixes de Pedri i Lamine i amb Joan Creus analitzem què cal fer al Barça de bàsquet i si Sekulic està en perill.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
       },
       {
-        "start": "2026-12-21T21:02:23+01:00",
-        "stop": "2026-12-21T21:35:45+01:00",
-        "title": "La frontal",
-        "subtitle": "El creixement exponencial del CE Vallmoll",
-        "description": "Fundat el 1967, després de gairebé 60 anys el club de l'Alt Camp gaudeix d'un estat de salut immillorable amb 21 equips federats i al voltant de 250 llicències sense comptar els més petits de la casa. La perla del club, el seu futbol formatiu. Arran del canvi de sorra a gespa artificial i del treball conjunt amb l'Ajuntament de Vallmoll, en 5 anys han passat de tenir 10 nens en una pista de futbol sala a 18 equips base. Durant el programa, Carles Fité entrevista el president del CE Vallmoll, Tomás De La Torre; el coordinador general, Saül Garcia; i el coordinador de Futbol 7, Albert Martínez. I a més a més, els resums dels partits del cap de setmana.",
-        "genre": "ESPECIALS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/4/1797439139545.jpg"
+        "start": "2026-12-22T03:58:56+01:00",
+        "stop": "2026-12-22T04:14:45+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-21T20:18:55+01:00",
-        "stop": "2026-12-21T20:39:53+01:00",
-        "title": "Henry Danger",
-        "subtitle": "Malalt i espiat",
-        "description": "Quan Henry es posa malalt i deixa de treballar, Ray sospita que l'està enganyant i decideix investigar-lo d'amagat.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "start": "2026-12-22T02:26:47+01:00",
+        "stop": "2026-12-22T03:09:25+01:00",
+        "title": "Doraemon: 100 milles de viatge subterrani",
+        "subtitle": "Doraemon: 100 milles de viatge subterrani",
+        "description": "En Doraemon està provant una mena de submarí que es desplaça sota terra anomenat 'subterrí'. Tot d'una, una noia misteriosa vinguda del futur i perseguida per uns agents de seguretat es cola dins del subterrí i convenç en Doraemon i en Nobita perquè l'ajudin a buscar un tresor: una papallona irisada. En Nobita hi accedeix entusiasmat perquè troba que aquesta papallona seria el regal d'aniversari perfecte per a en Doraemon.",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/9/1786541030690.jpg"
       },
       {
-        "start": "2026-12-21T20:39:53+01:00",
-        "stop": "2026-12-21T21:00:18+01:00",
-        "title": "Henry Danger",
-        "subtitle": "Combat a l'institut",
-        "description": "Quan una companya conflictiva desafia la Charlotte a una baralla a l'institut, els seus amics fan tot el possible per preparar-la per a l'enfrontament.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "start": "2026-12-22T03:09:25+01:00",
+        "stop": "2026-12-22T03:51:01+01:00",
+        "title": "Doraemon: La gran batalla! Gats robot contra gossos robot",
+        "subtitle": "Doraemon: La gran batalla! Gats robot contra gossos robot",
+        "description": "DORAEMON: LA GRAN BATALLA! GATS ROBOT CONTRA GOSSOS ROBOT 'Kessen! Neko-gata robotto vs inu-gata robotto'Direcció: Sôichirô ZenGuió: Fujio F. FujikoProducció: Asatsu-DK, Bakugan Zoobles Comics, Dongwon Films, KBSAny: 2010Durada: 43País: JapóMúsica: Kan SawadaFotografia: AnimacióEl dia de l'aniversari d'en Doraemon, el professor li ordena a en Nobita que repeteixi tots els deures d'estiu perquè no ha encertat ni una resposta. Quan arriba a casa, en Nobita hi troba un gos robot que l'obliga a fer els deures. Mentrestant, en el futur s'estan substituint els gats robot per gossos robot perquè s'ha filtrat un informe que, posant en Nobita d'exemple, demostra el baix rendiment dels gats robot.",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/7/1786541412977.jpg"
       }
     ],
     "c33": [
       {
-        "start": "2026-12-21T20:07:39+01:00",
-        "stop": "2026-12-21T20:33:54+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "Santorini. Un cataclisme llegendari",
-        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-22T01:50:01+01:00",
+        "stop": "2026-12-22T03:55:47+01:00",
+        "title": "Concert Zoo - Palau Sant Jordi 2022",
+        "subtitle": "Concert Zoo - Palau Sant Jordi 2022",
+        "description": "Concert del grup valencià Zoo al Palau Sant Jordi, celebrat el 10 de desembre de 2022 per posar punt i final a la gira de presentació del disc 'Llepolies'.En aquest final de gira, el grup de Gandia va reunir 15.000 persones en un concert memorable, omplint pràcticament el Palau Sant Jordi de Barcelona a ritme de la seva exitosa fórmula que mescla hip-hop, rap electrònic, rock i ska. Un èxit que ha fet que, cantant en català, s'hagin convertit en una banda musical de referència de la música urbana de tot l'estatZoo fa vibrar el públic recuperant els grans temes de la seva carrera musical amb alguns dels seus grans èxits com 'Tobogan', 'Ventiladors', 'Avant', 'Estiu' o 'Tir al ninot'.",
+        "genre": "NOVES MÚSIQUES",
+        "image": "https://img.3cat.cat/multimedia/png/7/6/1689268599467.png"
       },
       {
-        "start": "2026-12-21T20:33:54+01:00",
-        "stop": "2026-12-21T21:00:03+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "L'illa de Pantel·leria. La perla negra del Mediterrani",
-        "description": "A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-22T03:55:47+01:00",
+        "stop": "2026-12-22T04:42:13+01:00",
+        "title": "La Renaixença",
+        "subtitle": "El taüt",
+        "description": "No tots els objectes han de ser divertits… o sí? Avui tenim el repte de trobar la gràcia al taüt, a qui dediquem el capítol. No és que tinguem ganes d'anar-hi, però hem de poder parlar de tot. Qui sí que s'ho passa bé és en Josep Plana, CEO d'una empresa d'esdeveniments per a multimilionaris, que no creiem que s'ho passin pas malament amb tots els diners que tenen. A 'Històries per passejar el gos' anem amb la Tina fins al 1986, durant la catàstrofe del llac Nyos.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [
-      {
-        "start": "2026-12-21T18:59:57+01:00",
-        "stop": "2026-12-21T20:30:57+01:00",
-        "title": "Tot Costa",
-        "subtitle": "",
-        "description": "El Barça marxa de vacances líder i amb Raphinha sumant més i més gols. Ho analitzem amb Dani Senabre, Anaïs Martí i Marcos López. Amb Ricard Torquemada ens preguntem per què el Barça no ha notat les baixes de Pedri i Lamine i amb Joan Creus analitzem què cal fer al Barça de bàsquet i si Sekulic està en perill.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
-      }
-    ],
+    "oca3": [],
     "oca4": []
   }
 }
