@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T15:41:32.943396+00:00",
+  "updated": "2026-12-22T21:02:30.194458+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,106 +43,126 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-22T16:16:21+01:00",
-        "stop": "2026-12-22T17:00:06+01:00",
-        "title": "Com si fos ahir",
+        "start": "2026-12-22T21:00:00+01:00",
+        "stop": "2026-12-22T21:59:59+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "L'Agustí reuneix els seus en un berenar que amaga regals anticipats i una decisió sobre el seu comiat. La confessió d'en Fede sacseja la Gemma, mentre la Cinta encara espera una segona oportunitat. La por de decebre el pare porta en Sam a prendre unes pastilles i acaba fent aflorar el dolor que arrossega.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-22T17:01:04+01:00",
-        "stop": "2026-12-22T17:38:51+01:00",
-        "title": "La Riera",
-        "subtitle": "En Lluís se surt amb la seva",
-        "description": "En Lluís va rebent informació de tot arreu i acaba empudegant del tot la relació Nil-Marina. La Maribel aconsella la Nora que no sigui tan submisa amb en Sergi. La Mireia explica el petó a l'Oriol. Ell s'empipa desproporcionadament i l'Albert hi ha d'intervenir. El pare de la Maribel se sent molt sol i vol fer alguna cosa per redreçar la seva situació.",
-        "genre": "TELENOVEL·LA",
+        "start": "2026-12-22T21:59:59+01:00",
+        "stop": "2026-12-22T22:08:00+01:00",
+        "title": "De primera!",
+        "subtitle": "- Educar en pagesia",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-22T16:00:00+01:00",
-        "stop": "2026-12-22T17:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-22T21:00:00+01:00",
+        "stop": "2026-12-22T22:05:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-22T17:00:00+01:00",
-        "stop": "2026-12-22T18:30:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-22T22:05:00+01:00",
+        "stop": "2026-12-23T00:00:00+01:00",
+        "title": "Mésnit",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
+        "genre": "DEBAT",
+        "image": ""
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-22T16:38:57+01:00",
-        "stop": "2026-12-22T17:32:34+01:00",
-        "title": "Viure amb els volcans",
-        "subtitle": "Volcans beneficiosos",
-        "description": "Els volcans tenen la imatge de muntanyes de foc que amenacen l'entorn i que periòdicament causen una enorme destrucció. Tot i així, atreuen moltes persones que s'instal·len al seu voltant perquè els donen molt més del que els prenen. Emeten minerals molt importants per a l'agricultura, atreuen les pluges i també són una font d'energia que cada cop s'aprofita més arreu del món. En aquest episodi s'exploren els diversos factors beneficiosos dels volcans.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-22T20:52:58+01:00",
+        "stop": "2026-12-22T22:29:57+01:00",
+        "title": "Futbol sala",
+        "subtitle": "Noia FS-Barça / Primera Divisió / J4",
+        "description": "Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
       },
       {
-        "start": "2026-12-22T17:32:34+01:00",
-        "stop": "2026-12-22T17:58:29+01:00",
-        "title": "Els hotels més remots del món",
-        "subtitle": "Kasbah du Toubkal",
-        "description": "L'alcassaba de Toubkal és l'epíleg d'una història familiar. La de dos germans, el Mike i el Chris, un aventurer i un home de negocis, i del seu soci, el Haj Maurice, que es van enamorar del Marroc i d'Imlil en particular. El 1995, van comprar l'antiga residència d'estiueig del Caid Souktani, que era pràcticament una runa. Per reconstruir-la van fer servir només recursos locals: mà d'obra, personal, menjar, plats, estores, coixins, olles. Les seves vistes impressionants sobre la vall, la converteixen en un lloc excepcional que atrau viatgers de tot el món. I la seva filosofia, que consisteix a viure en perfecta autonomia i harmonia amb el territori, en particular participant en projectes.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-22T22:29:57+01:00",
+        "stop": "2026-12-22T23:00:00+01:00",
+        "title": "Bàsquet",
+        "subtitle": "Roma-Kids&Us Manresa / Eurocup / J11",
+        "description": "Els partits del Bàsquet Manresa a Europa.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-22T16:09:00+01:00",
-        "stop": "2026-12-22T16:41:50+01:00",
-        "title": "Tik Tak Factory",
-        "subtitle": "Decoració per a l'arbre de Nadal",
-        "description": "Ja és Nadal al taller de Tik Tak Factory! I ho volem celebrar amb tres capítols especials carregats de reptes, manualitats i un munt de sorpreses nadalenques. Tant si ja heu guarnit l'arbre de casa com si no, atents perquè us donarem un munt d'idees per decorar-lo! La Daniela, el Ganeix i la Jana, tres dels millors tiktartistes de la darrera temporada, tornen al taller per competir per un repte molt nadalenc: crear la decoració més espectacular per a l'arbre de Nadal. L'hauran de fer seguint les consignes que els marqui la Crafty, que s'ha renovat per a l'ocasió. A més, hauran d'estar atents a les malifetes d'un nou personatge molt especial que no els hi posarà gens fàcil, el Follet Entremaliat, que a banda de ser especialista en Nadal, i a fer la guitza, també formarà part del jurat.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-22T21:57:15+01:00",
+        "stop": "2026-12-22T23:31:00+01:00",
+        "title": "El detectiu Conan: compte enrere cap al cel",
+        "subtitle": "El detectiu Conan: Compte enrere cap al cel",
+        "description": "Després de tornar d'acampada el Detectiu Conan, i els seus amics visiten l'edifici més alt, que està a punt de ser acabat. Després de visitar la nòvia de Conan i el seu pare, el detectiu Mouri, coneixen la bella Dama Tokiwa, propietària d'aquest edifici d'alta tecnologia, i altres personatges d'aspecte sospitós, que busquen la concessió per desenvolupar el valuós immoble. El primer cas d'assassinat té lloc, al mateix temps, que apareix un Porsche vermell conduït pels coneguts homes de negre. Malgrat el misteriós assassinat, aquesta atractiva dona insisteix a inaugurar l'enorme edifici.",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/8/1797180685882.jpg"
       },
       {
-        "start": "2026-12-22T16:41:50+01:00",
-        "stop": "2026-12-22T16:51:27+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "Els vellets passegen pel camí de Nadal",
-        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
+        "start": "2026-12-22T23:31:00+01:00",
+        "stop": "2026-12-22T23:52:45+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Bandits emmascarats",
+        "description": "Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-22T15:47:10+01:00",
-        "stop": "2026-12-22T16:48:24+01:00",
-        "title": "Una altra història",
-        "subtitle": "Museu d'Art de Girona",
-        "description": "Des del Museu d'art de Girona, l'Albert Om amb els nostres historiadors descobriran la història del xofer d'en Josep Pla i com li va canviar la vida dinar un dia amb l'escriptor. També veuran els piolets que van participar al rescat de Balandrau o el casc militar que va acompanyar als primers objectors de consciència durant les manifestacions a finals dels 70.",
-        "genre": "CONCURS",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/2/1698049504229.jpg"
+        "start": "2026-12-22T21:31:59+01:00",
+        "stop": "2026-12-22T22:10:04+01:00",
+        "title": "Jet lag",
+        "subtitle": "Miratges",
+        "description": "La Diana es retroba amb una antiga amiga i aquesta li confessa el seu amor. La Diana no sap quins són els seus sentiments vers l'amiga, però feia tant que no agradava a ningú...La Carla no acceptarà que la Diana lligui quan ella fa temps que no ho fa.La Mariona s'ha d'estar al llit per culpa d'una varicel·la i l'Esther se'n farà càrrec. Fa anar el Mario i la Bruna a viure uns dies amb l'Andreu i el Josep Maria, segons diu ella, perquè no els l'encomani...Actors convidats: Elena Fortuny, Fran Arráez, Gerard Serralabós i Marina Domènec ",
+        "genre": "TELESÈRIE",
+        "image": ""
       },
       {
-        "start": "2026-12-22T16:48:24+01:00",
-        "stop": "2026-12-22T17:21:19+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Atrapa llamps",
-        "description": "A Catalunya cauen 64.000 llamps cada any. Què cal fer per evitar que ens caiguin al damunt? Pere Renom persegueix llamps durant una tempesta per gravar-los en alta velocitat, en segueix les pistes en els arbres i els minerals del subsòl i visita fabricants de parallamps. Jaume Vilalta explica que el plasma és el quart estat de la matèria i com es generen els llamps als núvols.",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": ""
+        "start": "2026-12-22T22:10:04+01:00",
+        "stop": "2026-12-22T23:01:54+01:00",
+        "title": "La Renaixença",
+        "subtitle": "La carpa de circ",
+        "description": "La carpa de circ és sinònim de diversió, si més no, en teoria. Pallassos, trapezistes, animals i criatures monstruoses s'amaguen sota l'objecte al qual dediquem el programa. La visita ens la fa en Jordi Pons Sanjinés, un veterà alpinista que, a més a més, resulta ser el creador de la Tanka, amb k. Si no saps què és, escolta el programa. La gosseta, pobreta nostre, li ha tocat presenciar l'anomenada boda de gel, el casament d'un noble rus amb la serventa més lletja de totes les Rússies.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
-    "oca1": [],
-    "oca2": [],
+    "oca1": [
+      {
+        "start": "2026-12-22T20:42:01+01:00",
+        "stop": "2026-12-22T22:42:01+01:00",
+        "title": "Futbol Sala",
+        "subtitle": "- Noia FS-Barça / Primera Divisió / J4",
+        "description": "Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+      }
+    ],
+    "oca2": [
+      {
+        "start": "2026-12-22T20:55:00+01:00",
+        "stop": "2026-12-22T23:15:00+01:00",
+        "title": "Bàsquet: Eurocup",
+        "subtitle": "- Roma-Kids&Us Manresa / Eurocup / J11",
+        "description": "Els partits del Bàsquet Manresa a Europa.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
+      }
+    ],
     "oca3": [],
     "oca4": []
   }
