@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T01:44:01.217497+00:00",
+  "updated": "2026-12-22T07:58:59.626333+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-22T01:11:05+01:00",
-        "stop": "2026-12-22T03:00:00+01:00",
-        "title": "MÉS NIT",
+        "start": "2026-12-22T08:00:16+01:00",
+        "stop": "2026-12-22T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-22T03:00:00+01:00",
-        "stop": "2026-12-22T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-22T10:30:00+01:00",
+        "stop": "2026-12-22T13:55:00+01:00",
+        "title": "Tot es mou",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
+        "genre": "MAGAZINE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-22T01:00:00+01:00",
-        "stop": "2026-12-22T06:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-22T08:00:00+01:00",
+        "stop": "2026-12-22T10:30:00+01:00",
+        "title": "Matins",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       },
       {
-        "start": "2026-12-22T06:00:00+01:00",
-        "stop": "2026-12-22T08:00:00+01:00",
+        "start": "2026-12-22T10:30:00+01:00",
+        "stop": "2026-12-22T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,66 +83,76 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-22T02:30:46+01:00",
-        "stop": "2026-12-22T03:58:56+01:00",
-        "title": "Tot Costa",
-        "subtitle": "El Barça, líder d'hivern",
-        "description": "El Barça marxa de vacances líder i amb Raphinha sumant més i més gols. Ho analitzem amb Dani Senabre, Anaïs Martí i Marcos López. Amb Ricard Torquemada ens preguntem per què el Barça no ha notat les baixes de Pedri i Lamine i amb Joan Creus analitzem què cal fer al Barça de bàsquet i si Sekulic està en perill.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+        "start": "2026-12-22T08:32:24+01:00",
+        "stop": "2026-12-22T09:11:14+01:00",
+        "title": "Aire Lliure",
+        "subtitle": "Ramon Mirabet",
+        "description": "Núria Picas portarà el cantant Ramon Mirabet a fer un bivac sota les estrelles en un dels cims de la vall de Núria, compartint l'experiència amb dos convidats més que es dediquen a ajudar gent sense sostre i joves amb un alt risc d'exclusió social. Ramon Mirabet va començar la seva carrera cantant al carrer i avui farà el mateix en acabar el programa 'Aire lliure'. ",
+        "genre": "REPORTATGES",
+        "image": ""
       },
       {
-        "start": "2026-12-22T03:58:56+01:00",
-        "stop": "2026-12-22T04:14:45+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-22T09:11:14+01:00",
+        "stop": "2026-12-22T09:53:29+01:00",
+        "title": "Aire Lliure",
+        "subtitle": "Cami dels Monjos, amb Txarango",
+        "description": "El Camí dels Monjos és un sender amb gairebé mil anys d'història que enllaça St. Cugat i el cim de la Mola. Al bell mig del camí Núria Picas es trobarà amb l'Alguer Miquel i en Sergi Carbonell dos components de Txarango que convidaran a l'atleta a convertir-se en l' entrenadora personal del grup abans d'un concert.",
+        "genre": "REPORTATGES",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-22T02:26:47+01:00",
-        "stop": "2026-12-22T03:09:25+01:00",
-        "title": "Doraemon: 100 milles de viatge subterrani",
-        "subtitle": "Doraemon: 100 milles de viatge subterrani",
-        "description": "En Doraemon està provant una mena de submarí que es desplaça sota terra anomenat 'subterrí'. Tot d'una, una noia misteriosa vinguda del futur i perseguida per uns agents de seguretat es cola dins del subterrí i convenç en Doraemon i en Nobita perquè l'ajudin a buscar un tresor: una papallona irisada. En Nobita hi accedeix entusiasmat perquè troba que aquesta papallona seria el regal d'aniversari perfecte per a en Doraemon.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/9/1786541030690.jpg"
+        "start": "2026-12-22T08:54:51+01:00",
+        "stop": "2026-12-22T09:04:59+01:00",
+        "title": "El Mic i els seus amics",
+        "subtitle": "La nena juga pel camí de Nadal",
+        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       },
       {
-        "start": "2026-12-22T03:09:25+01:00",
-        "stop": "2026-12-22T03:51:01+01:00",
-        "title": "Doraemon: La gran batalla! Gats robot contra gossos robot",
-        "subtitle": "Doraemon: La gran batalla! Gats robot contra gossos robot",
-        "description": "DORAEMON: LA GRAN BATALLA! GATS ROBOT CONTRA GOSSOS ROBOT 'Kessen! Neko-gata robotto vs inu-gata robotto'Direcció: Sôichirô ZenGuió: Fujio F. FujikoProducció: Asatsu-DK, Bakugan Zoobles Comics, Dongwon Films, KBSAny: 2010Durada: 43País: JapóMúsica: Kan SawadaFotografia: AnimacióEl dia de l'aniversari d'en Doraemon, el professor li ordena a en Nobita que repeteixi tots els deures d'estiu perquè no ha encertat ni una resposta. Quan arriba a casa, en Nobita hi troba un gos robot que l'obliga a fer els deures. Mentrestant, en el futur s'estan substituint els gats robot per gossos robot perquè s'ha filtrat un informe que, posant en Nobita d'exemple, demostra el baix rendiment dels gats robot.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/7/1786541412977.jpg"
+        "start": "2026-12-22T09:04:59+01:00",
+        "stop": "2026-12-22T09:17:21+01:00",
+        "title": "El Mic i els seus amics",
+        "subtitle": "El Cargol, funàmbul",
+        "description": "A poc a poc, i amb molt de compte, el Cargol passa per una corda que travessa l'espai. Ha arribat a l'altra banda. Visca!",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-22T01:50:01+01:00",
-        "stop": "2026-12-22T03:55:47+01:00",
-        "title": "Concert Zoo - Palau Sant Jordi 2022",
-        "subtitle": "Concert Zoo - Palau Sant Jordi 2022",
-        "description": "Concert del grup valencià Zoo al Palau Sant Jordi, celebrat el 10 de desembre de 2022 per posar punt i final a la gira de presentació del disc 'Llepolies'.En aquest final de gira, el grup de Gandia va reunir 15.000 persones en un concert memorable, omplint pràcticament el Palau Sant Jordi de Barcelona a ritme de la seva exitosa fórmula que mescla hip-hop, rap electrònic, rock i ska. Un èxit que ha fet que, cantant en català, s'hagin convertit en una banda musical de referència de la música urbana de tot l'estatZoo fa vibrar el públic recuperant els grans temes de la seva carrera musical amb alguns dels seus grans èxits com 'Tobogan', 'Ventiladors', 'Avant', 'Estiu' o 'Tir al ninot'.",
-        "genre": "NOVES MÚSIQUES",
-        "image": "https://img.3cat.cat/multimedia/png/7/6/1689268599467.png"
+        "start": "2026-12-22T08:15:27+01:00",
+        "stop": "2026-12-22T09:09:35+01:00",
+        "title": "Katalonski",
+        "subtitle": "Euskadi",
+        "description": "A Euskadi, també hi ha molts katalonskis. La periodista esportiva Janire Fraguas li explicarà els secrets de l'Athletic Club de Bilbao mentre en veuran un entrenament; visitaran EITB, la televisió basca, i coneixerà Haritz Karakuel, a qui parlar català li reporta satisfacció espiritual; en un paisatge de 'Joc de trons', amb Iker Iturrate pujarà a l'ermita de San Juan de Gaztelugatxe, on Halldor tocarà una campana de 'doble sentit'; l'alcalde d'Idiazabal, Ioritz Imaz, ensenyarà el poble al presentador per fer-lo un expert en formatges i mitjanes de vedella; i acabarà coneixent, a Sant Sebastià, Koldo Arakistain, que introduirà en Halldor als secrets de les acrobàcies de circ.",
+        "genre": "Docu-Entreteniment",
+        "image": ""
       },
       {
-        "start": "2026-12-22T03:55:47+01:00",
-        "stop": "2026-12-22T04:42:13+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El taüt",
-        "description": "No tots els objectes han de ser divertits… o sí? Avui tenim el repte de trobar la gràcia al taüt, a qui dediquem el capítol. No és que tinguem ganes d'anar-hi, però hem de poder parlar de tot. Qui sí que s'ho passa bé és en Josep Plana, CEO d'una empresa d'esdeveniments per a multimilionaris, que no creiem que s'ho passin pas malament amb tots els diners que tenen. A 'Històries per passejar el gos' anem amb la Tina fins al 1986, durant la catàstrofe del llac Nyos.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-22T09:09:35+01:00",
+        "stop": "2026-12-22T09:40:06+01:00",
+        "title": "Caçadors de bolets",
+        "subtitle": "Carme Ruscalleda",
+        "description": "Carme Ruscalleda és la dona amb més estrelles Michelin del món, però al seu cor té una espineta: quan va a collir bolets amb el seu marit i la seva filla, no en troba mai. Al tercer capítol de la temporada, l'equip de 'Caçadors de Bolets' li va proposar anar a la muntanya només amb el seu marit, en Toni, i veure si la seva sort canviava. No s'avançarà el final del capítol, però si que es pot dir el que va cuinar la Carme: una sopeta d'inspiració japonesa que porta bolets.",
+        "genre": "DOCUMENTAL DOCUDRAMA",
+        "image": ""
       }
     ],
     "oca1": [],
-    "oca2": [],
+    "oca2": [
+      {
+        "start": "2026-12-22T08:55:00+01:00",
+        "stop": "2026-12-22T11:59:55+01:00",
+        "title": "Sorteig de la loteria de Nadal",
+        "subtitle": "",
+        "description": "",
+        "genre": "RETRANSMISSIONS ACTUALITAT",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1797508854252.jpg"
+      }
+    ],
     "oca3": [],
     "oca4": []
   }
