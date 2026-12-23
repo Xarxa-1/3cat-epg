@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T07:35:07.193360+00:00",
+  "updated": "2026-12-23T15:12:51.432132+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-23T08:00:07+01:00",
-        "stop": "2026-12-23T10:30:00+01:00",
-        "title": "Matins",
-        "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
+        "start": "2026-12-23T15:57:23+01:00",
+        "stop": "2026-12-23T16:13:58+01:00",
+        "title": "Cuines",
+        "subtitle": "Galtes gratinada amb allioli de torró",
+        "description": "Quan dius a algú que té 'moltes galtes' no ha de ser necessàriament una cosa dolenta, perquè tenir galtes, sobretot si són de porc, és molt, però que molt bo. En fem unes amb allioli de torró.  ",
+        "genre": "CUINA",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
       },
       {
-        "start": "2026-12-23T10:30:00+01:00",
-        "stop": "2026-12-23T13:55:00+01:00",
-        "title": "Tot es mou",
-        "subtitle": "",
-        "description": "El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.",
-        "genre": "MAGAZINE",
-        "image": ""
+        "start": "2026-12-23T16:13:58+01:00",
+        "stop": "2026-12-23T16:21:46+01:00",
+        "title": "Cuines",
+        "subtitle": "Bunyols de torró",
+        "description": "Tant si voleu fer unes postres a base de torrons com si ja han passat festes i no sabeu què fer amb els que us han sobrat, aquesta recepta us encantarà. La Rais Esteve us proposa unes postres boníssimes, que consisteixen a fer uns bunyols farcits precisament d'aquells trossets de torró que més uns agradin. Ella ha triat el torró d'ametlla tou i el de xocolata. I vosaltres, quin triareu?",
+        "genre": "CUINA",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-23T08:00:00+01:00",
-        "stop": "2026-12-23T10:30:00+01:00",
-        "title": "Matins",
+        "start": "2026-12-23T16:00:00+01:00",
+        "stop": "2026-12-23T17:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-23T10:30:00+01:00",
-        "stop": "2026-12-23T12:00:00+01:00",
+        "start": "2026-12-23T17:00:00+01:00",
+        "stop": "2026-12-23T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,39 +83,39 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-23T07:30:24+01:00",
-        "stop": "2026-12-23T08:50:28+01:00",
-        "title": "Onze",
-        "subtitle": "Raphinha-Lamine, dupla letal; Vini en hores baixes i 'Onzeclopèdia'",
-        "description": "Ivan San Antonio, Maria Josep Hostalrich, Fernando Polo, Víctor Lozano i Joaquín Maroto comenten la sensacional parella d'atac del Barça i el mal moment de Vinicius. En Fran Domènech presenta els titulars més curiosos de la premsa esportiva.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-23T15:55:48+01:00",
+        "stop": "2026-12-23T16:21:00+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "El Perú. La ciutat blanca amenaçada",
+        "description": "La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-23T08:50:28+01:00",
-        "stop": "2026-12-23T10:15:15+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Noia FS-Barça / Primera Divisió / J4",
-        "description": "Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+        "start": "2026-12-23T16:21:00+01:00",
+        "stop": "2026-12-23T16:47:13+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Islàndia. La màgia de la lava de Reykjanes",
+        "description": "Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-23T08:28:40+01:00",
-        "stop": "2026-12-23T08:37:54+01:00",
-        "title": "A jugar! Amb en Titó i els Fa la la",
-        "subtitle": "A jugar amb el Tió",
-        "description": "En Titó i els Fa La La tenen una missió: anar a buscar el tió al bosc seguint el rastre de peles de mandarina. Aconseguiran trobar-lo i fer-lo cagar el dia de Nadal?",
+        "start": "2026-12-23T16:10:47+01:00",
+        "stop": "2026-12-23T16:44:11+01:00",
+        "title": "Tik Tak Factory",
+        "subtitle": "Amic invisible",
+        "description": "A Tik Tak Factory ha arribat l'hora de pensar idees per a l'amic invisible! La Carla, l'Abril i l'Oriol ja havien passat pel taller com a acompanyants dels concursants de l'edició del Torneig, i en aquest especial de Nadal tornen per concursar sols i demostrar de què són capaços. Hauran de crear el regal d'amic invisible més original mentre el Follet entremaliat els fa la guitza amb les seves trapelleries. A més, en aquest capítol el Follet els tornarà a portar una de les novetats de la nova temporada del concurs.",
         "genre": "ALTRES",
         "image": ""
       },
       {
-        "start": "2026-12-23T08:37:54+01:00",
-        "stop": "2026-12-23T08:48:16+01:00",
+        "start": "2026-12-23T16:44:11+01:00",
+        "stop": "2026-12-23T16:54:19+01:00",
         "title": "El Mic i els seus amics",
-        "subtitle": "Un got ple d'aigua i pintura",
+        "subtitle": "La nena juga pel camí de Nadal",
         "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
@@ -123,21 +123,21 @@
     ],
     "c33": [
       {
-        "start": "2026-12-23T07:37:59+01:00",
-        "stop": "2026-12-23T08:29:38+01:00",
-        "title": "El Foraster",
-        "subtitle": "El Foraster a TV3",
-        "description": "En un capítol molt especial, que es podrà veure aquest setembre, 'El foraster' visita els estudis de TV3. En aquesta ocasió Quim Masferrer fa la seva recerca de paisatge humà entre els rostres coneguts de la petita pantalla i els converteix en l'objectiu d'un monòleg que servirà de presentació de la programació de tardor.'El foraster' ha pujat a la seva pick-up de color taronja amb direcció a Sant Joan Despí a la recerca de més paisatge humà. El destí visitat en aquesta ocasió, però, és una mica especial: els estudis de TV3. Quim Masferrer, al més pur estil 'foraster', ha ficat el nas en els programes de la cadena, els consolidats a la graella i les novetats que hi apareixeran, i ha conversat amb rostres coneguts de la petita pantalla. Es podrà veure Quim Masferrer passejant per 'Els matins', visitant el plató del 'Divendres' o el rodatge de 'La Riera', entrant a casa d''El convidat', tafanejant a la redacció d'Informatius i, en resum, descobrint curiositats i intimitats dels professionals de la casa. Però, a més, el foraster també ha estat testimoni de la feina que es fa en algun dels nous programes i sèries que s'emetran a partir del setembre.Després els ha dedicat el seu habitual monòleg ple d'humor. Un monòleg gravat dilluns passat en què els presentadors i els actors que seran els rostres de la tardor de TV3 es van convertir en espectadors i diana dels comentaris plens d'humor de Quim Masferrer. ",
-        "genre": "VARIETATS",
-        "image": ""
+        "start": "2026-12-23T16:01:06+01:00",
+        "stop": "2026-12-23T17:03:12+01:00",
+        "title": "Una altra història",
+        "subtitle": "Castell de Santa Fiorentina a Canet de Mar",
+        "description": "L'Albert Om i els historiadors visiten el castell de Santa Fiorentina de Canet de Mar, un monument reformat per Domènech i Montaner a principis del s.XX on s'han rodat sèries com Joc de Trons. Una altra història arrenca aquí amb històries com la de la primera parella homosexual que va intentar casar-se als 80 o com la d'un gerro de vidre que li van regalar a la Carmen Polo als 40 i com la seva rèplica ha estat a casa de l'Anita tots aquests anys.",
+        "genre": "CONCURS",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/2/1698049504229.jpg"
       },
       {
-        "start": "2026-12-23T08:29:38+01:00",
-        "stop": "2026-12-23T09:24:45+01:00",
-        "title": "Katalonski",
-        "subtitle": "Poznan",
-        "description": "El Halldor serà a Poznan per conèixer quatre noies poloneses que parlen català. Amb Magdalena Binczycka començarà visitant la catedral i acabarà muntant una festa 'drag queen' en què en Halldor es convertirà en Barbarosa; abans d'aprendre a fer croissants, Magda Wegner explicarà com va acabar fent fotos per una prescripció mèdica; Marta Chmielewska, a qui el català clarament ha canviat la vida, ensenyarà al Halldor a ballar dansa del ventre; a la seva universitat cantaran 'L'estaca' en polonès i també ho farà amb Agnieszka Przychodniak, amb qui veurà les cabres més famoses de la ciutat.",
-        "genre": "Docu-Entreteniment",
+        "start": "2026-12-23T17:03:12+01:00",
+        "stop": "2026-12-23T17:32:03+01:00",
+        "title": "Quèquicom",
+        "subtitle": "QQC i ...El so",
+        "description": "Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.",
+        "genre": "MAGAZINE ESPECIALITZAT",
         "image": ""
       }
     ],
