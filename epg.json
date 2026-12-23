@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T21:02:30.194458+00:00",
+  "updated": "2026-12-23T01:21:52.885330+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,57 +43,57 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-22T21:00:00+01:00",
-        "stop": "2026-12-22T21:59:59+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
-      },
-      {
-        "start": "2026-12-22T21:59:59+01:00",
-        "stop": "2026-12-22T22:08:00+01:00",
-        "title": "De primera!",
-        "subtitle": "- Educar en pagesia",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-22T21:00:00+01:00",
-        "stop": "2026-12-22T22:05:00+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
-      },
-      {
-        "start": "2026-12-22T22:05:00+01:00",
-        "stop": "2026-12-23T00:00:00+01:00",
+        "start": "2026-12-23T00:39:57+01:00",
+        "stop": "2026-12-23T02:26:20+01:00",
         "title": "Mésnit",
         "subtitle": "",
         "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
         "genre": "DEBAT",
         "image": ""
+      },
+      {
+        "start": "2026-12-23T02:26:20+01:00",
+        "stop": "2026-12-23T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-23T01:00:00+01:00",
+        "stop": "2026-12-23T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-23T06:00:00+01:00",
+        "stop": "2026-12-23T08:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-22T20:52:58+01:00",
-        "stop": "2026-12-22T22:29:57+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Noia FS-Barça / Primera Divisió / J4",
-        "description": "Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+        "start": "2026-12-23T02:16:32+01:00",
+        "stop": "2026-12-23T02:35:39+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       },
       {
-        "start": "2026-12-22T22:29:57+01:00",
-        "stop": "2026-12-22T23:00:00+01:00",
+        "start": "2026-12-23T02:35:39+01:00",
+        "stop": "2026-12-23T04:42:30+01:00",
         "title": "Bàsquet",
         "subtitle": "Roma-Kids&Us Manresa / Eurocup / J11",
         "description": "Els partits del Bàsquet Manresa a Europa.",
@@ -103,66 +103,46 @@
     ],
     "sx3": [
       {
-        "start": "2026-12-22T21:57:15+01:00",
-        "stop": "2026-12-22T23:31:00+01:00",
-        "title": "El detectiu Conan: compte enrere cap al cel",
-        "subtitle": "El detectiu Conan: Compte enrere cap al cel",
-        "description": "Després de tornar d'acampada el Detectiu Conan, i els seus amics visiten l'edifici més alt, que està a punt de ser acabat. Després de visitar la nòvia de Conan i el seu pare, el detectiu Mouri, coneixen la bella Dama Tokiwa, propietària d'aquest edifici d'alta tecnologia, i altres personatges d'aspecte sospitós, que busquen la concessió per desenvolupar el valuós immoble. El primer cas d'assassinat té lloc, al mateix temps, que apareix un Porsche vermell conduït pels coneguts homes de negre. Malgrat el misteriós assassinat, aquesta atractiva dona insisteix a inaugurar l'enorme edifici.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
-        "image": "https://img.3cat.cat/multimedia/jpg/2/8/1797180685882.jpg"
+        "start": "2026-12-23T02:17:19+01:00",
+        "stop": "2026-12-23T02:38:47+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Burla",
+        "description": "Quan per fi sembla que la Marinette està a punt de tenir una cita normal amb l'Adrien, comença a patir uns atacs de pànic molt estranys. No entén per què li passa. A més, comença a posar en perill la relació amb el noi que estima. El seu malestar emocional la podria convertir en l'objectiu perfecte pel Monarca. I si l'explicació del que li passa es trobés en el seu propi passat? Quan la Marinette encara no era la Marinette que coneixem avui dia?",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       },
       {
-        "start": "2026-12-22T23:31:00+01:00",
-        "stop": "2026-12-22T23:52:45+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Bandits emmascarats",
-        "description": "Mentre en Martin i en Chris estudien els llops per aconseguir-ne una bona disfressa per al ball d'aquesta nit, en Jimmy ha tingut una experiència molt estranya i ha quedat convençut que per la nau Tortuga hi volta un fantasma o un monstre de 8 ulls. Pot ser que hi tinguin alguna cosa a veure els óssos rentadors?! Avui la festa serà animada!",
+        "start": "2026-12-23T02:38:47+01:00",
+        "stop": "2026-12-23T02:59:05+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Intuïció",
+        "description": "El Monarca té molt mala sort amb el poder de la intuïció. O bé el Lucky Charm de Ladybug s'adapta sempre a cada situació, o bé l'imprevisible Gat Noir ho espatlla tot a l'últim segon. Però quan Tecnologies Tsurugi decideixen provar el seu nou avió espacial, Monarca pensa que és una ocasió única per tenir una segona oportunitat de veritat. Està disposat a fer el que calgui per aprofitar-la i intentar apoderar-se dels prodigis.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-22T21:31:59+01:00",
-        "stop": "2026-12-22T22:10:04+01:00",
-        "title": "Jet lag",
-        "subtitle": "Miratges",
-        "description": "La Diana es retroba amb una antiga amiga i aquesta li confessa el seu amor. La Diana no sap quins són els seus sentiments vers l'amiga, però feia tant que no agradava a ningú...La Carla no acceptarà que la Diana lligui quan ella fa temps que no ho fa.La Mariona s'ha d'estar al llit per culpa d'una varicel·la i l'Esther se'n farà càrrec. Fa anar el Mario i la Bruna a viure uns dies amb l'Andreu i el Josep Maria, segons diu ella, perquè no els l'encomani...Actors convidats: Elena Fortuny, Fran Arráez, Gerard Serralabós i Marina Domènec ",
-        "genre": "TELESÈRIE",
+        "start": "2026-12-23T00:42:09+01:00",
+        "stop": "2026-12-23T02:23:40+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "- Tren de nit a Lisboa",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-22T22:10:04+01:00",
-        "stop": "2026-12-22T23:01:54+01:00",
-        "title": "La Renaixença",
-        "subtitle": "La carpa de circ",
-        "description": "La carpa de circ és sinònim de diversió, si més no, en teoria. Pallassos, trapezistes, animals i criatures monstruoses s'amaguen sota l'objecte al qual dediquem el programa. La visita ens la fa en Jordi Pons Sanjinés, un veterà alpinista que, a més a més, resulta ser el creador de la Tanka, amb k. Si no saps què és, escolta el programa. La gosseta, pobreta nostre, li ha tocat presenciar l'anomenada boda de gel, el casament d'un noble rus amb la serventa més lletja de totes les Rússies.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-23T02:23:40+01:00",
+        "stop": "2026-12-23T03:11:37+01:00",
+        "title": "El Sàhara verd",
+        "subtitle": "",
+        "description": "Amb l'ajuda de les tecnologies més modernes, científics de tots els àmbits investiguen els misteris del Sàhara verd, l'època en què el Sàhara era una sabana amb vegetació, animals i pobladors humans. Sobre el terreny, una expedició estudia les pintures rupestres de les parets de roca de l'altiplà de Tadjeline, al cor del desert. Des del laboratori, els científics són capaços de reconstruir ecosistemes a partir de l'anàlisi de sediments i de restes de pol·len. I amb l'ajuda de satèl·lits i radars, arriben a llegir paisatges enterrats sota la sorra.Página 1 de 1",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/1/1784276907714.jpg"
       }
     ],
-    "oca1": [
-      {
-        "start": "2026-12-22T20:42:01+01:00",
-        "stop": "2026-12-22T22:42:01+01:00",
-        "title": "Futbol Sala",
-        "subtitle": "- Noia FS-Barça / Primera Divisió / J4",
-        "description": "Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
-      }
-    ],
-    "oca2": [
-      {
-        "start": "2026-12-22T20:55:00+01:00",
-        "stop": "2026-12-22T23:15:00+01:00",
-        "title": "Bàsquet: Eurocup",
-        "subtitle": "- Roma-Kids&Us Manresa / Eurocup / J11",
-        "description": "Els partits del Bàsquet Manresa a Europa.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
-      }
-    ],
+    "oca1": [],
+    "oca2": [],
     "oca3": [],
     "oca4": []
   }
