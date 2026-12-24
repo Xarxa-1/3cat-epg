@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T00:51:59.125960+00:00",
+  "updated": "2026-12-24T06:58:42.599733+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,34 +43,25 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-24T00:49:51+01:00",
-        "stop": "2026-12-24T02:40:22+01:00",
-        "title": "Mésnit",
-        "subtitle": "",
-        "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
-        "genre": "DEBAT",
-        "image": ""
-      },
-      {
-        "start": "2026-12-24T02:40:22+01:00",
-        "stop": "2026-12-24T04:00:00+01:00",
+        "start": "2026-12-24T06:00:00+01:00",
+        "stop": "2026-12-24T08:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-24T08:00:00+01:00",
+        "stop": "2026-12-24T10:30:00+01:00",
+        "title": "Matins",
+        "subtitle": "",
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       }
     ],
     "324": [
-      {
-        "start": "2026-12-24T01:00:00+01:00",
-        "stop": "2026-12-24T06:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
-      },
       {
         "start": "2026-12-24T06:00:00+01:00",
         "stop": "2026-12-24T08:00:00+01:00",
@@ -79,12 +70,21 @@
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-24T08:00:00+01:00",
+        "stop": "2026-12-24T10:30:00+01:00",
+        "title": "Matins",
+        "subtitle": "",
+        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-24T00:43:01+01:00",
-        "stop": "2026-12-24T02:11:17+01:00",
+        "start": "2026-12-24T07:00:09+01:00",
+        "stop": "2026-12-24T08:28:45+01:00",
         "title": "Onze",
         "subtitle": "Lucho contesta Mou; 'El colegiado' i 'El consultori'",
         "description": "Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.",
@@ -92,52 +92,52 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       },
       {
-        "start": "2026-12-24T02:11:17+01:00",
-        "stop": "2026-12-24T02:26:12+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-24T08:28:45+01:00",
+        "stop": "2026-12-24T10:04:06+01:00",
+        "title": "Bàsquet",
+        "subtitle": "Bnei Penlink-Asisa Joventut / Champions League / J6",
+        "description": "Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/1/1/1761643119911.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-24T01:41:22+01:00",
-        "stop": "2026-12-24T02:01:07+01:00",
-        "title": "Viatges Pokémon",
-        "subtitle": "Combat en una incursió glacial!",
-        "description": "L'aventura del Goh per entrar al Projecte Mew continua a tota màquina! La seva pròxima missió? Un combat d'incursió, que és un treball en equip. Qui més hi participa? L'amic del Goh, el Horace, i l'amic de l'Ash i antic rival, el Gary Oak! El Goh captura uns quants Pokémon mentre es dirigeixen a un laberint de coves, on descobreixen l'Articuno! Allà comença un combat ferotge: els Pokémon de tots quatre lluiten amb valentia, però l'Articuno guanya. El Gary no para de fer befa del Goh, que no s'ho pren gens bé. El que vol el Gary, però, és que el Goh s'adoni de la importància de la disciplina. De mica en mica el gel entre tots dos es va fonent, i ara el Goh i el Gary tenen ganes de tornar-se a trobar!",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-24T07:42:23+01:00",
+        "stop": "2026-12-24T08:03:30+01:00",
+        "title": "La Patrulla Peluda",
+        "subtitle": "- La Patrulla salva Nadal",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-24T02:01:07+01:00",
-        "stop": "2026-12-24T02:23:44+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Pretensió",
-        "description": "Convençuda que el Gabriel la tracta amb fredor per culpa d'un malentès, la Marinette decideix anar a parlar cara a cara amb el pare del noi de qui està enamorada. I el seu extraordinari coratge inspira la seva amiga Kagami. A ella també li agradaria sincerar-se amb la seva mare, que sempre li dona ordres. Però la conversa s'interromp quan un desconegut segresta la Kagami. Qui és aquest segrestador misteriós? Aconseguiran Ladybug i el Gat Noir salvar la Kagami? I la Marinette i l'Adrien, es podran estimar mai lliurement?",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-24T08:03:30+01:00",
+        "stop": "2026-12-24T08:13:55+01:00",
+        "title": "Titó",
+        "subtitle": "Excursió amb huskys",
+        "description": "Avui anem d'excursió a conèixer gossos de raça Husky siberià. Estan preparats per viure en llocs molt freds i estirar trineus. Per això, en John C ens té preparada una passejada amb Huskys molt especial!",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-23T23:53:59+01:00",
-        "stop": "2026-12-24T02:09:51+01:00",
-        "title": "Joan Manuel Serrat. 'El vici de cantar'",
-        "subtitle": "Joan Manuel Serrat. 'El vici de cantar'",
-        "description": "Després d'una extensa gira que l'ha dut a fer més de 70 actuacions arreu del món, Joan Manuel Serrat, 'el noi del Poble-sec', ha posat punt final a la seva carrera. El cantautor ha dit adeu als escenaris amb un concert al Palau Sant Jordi. Amb aquest recital, Serrat s'ha acomiadat després de gairebé 60 anys de carrera artística.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/9/1797301223990.jpg"
+        "start": "2026-12-24T07:29:29+01:00",
+        "stop": "2026-12-24T08:15:22+01:00",
+        "title": "El Foraster",
+        "subtitle": "Manual del bon foraster",
+        "description": "El Foraster presenta un manual, 'El Manual del Bon Foraster', un recull d'idees i suggeriments per a tots aquells que vulguin deixar-se seduir per l'aventura de descobrir els pobles de menys de mil habitants. Un programa pràctic per fer quilòmetres i anar de poble en poble. Un manual amb tot el que ha après durant un any i mig.En divuit mesos el Foraster ha recorregut 20 pobles, ha entrevistat més de 700 persones, ha fet més de 15.000 quilòmetres, i si en pot extreure una conclusió és que quan marxes d'un poble ja no ets la mateixa persona que quan hi has arribat per primer cop. No importa en quina època de l'any el visitis; sempre hi passen coses. No importa amb qui parlis; sempre et sorprendran. En tot aquest temps, hem parlat de la vida, de la mort i de l'amor. I fins i tot, de com aconseguir que una vaca et faci cas. També hem compartit taula, hem cantat, hem collit fruita i hem pescat. El bon foraster ha de tenir paciència i ha de saber que la neu de Salardú i la pluja de Peramola no són un inconvenient, són un repte, que a un poble et poden rebre amb els braços oberts i també amb bromes, com a Prades, o fins i tot que no et rebi ningú, com a Arsèguel, el poble més petit que hem visitat fins ara. El bon foraster ha d'estar disposat a tot i ha de saber parar l'orella, perquè a tot arreu hi ha una gran història. ",
+        "genre": "VARIETATS",
+        "image": ""
       },
       {
-        "start": "2026-12-24T02:09:51+01:00",
-        "stop": "2026-12-24T02:35:38+01:00",
-        "title": "Volcans i homes",
-        "subtitle": "El Perú. La ciutat blanca amenaçada",
-        "description": "La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-24T08:15:22+01:00",
+        "stop": "2026-12-24T09:08:40+01:00",
+        "title": "Katalonski",
+        "subtitle": "Jerusalem",
+        "description": "El Halldor viatjarà a Jerusalem per conèixer la cultura hebrea amb 4 katalonskis molt intel·lectuals. Ilil Baum, una doctora en Filologia Romànica, l'endinsarà en el món dels manuscrits i li farà de guia per les Quatre Sinagogues Sefardites i la ciutat antiga de Jerusalem. Itai Elper, un jove estudiant de batxillerat de 20 anys, li explicarà com ha estat la seva experiència fent el servei militar obligatori, com fan tots els joves israelians, durant 3 anys. O Amir Aharoni, el director de la fundació Wikipedia, que l'introduirà en el món de la gastronomia local visitant el mercat de Mahane Yehuda, el més famós i vistós de Jerusalem. I Hanan Amoyual, que va descobrir el català gràcies a la novel·la de Mercè Rodoreda 'La plaça del Diamant', li explicarà com es viu sent gai a Jerusalem.",
+        "genre": "Docu-Entreteniment",
         "image": ""
       }
     ],
