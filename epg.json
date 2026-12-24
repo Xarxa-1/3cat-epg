@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T06:58:42.599733+00:00",
+  "updated": "2026-12-24T14:43:06.108563+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,101 +43,101 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-24T06:00:00+01:00",
-        "stop": "2026-12-24T08:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-24T15:30:13+01:00",
+        "stop": "2026-12-24T15:50:24+01:00",
+        "title": "Cuines",
+        "subtitle": "Escudella de festa",
+        "description": "Hi ha tradicions que ja està bé que no canviin mai. I una és l'escudella el dia de Nadal! Quan tothom es troba de nou, quan ens expliquem les mateixes anècdotes de sempre un any més... i quan és tan bonic que sigui així, perquè això vol dir que ens hem pogut tornar a trobar... L'escudella ens porta a casa, a casa de l'avi, de l'àvia, i a aquelles trobades memorables de quan érem petits. Avui la farem nosaltres, amb tots els detalls de la tradició, perquè està bé que algunes coses no canviin mai. ",
+        "genre": "CUINA",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
       },
       {
-        "start": "2026-12-24T08:00:00+01:00",
-        "stop": "2026-12-24T10:30:00+01:00",
-        "title": "Matins",
-        "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
+        "start": "2026-12-24T15:50:24+01:00",
+        "stop": "2026-12-24T16:06:58+01:00",
+        "title": "Cuines",
+        "subtitle": "Mandonguilles amb calamars i patates",
+        "description": "Els guisats sempre fan festa, però és que, a més a més, si parlem d'un mar i muntanya és per tirar coets, petards i el que calgui. Fem mandonguilles estofades amb calamars.",
+        "genre": "CUINA",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-24T06:00:00+01:00",
-        "stop": "2026-12-24T08:00:00+01:00",
+        "start": "2026-12-24T15:30:00+01:00",
+        "stop": "2026-12-24T16:00:00+01:00",
+        "title": "3CatInfo en aranès",
+        "subtitle": "",
+        "description": "Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/png/5/8/1758125433085.png"
+      },
+      {
+        "start": "2026-12-24T16:00:00+01:00",
+        "stop": "2026-12-24T17:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
-      },
-      {
-        "start": "2026-12-24T08:00:00+01:00",
-        "stop": "2026-12-24T10:30:00+01:00",
-        "title": "Matins",
-        "subtitle": "",
-        "description": "'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-24T07:00:09+01:00",
-        "stop": "2026-12-24T08:28:45+01:00",
-        "title": "Onze",
-        "subtitle": "Lucho contesta Mou; 'El colegiado' i 'El consultori'",
-        "description": "Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-24T15:36:47+01:00",
+        "stop": "2026-12-24T16:01:58+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Santorini. Un cataclisme llegendari",
+        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       },
       {
-        "start": "2026-12-24T08:28:45+01:00",
-        "stop": "2026-12-24T10:04:06+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Bnei Penlink-Asisa Joventut / Champions League / J6",
-        "description": "Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/1/1761643119911.jpg"
+        "start": "2026-12-24T16:01:58+01:00",
+        "stop": "2026-12-24T16:27:54+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "L'illa de Pantel·leria. La perla negra del Mediterrani",
+        "description": "A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-24T07:42:23+01:00",
-        "stop": "2026-12-24T08:03:30+01:00",
-        "title": "La Patrulla Peluda",
-        "subtitle": "- La Patrulla salva Nadal",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-24T15:24:15+01:00",
+        "stop": "2026-12-24T16:06:30+01:00",
+        "title": "Doraemon: La gran evasió de la Formigonera",
+        "subtitle": "Doraemon: La gran evasió de la Formigonera",
+        "description": "És el primer dia de classe després de les vacances d'estiu. Com que en Nobita no ha fet els deures, en Doraemon s'enfada amb ell. Fart que tothom el renyi, en Nobita decideix fer servir la cabina dels desitjos per crear un món on estigui prohibit renyar, cosa que portarà conseqüències inesperades en el futur. En Nobita i els seus amics hauran de viatjar al futur per alliberar en Doraemon d'una presó molt peculiar.",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1786696144010.jpg"
       },
       {
-        "start": "2026-12-24T08:03:30+01:00",
-        "stop": "2026-12-24T08:13:55+01:00",
-        "title": "Titó",
-        "subtitle": "Excursió amb huskys",
-        "description": "Avui anem d'excursió a conèixer gossos de raça Husky siberià. Estan preparats per viure en llocs molt freds i estirar trineus. Per això, en John C ens té preparada una passejada amb Huskys molt especial!",
+        "start": "2026-12-24T16:06:30+01:00",
+        "stop": "2026-12-24T16:41:05+01:00",
+        "title": "Tik Tak Factory",
+        "subtitle": "Decoració de Nadal per a casa",
+        "description": "Al taller de Tik Tak Factory arriba una competició d'allò més especial: una trobada de campions! En Luke, el Joan i l'Arlet, guanyadors de les tres temporades del concurs, tornen a la factoria per demostrar el seu talent fent manualitats de Nadal. El nivell serà altíssim! En aquesta ocasió tindran el repte de crear la millor decoració de Nadal per a casa. Hauran d'estar atents, també, al Follet Entremaliat, que un capítol més en farà de les seves i els deixarà literalment glaçats amb un dels seus regals.",
         "genre": "ALTRES",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-24T07:29:29+01:00",
-        "stop": "2026-12-24T08:15:22+01:00",
-        "title": "El Foraster",
-        "subtitle": "Manual del bon foraster",
-        "description": "El Foraster presenta un manual, 'El Manual del Bon Foraster', un recull d'idees i suggeriments per a tots aquells que vulguin deixar-se seduir per l'aventura de descobrir els pobles de menys de mil habitants. Un programa pràctic per fer quilòmetres i anar de poble en poble. Un manual amb tot el que ha après durant un any i mig.En divuit mesos el Foraster ha recorregut 20 pobles, ha entrevistat més de 700 persones, ha fet més de 15.000 quilòmetres, i si en pot extreure una conclusió és que quan marxes d'un poble ja no ets la mateixa persona que quan hi has arribat per primer cop. No importa en quina època de l'any el visitis; sempre hi passen coses. No importa amb qui parlis; sempre et sorprendran. En tot aquest temps, hem parlat de la vida, de la mort i de l'amor. I fins i tot, de com aconseguir que una vaca et faci cas. També hem compartit taula, hem cantat, hem collit fruita i hem pescat. El bon foraster ha de tenir paciència i ha de saber que la neu de Salardú i la pluja de Peramola no són un inconvenient, són un repte, que a un poble et poden rebre amb els braços oberts i també amb bromes, com a Prades, o fins i tot que no et rebi ningú, com a Arsèguel, el poble més petit que hem visitat fins ara. El bon foraster ha d'estar disposat a tot i ha de saber parar l'orella, perquè a tot arreu hi ha una gran història. ",
-        "genre": "VARIETATS",
+        "start": "2026-12-24T15:35:59+01:00",
+        "stop": "2026-12-24T16:02:13+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Les Açores. L'energia dels volcans",
+        "description": "A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-24T08:15:22+01:00",
-        "stop": "2026-12-24T09:08:40+01:00",
-        "title": "Katalonski",
-        "subtitle": "Jerusalem",
-        "description": "El Halldor viatjarà a Jerusalem per conèixer la cultura hebrea amb 4 katalonskis molt intel·lectuals. Ilil Baum, una doctora en Filologia Romànica, l'endinsarà en el món dels manuscrits i li farà de guia per les Quatre Sinagogues Sefardites i la ciutat antiga de Jerusalem. Itai Elper, un jove estudiant de batxillerat de 20 anys, li explicarà com ha estat la seva experiència fent el servei militar obligatori, com fan tots els joves israelians, durant 3 anys. O Amir Aharoni, el director de la fundació Wikipedia, que l'introduirà en el món de la gastronomia local visitant el mercat de Mahane Yehuda, el més famós i vistós de Jerusalem. I Hanan Amoyual, que va descobrir el català gràcies a la novel·la de Mercè Rodoreda 'La plaça del Diamant', li explicarà com es viu sent gai a Jerusalem.",
-        "genre": "Docu-Entreteniment",
+        "start": "2026-12-24T16:02:13+01:00",
+        "stop": "2026-12-24T16:28:28+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "Santorini. Un cataclisme llegendari",
+        "description": "A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
