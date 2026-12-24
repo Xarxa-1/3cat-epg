@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T20:42:31.921724+00:00",
+  "updated": "2026-12-24T00:51:59.125960+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,102 +43,102 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-23T21:00:00+01:00",
-        "stop": "2026-12-23T22:07:02+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
-      },
-      {
-        "start": "2026-12-23T22:01:24+01:00",
-        "stop": "2026-12-23T22:50:29+01:00",
-        "title": "Gran Nord",
-        "subtitle": "La roba d'encantats",
-        "description": "Nord es trasbalsa per l'arribada d'una antiga habitant del poble: la mestra de l'escola. Però no es tracta d'una alegria desinteressada, sinó de la ràbia cap a una família que, segons creu tothom, posseeix una peça de roba d'encantats, una roba que, segons la llegenda, permet al seu propietari no ser mai ni ric ni pobre, una roba que Nord considera que pertany a tots els habitants del poble.",
-        "genre": "SÈRIE DRAMÀTICA",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-23T21:00:00+01:00",
-        "stop": "2026-12-23T22:05:00+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
-      },
-      {
-        "start": "2026-12-23T22:05:00+01:00",
-        "stop": "2026-12-24T00:00:00+01:00",
+        "start": "2026-12-24T00:49:51+01:00",
+        "stop": "2026-12-24T02:40:22+01:00",
         "title": "Mésnit",
         "subtitle": "",
         "description": "El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.",
         "genre": "DEBAT",
         "image": ""
+      },
+      {
+        "start": "2026-12-24T02:40:22+01:00",
+        "stop": "2026-12-24T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-24T01:00:00+01:00",
+        "stop": "2026-12-24T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-24T06:00:00+01:00",
+        "stop": "2026-12-24T08:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-23T20:40:00+01:00",
-        "stop": "2026-12-23T22:31:33+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Cadí La Seu-Spar Girona / Lliga / J14",
-        "description": "Els dos equips catalans de la màxima categoria femenina del bàsquet estatal estan empatats a la classificació amb 6 victòries i 7 derrotes.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/6/1769506919869.jpg"
+        "start": "2026-12-24T00:43:01+01:00",
+        "stop": "2026-12-24T02:11:17+01:00",
+        "title": "Onze",
+        "subtitle": "Lucho contesta Mou; 'El colegiado' i 'El consultori'",
+        "description": "Sique Rodriguez, Paula Reverter, Lluís Carrasco i Joan Poquí comenten les paraules de Luis Enrique sobre Mourinho. En Joan Fàbregas analitza els partits on els arbitratges han beneficiat el Reial Madrid. En Sergi Ferrer respon les consultes dels espectadors de l'Onze.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       },
       {
-        "start": "2026-12-23T22:31:33+01:00",
-        "stop": "2026-12-23T23:00:00+01:00",
-        "title": "Top gols La Lliga",
-        "subtitle": "Jornada 17",
-        "description": "'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.",
-        "genre": "ESPECIALS",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/5/1697737572850.jpg"
+        "start": "2026-12-24T02:11:17+01:00",
+        "stop": "2026-12-24T02:26:12+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-23T21:40:47+01:00",
-        "stop": "2026-12-23T21:57:25+01:00",
-        "title": "One piece",
-        "subtitle": "Ruffy! Posa tota l'ànima en el Bazuca Lleó!",
-        "description": "En Ruffy aconsegueix contrarestar els atacs d'en Doflamingo amb el Gear Fourth! Però l'energia que requereix mantenir el Gear Fourth li passa factura. Aconseguirà el Barret de Palla derrotar finalment a en Doflamingo?",
+        "start": "2026-12-24T01:41:22+01:00",
+        "stop": "2026-12-24T02:01:07+01:00",
+        "title": "Viatges Pokémon",
+        "subtitle": "Combat en una incursió glacial!",
+        "description": "L'aventura del Goh per entrar al Projecte Mew continua a tota màquina! La seva pròxima missió? Un combat d'incursió, que és un treball en equip. Qui més hi participa? L'amic del Goh, el Horace, i l'amic de l'Ash i antic rival, el Gary Oak! El Goh captura uns quants Pokémon mentre es dirigeixen a un laberint de coves, on descobreixen l'Articuno! Allà comença un combat ferotge: els Pokémon de tots quatre lluiten amb valentia, però l'Articuno guanya. El Gary no para de fer befa del Goh, que no s'ho pren gens bé. El que vol el Gary, però, és que el Goh s'adoni de la importància de la disciplina. De mica en mica el gel entre tots dos es va fonent, i ara el Goh i el Gary tenen ganes de tornar-se a trobar!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-23T21:57:25+01:00",
-        "stop": "2026-12-23T23:37:01+01:00",
-        "title": "El detectiu Conan: el fantasma de Baker Street",
-        "subtitle": "El detectiu Conan: El fantasma de Baker Street",
-        "description": "EL DETECTIU CONAN: EL FANTASMA DE BAKER STREET 'Meitantei Conan: Bekâ Sutorîto no bôrei'Direcció: Kenji Kodama, Shouji TakizawaGuió: Hisashi NozawaProducció: TMS EntertainmentAny: 2002Durada: 107País: JapóMúsica: Katsuo Ono, Ken Muraoka, Kiyoshi Tanaka, Seiji HayamiFotografia: AnimacióConan i els seus amics disposen aquesta vegada de la màquina de realitat virtual anomenada 'Cocoon', que els transporta al segle XIX londinenc. El rei de la tecnologia, Thomas Schindler, presenta el joc amb la participació de cinquanta nens triats entre els rics i famosos. Una vegada que el 'joc' comença, la màquina 'Cocoon' duu els nens al seu món històric triat. A causa dels obstacles preprogramats, aquests nens acaben arriscant la vida en el joc virtual. Conan es trobarà amb coneguts personatges anglesos, com Sherlock Holmes, el professor Moriarty o Jack l'Esbudellador. L'únic mitjà de tornar al món real des d'aquest lloc inquietant és tenir almenys un supervivent. Totes les esperances estan posades en Conan. Quin serà la destinació del nostre heroi?",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1797006327260.jpg"
+        "start": "2026-12-24T02:01:07+01:00",
+        "stop": "2026-12-24T02:23:44+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Pretensió",
+        "description": "Convençuda que el Gabriel la tracta amb fredor per culpa d'un malentès, la Marinette decideix anar a parlar cara a cara amb el pare del noi de qui està enamorada. I el seu extraordinari coratge inspira la seva amiga Kagami. A ella també li agradaria sincerar-se amb la seva mare, que sempre li dona ordres. Però la conversa s'interromp quan un desconegut segresta la Kagami. Qui és aquest segrestador misteriós? Aconseguiran Ladybug i el Gat Noir salvar la Kagami? I la Marinette i l'Adrien, es podran estimar mai lliurement?",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-23T21:32:49+01:00",
-        "stop": "2026-12-23T22:07:07+01:00",
-        "title": "Jet lag",
-        "subtitle": "Tupper Sex",
-        "description": "Encara que totes ho neguin, l'arribada de la primavera té efectes devastadors en les relacions sexuals de les protagonistes: L'Esther té al·lèrgia, el Mario té astènia, la Carla segueix amb el Santi però sense tenir-hi relacions... A sobre, a la Diana li ofereixen treballar al Tupper Sex i necessita que les seves amigues vagin a les reunions... Hi aniran?La Sílvia té un problema: sap que estan prohibides les relacions sexuals entre el personal de la companyia, i està obsessionada que la Fly espia la seva relació amb la Sofia i que perdran la feina.Actors convidats: Àurea Màrquez i Iñigo Aramburu, i la col·laboració especial d'Àngel Pavlovsky.",
-        "genre": "TELESÈRIE",
-        "image": ""
+        "start": "2026-12-23T23:53:59+01:00",
+        "stop": "2026-12-24T02:09:51+01:00",
+        "title": "Joan Manuel Serrat. 'El vici de cantar'",
+        "subtitle": "Joan Manuel Serrat. 'El vici de cantar'",
+        "description": "Després d'una extensa gira que l'ha dut a fer més de 70 actuacions arreu del món, Joan Manuel Serrat, 'el noi del Poble-sec', ha posat punt final a la seva carrera. El cantautor ha dit adeu als escenaris amb un concert al Palau Sant Jordi. Amb aquest recital, Serrat s'ha acomiadat després de gairebé 60 anys de carrera artística.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/9/1797301223990.jpg"
       },
       {
-        "start": "2026-12-23T22:07:07+01:00",
-        "stop": "2026-12-23T22:58:38+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El tió",
-        "description": "La Renaixença nadalenca! Des de l'objecte, ja que avui parlem del tió de Nadal (quan el feu cagar vosaltres? Hi ha gent que fa autèntiques barbaritats i el fa cagar el dia 25! Què foteu? S'ha de fer cagar la nit del 24!) i l'entrevista amb la Meritxell Neddermann, que té un àlbum de nadales. El passeig del gos també és dedicat a Nadal: anem fins a Vila Nadal, el primer assentament espanyol al continent Americà.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-24T02:09:51+01:00",
+        "stop": "2026-12-24T02:35:38+01:00",
+        "title": "Volcans i homes",
+        "subtitle": "El Perú. La ciutat blanca amenaçada",
+        "description": "La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": ""
       }
     ],
     "oca1": [],
