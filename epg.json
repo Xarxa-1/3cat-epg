@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T14:35:49.717209+00:00",
+  "updated": "2026-12-25T20:07:56.768819+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-25T15:32:08+01:00",
-        "stop": "2026-12-25T16:08:13+01:00",
-        "title": "La Riera",
-        "subtitle": "La Lídia d'ensorra més i més",
-        "description": "Una Lídia enfonsada per la culpa no sap on trobar suports perquè tothom li gira l'esquena. En Joan es disposa a parlar amb la Mireia, però la veu feliç i dubta. Mentrestant, l'Oriol continua necessitant ajuda i canvia de tàctica. En Lluís continua amb la seva tàctica. I funciona. Ha de ser en Pol el que faci obrir els ulls a l'Ernest.",
-        "genre": "TELENOVEL·LA",
-        "image": ""
+        "start": "2026-12-25T21:00:00+01:00",
+        "stop": "2026-12-25T22:09:49+01:00",
+        "title": "Telenotícies vespre",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-25T16:08:13+01:00",
-        "stop": "2026-12-25T16:45:24+01:00",
-        "title": "La Riera",
-        "subtitle": "Corre el rumor que hi ha un pederasta a Sant Climent",
-        "description": "Els Flaquer expliquen a la Mercè que es diu que hi ha un pederasta al poble. No triguen a descobrir de qui es tracta. La presència d'en Ricard a casa crea problemes entre la Maribel i en Carlos, ara. En Lluís proposa a la Marina el pla definitiu. Descobrim que, efectivament, algú està disposat a fer la guerra a en Joan per defensar l'Oriol.",
-        "genre": "TELENOVEL·LA",
+        "start": "2026-12-25T22:09:49+01:00",
+        "stop": "2026-12-25T23:52:57+01:00",
+        "title": "Teatre",
+        "subtitle": "",
+        "description": "",
+        "genre": "TEATRE",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-25T14:30:00+01:00",
-        "stop": "2026-12-25T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-25T21:00:00+01:00",
+        "stop": "2026-12-25T23:00:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
         "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-25T16:30:00+01:00",
-        "stop": "2026-12-25T17:00:00+01:00",
+        "start": "2026-12-25T23:00:00+01:00",
+        "stop": "2026-12-26T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-25T15:27:27+01:00",
-        "stop": "2026-12-25T16:19:59+01:00",
-        "title": "El Bulli, l'últim vals",
-        "subtitle": "El Bulli, l'últim vals",
-        "description": "El 30 de juliol de 2011, el Bulli -guanyador durant cinc edicions del guardó a millor restaurant del món- va tancar les seves portes per convertir-se, el 2014, en Fundació. El seu xef, Ferran Adrià, va servir un últim i espectacular sopar, acompanyat dels qui avui són els millors xefs del món i que en els darrers anys han passat a elBulli; René Redzepi (Noma), Joan Roca (El Celler de Can Roca), Andoni Luis Aduriz (Mugaritz), Grand Achat (Alinea), Massimo Bottura (Osteria Francescana) i José Andrés (Think Food Group).",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/8/2/1735049662728.jpg"
+        "start": "2026-12-25T20:56:49+01:00",
+        "stop": "2026-12-25T21:51:41+01:00",
+        "title": "Toni Bou",
+        "subtitle": " Els 40 de Toni Bou",
+        "description": "Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.3cat.cat/multimedia/jpg/6/6/1794307781366.jpg"
       },
       {
-        "start": "2026-12-25T16:19:59+01:00",
-        "stop": "2026-12-25T17:32:02+01:00",
-        "title": "Constructing Albert",
-        "subtitle": "Constructing Albert",
-        "description": "'Constructing Albert' s'ha enregistrat durant els darrers quatre anys en els quals Albert Adrià ha construït elBarri, un innovador circuit gastronòmic a Barcelona format per sis restaurants que ja acumula diverses estrelles Michelin. El documental culmina amb l'obertura el mes de gener de l'Enigma, el seu projecte personal d'alta cuina.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1519660962759.jpg"
+        "start": "2026-12-25T21:51:41+01:00",
+        "stop": "2026-12-25T22:05:02+01:00",
+        "title": "Temps de neu",
+        "subtitle": "Nadal amb esquís i barretina",
+        "description": "Celebrem la vigília de Nadal amb els esquís posats! L'Eloi Cordomí ens descobreix com el vent redistribueix la neu, mentre que l'Elisabeth Marina i l'Aymar Navarro estrenen temporada a Baqueira Beret. En Ferriol Llibre ens explica les diferències entre els esquís de competició, de pista i els all-mountain. Des dels Alps italians, la Núria Pau ens prepara per a la primera baixada, en Gerard Sol ens explica per què les botes han de dormir amb nosaltres i la Mireia Massagué ens descobreix què passa darrere les càmeres del Freeride World Tour. I acabem amb tres Pares Noel molt nostres, esquiant amb barretina!.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/4/6/1701341704864.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-25T15:18:35+01:00",
-        "stop": "2026-12-25T15:39:27+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Un Nadal animal (1a part)",
-        "description": "Són les vacances de Nadal i, per celebrar-lo, l'equip dels germans Kratt s'agafa un descans de les seves aventures, però, quan estan a punt d'obrir els regals, sona l'alarma. Resulta que els malvats, el Zach, el Gormand i la Donita, estan capturant les cries de tots els animals que coneixen per convertir-les en adorns de Nadal. La festa l'hauran de deixar per més endavant, perquè ara el que han de fer és entrar en acció per salvar els seus amics i tornar-los a casa per Nadal.",
+        "start": "2026-12-25T21:00:16+01:00",
+        "stop": "2026-12-25T21:23:03+01:00",
+        "title": "One piece",
+        "subtitle": "Vius o morts! El compte enrere del destí!",
+        "description": "Ja queda menys perquè en Ruffy es recuperi! Però a mesura que passa el temps, tots aquells que havien recuperat forces gràcies als poders de la princesa Manchérie defalleixen! Mentrestant, la Rebecca, controlada pel Doflamingo, està a punt d'atacar la Viola!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-25T15:39:27+01:00",
-        "stop": "2026-12-25T16:01:11+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Un Nadal animal (2a part)",
-        "description": "Els germans Kratt i tot l'equip han ajornat la festa de Nadal i persegueixen els malvats Gormand, Donita i Zach per rescatar els seus amics animals. Quan sembla que ho han aconseguit, els dolents fan servir les seves males arts per enganyar-los, els prenen tots els aparells i els abandonen al mig de l'oceà Àrtic. Ara només tenen un regalet que el Martin guarda a la butxaca i els animals de l'Àrtic per intentar salvar els seus amics.",
+        "start": "2026-12-25T21:23:03+01:00",
+        "stop": "2026-12-25T21:40:02+01:00",
+        "title": "One piece",
+        "subtitle": "L'atac celestial! La rabiosa pistola del rei Kong d'en Ruffy!",
+        "description": "En Ruffy aconsegueix recuperar forces per tornar a utilitzar el haki i enfrontar-se de nou a en Doflamingo, però continua molt dèbil. La Gàbia continua tancant-se sobre Dressrosa, el Barret de Palla tindrà prou força per poder derrotar a en Doflamingo?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-25T15:27:18+01:00",
-        "stop": "2026-12-25T15:54:20+01:00",
-        "title": "Plats bruts",
-        "subtitle": "Tinc família",
-        "description": "Tot l'enrenou que suposa la preparació i la realització d'un Nadal tradicional, amb el tió, l'escudella, els regals, el pessebre, etc,. ah!, i les baralles.",
-        "genre": "SITCOM (COMÈDIA DE SITUACIÓ)",
-        "image": ""
+        "start": "2026-12-25T21:09:15+01:00",
+        "stop": "2026-12-25T22:04:13+01:00",
+        "title": "Festival de Màgia de Badalona",
+        "subtitle": "Festival de màgia de Badalona 2023",
+        "description": "Gala del XXIII Memorial 'Li Chang', celebrat a Badalona els dies 25 i 26 de febrer de 2023, al Teatre Zorrilla.Aquesta edició reuneix sis magnífics mags de gran nivell, projecció i reconeixement internacional. Una gala que, un any més, ha dirigit Enric Magoo.La 23ena edició del Festival Internacional de Màgia de Badalona - Memorial Li-Chang- compta amb el bo i millor del món de l'il·lusionisme i amb una programació variada, cosmopolita i de qualitat. A mans de reconeguts mags i magues, tant locals i nacionals com internacionals, vinguts de països d'arreu d'Europa i del món, destaca l'ampli ventall de disciplines de màgia que s'hi podran veure: des d'espectacles de màgia de prop amb sorprenents trucs i efectes, fins a shows i cabarets nocturns, plens de ritme i humor, passant per originals manipulacions, amb tot tipus d'elements o, fins i tot, un espectacular de ballet aeri.L'espectacle inclou les actuacions de: Dario Adiletta (Itàlia) i la seva 'Màgia de l'aigua'. Des d'Alemanya, 'Les mans màgiques' d'Alana ens captiven amb elegància i molt bon humor. Álvaro Cortés, el jove mag Badaloní amb més projecció internacional, guanyador del Premi Jove Li-Chang i Premi Nacional de Màgia, presenta el seu gran xou de màgia teatral. La poesia aèria, visual i emocionant de Frères Chaix -els dos germans Gaëtan i Godefroy-, ens visiten des de la veïna França amb un espectacle aerodinàmic. Des de Corea, Hyunjoon Kim, un dels mags i més bon manipulador del món, ens torna a visitar al festival amb la seva il·lusió irrefrenable. I, de tornada a casa, després de voltar pels festivals internacionals més prestigiosos del món, el Mag Marín ens presenta un espectacle de colors, juganer i divertit.",
+        "genre": "CIRC",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/6/1797836512867.jpg"
       },
       {
-        "start": "2026-12-25T15:54:20+01:00",
-        "stop": "2026-12-25T16:22:42+01:00",
-        "title": "Plats bruts",
-        "subtitle": "Tinc un dia normal",
-        "description": "El Lopes i el David es troben que les famílies respectives tenen plans per celebrar el Nadal que no els inclouen a ells. Decideixen que passaran de les festes i que faran que el Nadal sigui un dia normal. Per la seva part, el Ramon i la Mercedes juguen al mateix número de loteria. L'Emma té una feina de missatgeria per repartir regals de Nadal, però, com que es posa malalta, demana a la Carbonell que la substitueixi.Actors convidats: Pau Miró i Glòria Casas",
-        "genre": "SITCOM (COMÈDIA DE SITUACIÓ)",
-        "image": ""
+        "start": "2026-12-25T22:04:13+01:00",
+        "stop": "2026-12-25T23:33:38+01:00",
+        "title": "Eugenio",
+        "subtitle": "Eugenio",
+        "description": "'EUGENIO' (2018), una producció de REC Videoproduccions, en coproducció amb TVE i Televisió de Catalunya, amb la col·laboració del Departament de Cultura de la Generalitat de Catalunya.Milions de persones de diverses generacions van riure amb els seus acudits. Tenia classe, un estil únic i una gran popularitat. No obstant, la mort prematura de la seva dona Conchita, peça clau en el seu èxit professional, va ser el punt d'inflexió que va marcar la seva vida. Es va apoderar d'ell una tristesa que el va portar a una espiral autodestructiva de la qual no va saber escapar. Dues dècades després de la seva mort, per primer cop, la seva família i els amics expliquen com va ser la vida d'Eugenio.Direcció: Xavier Baig i Jordi RoviraGuió: Òscar Moreno i Jordi RoviraRealització, fotografia i muntatge: Xavier BaigProductor: Xavier Baig i Òscar MorenoProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Elisa PlazaLingüista: Dolors SenserrichGrafisme: Xavier Dávila",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1579190261433.jpg"
       }
     ],
     "oca1": [],
