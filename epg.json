@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T00:30:18.104899+00:00",
+  "updated": "2026-12-25T06:58:24.490091+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,17 +43,17 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-25T01:27:47+01:00",
-        "stop": "2026-12-25T02:19:12+01:00",
-        "title": "La Renaixença",
-        "subtitle": "Millors moments - setmana 5",
-        "description": "Esprai manual, estisores, ulleres de sol i corretja de gos. Podria tractar-se del kit d'un sadomasoquista, però no, són els objectes d'aquesta setmana. Com podeu veure, amb una mica de gràcia es pot fer humor de qualsevol cosa. Els il·lustres catalans que passen pel nostre escó són l'actriu Rosa Boladeras, el campanòleg Xavier Pallàs, en Titot, el cantant de Brams i la Roser Gol, llevadora i doctora en ciències de la salut. De veritat, fa lleig que ho diguem nosaltres, però ens han quedat uns programes fantàstics.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-25T07:00:00+01:00",
+        "stop": "2026-12-25T10:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-25T02:19:12+01:00",
-        "stop": "2026-12-25T04:00:00+01:00",
+        "start": "2026-12-25T10:00:00+01:00",
+        "stop": "2026-12-25T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -63,8 +63,8 @@
     ],
     "324": [
       {
-        "start": "2026-12-25T01:00:00+01:00",
-        "stop": "2026-12-25T06:00:00+01:00",
+        "start": "2026-12-25T07:00:00+01:00",
+        "stop": "2026-12-25T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-25T06:00:00+01:00",
-        "stop": "2026-12-25T07:00:00+01:00",
+        "start": "2026-12-25T10:00:00+01:00",
+        "stop": "2026-12-25T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-25T01:05:54+01:00",
-        "stop": "2026-12-25T02:00:30+01:00",
-        "title": "Canviant les regles del joc",
-        "subtitle": "Canviant les regles del joc",
-        "description": "La història del bàsquet femení a Vic: quan el bàsquet va canviar les seves vides i elles van canviar les regles del joc.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/5/1790518053050.jpg"
+        "start": "2026-12-25T06:01:04+01:00",
+        "stop": "2026-12-25T09:01:28+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
+        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
       },
       {
-        "start": "2026-12-25T02:00:30+01:00",
-        "stop": "2026-12-25T04:07:41+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Roma-Kids&Us Manresa / Eurocup / J11",
-        "description": "Els partits del Bàsquet Manresa a Europa.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
+        "start": "2026-12-25T09:01:28+01:00",
+        "stop": "2026-12-25T09:56:16+01:00",
+        "title": "Toni Bou",
+        "subtitle": " Els 40 de Toni Bou",
+        "description": "Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.3cat.cat/multimedia/jpg/6/6/1794307781366.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-25T01:28:13+01:00",
-        "stop": "2026-12-25T01:47:28+01:00",
-        "title": "Viatges Pokémon",
-        "subtitle": "Formant un equip de dos!",
-        "description": "La Sèrie Mundial de Coronació avança a tota marxa! Després d'entrenar-se amb el seu amic Lem, l'Ash està preparat per combatre acompanyat del Dracovish i el Sirfetch'd. S'enfrontaran a la Dracena, un dels Quatre Suprems de Kalos. Té un aspecte dolç, però es pren el combat molt seriosament! A mesura que l'enfrontament avança, la Dracena queda cada cop més impressionada amb l'Ash i els seus Pokémon. Tots dos bàndols mostren moviments molt intensos. Quan la Dracena fa megaevolucionar el seu Altaria, les coses no pinten bé per a l'Ash, però, com de costum, el nostre heroi s'empesca una estratègia que el porta a la victòria i el fa pujar la seva classificació de la Classe Superior fins al novè lloc!",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-25T07:41:43+01:00",
+        "stop": "2026-12-25T08:09:16+01:00",
+        "title": "Jasmine & Jambo (especials)",
+        "subtitle": "Nadal és una cançó",
+        "description": "És Nadal a Soundland i la Jasmine espera el Jambo per fer la inauguració dels llums, però ell està fent l'escudella i no apareix. La Jasmine no s'ho pren gens bé, però se li passa de seguida quan van a l'arbre dels desitjos a penjar cartes. En aquestes cartes tothom demana regals per als altres amb la idea que, quan tothom dormi, l'esperit de Nadal convertirà les cartes en regals i se'ls trobaran al matí. Però abans d'anar a dormir sempre fan un concert. Com cada any, la Jasmine i alguns amics van al teatre del bosc per fer un concert clàssic. Però el Jambo no apareix. Ha anat a la taverna sense dir res amb uns quants amics per fer un concert folk. La Jasmine no pot suportar que, per segon cop, el Jambo no faci el mateix de cada any i es presenta a la taverna feta una fera. El Jambo també s'enfada i tots dos corren a l'arbre dels desitjos per esborrar els regals que han demanat per a l'altre. Però quan hi arriben, les cartes han desaparegut. Qui ha estat? La Jasmine i el Jambo sospiten l'un de l'altre i comencen una investigació per separat. Però no arriben a cap conclusió. I llavors s'adonen que enfadar-se no els porta res de bo i que el més important del Nadal no és com el celebrin, sinó que el celebrin plegats, i s'adormen tots junts. I així és. Durant la nit, l'esperit de Nadal els sobrevola i omple l'arbre dels desitjos de regals. I tot torna a ser com sempre: un Nadal compartit i musical. ",
+        "genre": "TELESÈRIE",
         "image": ""
       },
       {
-        "start": "2026-12-25T01:47:28+01:00",
-        "stop": "2026-12-25T02:07:26+01:00",
-        "title": "Viatges Pokémon",
-        "subtitle": "La primera retrobada!",
-        "description": "La Chloe se'n va a Ciutat Calaigua per trobar-se amb l'Ash i el Goh i veure com un Sylveon competeix en un concurs Pokémon. Un cop allà coneix l'Ariana, l'ídol de concursos, que l'anima a presentar-s'hi. Després coneix la Serena, l'entrenadora del Sylveon i antiga companya de viatges de l'Ash, i totes dues se'n van a l'auditori Pokémon. Mentrestant, l'Ash i el Goh van amb retard perquè el líder de gimnàs Pluvi insisteix a fer un combat contra l'Ash. La Chloe, la Serena i l'Ariana fan unes actuacions impressionants amb els seus Pokémon, i quan la Serena s'acomiada de la Chloe, finalment arriben l'Ash i el Goh. Tot i que la trobada és breu, l'Ash i la Serena prometen que continuaran animant-se l'un a l'altre per perseguir els seus objectius.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-25T08:09:16+01:00",
+        "stop": "2026-12-25T08:21:13+01:00",
+        "title": "Titó",
+        "subtitle": "Excursió amb la sopa de galets",
+        "description": "És Nadal! I aquestes festes segurament fareu algun dinar amb la família i potser menjareu sopa de galets. Voleu saber d'on surten els galets? A l'excursió d'avui ho descobrirem!",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-25T01:19:39+01:00",
-        "stop": "2026-12-25T02:08:34+01:00",
-        "title": "Montserrat Mil·lenari",
-        "subtitle": "Ora. El naixement del santuari",
-        "description": "Sinopsi global",
-        "genre": "ALTRES",
+        "start": "2026-12-25T07:14:47+01:00",
+        "stop": "2026-12-25T08:06:02+01:00",
+        "title": "El Foraster",
+        "subtitle": "Sant Llorenç de Morunys",
+        "description": "Sant Llorenç de MorunysComença la tercera temporada d''El Foraster' amb la visita a Sant Llorenç de Morunys (970 habitants), el poble més petit del Solsonès, però també el més poblat, un poble conegut com la capital de la Vall de Lord. En terra de bolets, el Foraster sortirà, evidentment, a buscar-ne i en trobarà de tota mena, fins i tot un de gegant. A Sant Llorenç, el Foraster coneixerà el primer avi centenari del programa pocs dies abans que compleixi els cent anys i descobrirà la versió catalana d'en 'Jack l'esbudellador', un home que està fabricant una bomba, una bomba de veritat. I amb la intenció de fer-la servir. A més, els nens del poble el duran fins a un lloc màgic, el seu racó preferit del pantà de la Llosa del Cavall, i visitarà el Santuari de la Mare de Déu de Lord, on viurà un moment místic al costat d'una àvia de Barcelona que hi ve a fer una ofrena molt especial. ",
+        "genre": "VARIETATS",
         "image": ""
       },
       {
-        "start": "2026-12-25T02:08:34+01:00",
-        "stop": "2026-12-25T02:56:03+01:00",
-        "title": "Montserrat Mil·lenari",
-        "subtitle": "Lege. El creixement de la comunitat",
-        "description": "El segon capítol ens situa al segle XV, en un context feudal en què Montserrat s'ha expandit de manera notable, convertint-se en un monestir amb gran poder i influència, fins a aconseguir la seva independència com a abadia. Es tracta d'una etapa en què també es consolida el vessant cultural de Montserrat, amb la creació de l'Escolania i del seu propi segell editorial, iniciatives que perduren fins als nostres dies. A les portes del descobriment del Nou Món, destaca la figura de l'abat Cisneros. Cisneros, un personatge de vital importància, és considerat el segon gran pare fundador del monestir i va marcar l'inici d'una nova època per a l'abadia, gràcies a les seves aportacions pioneres i a la reforma íntegra de la comunitat.",
-        "genre": "ALTRES",
+        "start": "2026-12-25T08:06:02+01:00",
+        "stop": "2026-12-25T09:02:12+01:00",
+        "title": "Katalonski",
+        "subtitle": "Un katalonski a la família",
+        "description": "Al darrer capítol veurem katalonskis que venen a Catalunya per conviure uns dies en famílies i entorns catalans. Es va fer una crida i desenes de persones hi van respondre per acollir.Adrián Maximiliano Liwaj és un argentí d'origen polonès que va aprendre català per poder entendre el programa 'Polònia' de TV3. El va conèixer el Halldor en la primera temporada a Buenos Aires. Mai no ha sortit del seu país ni ha agafat un avió; per tant, és la primera vegada que vindrà a Catalunya. Conviu amb la família Saumell Serra de Rodonyà. Visitarà la comarca, veurà com funciona una vinya, ajudarà el fill petit, en Jordà, que treballa de projeccionista al cinema de Valls, i la filla gran, la Janina, el porta a l'assaig de la Colla Vella, on forma part d'un castell. Al final s'acomiada dels seus amfitrions amb un típic 'asado' argentí.Svetlana Rúdnik és una noia de Moscou que van conèixer cantant i ballant en un local on fan flamenc . Ara vindrà a Sant Andreu de Llavaneres per conviure amb en Santiago, escriptor, i l'Ariadna, metgessa, i vuit gossos huskies. Passegen, mengen i li ensenyen a fer meditació zazen. I aprèn també el que és el silenci català.A Chloe Phillips la va trobar el Halldor per casualitat la temporada anterior a la universitat de Georgetown, a Washington. Estava enamorada de Catalunya per un intercanvi que havia fet mentre feia batxillerat. Arran de sortir a 'Katalonski' i de l'èxit que va tenir a les xarxes, va decidir venir a viure a Barcelona i provar sort amb la música. Ara ha actuat a les festes de la Mercè i ensenyarà on viu i com és la seva vida. Ella i el Halldor acabaran cantant a la plaça del Sol la cançó 'Boig per tu', amb què el va encisar la primera vegada.",
+        "genre": "Docu-Entreteniment",
         "image": ""
       }
     ],
