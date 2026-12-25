@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T20:07:56.768819+00:00",
+  "updated": "2026-12-25T23:57:39.426184+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-25T21:00:00+01:00",
-        "stop": "2026-12-25T22:09:49+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
-      },
-      {
-        "start": "2026-12-25T22:09:49+01:00",
-        "stop": "2026-12-25T23:52:57+01:00",
+        "start": "2026-12-25T23:49:56+01:00",
+        "stop": "2026-12-26T01:27:12+01:00",
         "title": "Teatre",
-        "subtitle": "",
-        "description": "",
+        "subtitle": "Escape Room",
+        "description": "Dues parelles d'amics de tota la vida, queden per fer un escape room (el joc de moda del moment) al barri d'Hostafrancs on recentment s'ha trobat, en un contenidor, el cadàver d'un home esquarterat... Els quatre amics es pensen que els espera un joc divertit per passar l'estona, posar a prova la seva intel·ligència i riure una miqueta. Però tan bon punt la porta de l'habitació es tanca hermèticament al seu darrere i comença el compte enrere, comencen a passar coses estranyes. Sortir d'aquell escape room no serà gens fàcil, i el joc es convertirà en un infern que posarà a prova la seva amistat fins a límits insospitats. Encara que no ho sembli això és una comèdia... una comèdia de por! Direcció: JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWEGIntèrprets: JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA, SL ",
         "genre": "TEATRE",
         "image": ""
+      },
+      {
+        "start": "2026-12-26T01:27:12+01:00",
+        "stop": "2026-12-26T02:18:55+01:00",
+        "title": "La Renaixença",
+        "subtitle": "Millors moments - setmana 6",
+        "description": "Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-25T21:00:00+01:00",
-        "stop": "2026-12-25T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-26T00:30:00+01:00",
+        "stop": "2026-12-26T01:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-25T23:00:00+01:00",
-        "stop": "2026-12-26T00:30:00+01:00",
+        "start": "2026-12-26T01:00:00+01:00",
+        "stop": "2026-12-26T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-25T20:56:49+01:00",
-        "stop": "2026-12-25T21:51:41+01:00",
-        "title": "Toni Bou",
-        "subtitle": " Els 40 de Toni Bou",
-        "description": "Toni Bou és l'esportista que acumula més títols mundials al seu palmarès. El pilot de Piera va iniciar el seu domini del trial l'any 2007 i, des d'aleshores ja fa 20 anys que no coneix la derrota. El documental 'Els 40 de Toni Bou' repassa la vida del personatge a través del testimoni dels que l'han acompanyat en aquest exitós camí: companys d'equip, família, i grans referents de l'esport mundial com Pep Guardiola, Marc Gasol, Alèxia Putellas o Rafa Nadal. Especialment interessant és la conversa íntima que manté amb Marc Márquez, on el pilot de Cervera ens ajudarà a desvelar si el Toni ja en té prou amb 40 títols, o seguirà pilotant tot i que ja ha fet els 40 anys.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/6/6/1794307781366.jpg"
+        "start": "2026-12-26T00:30:19+01:00",
+        "stop": "2026-12-26T01:50:48+01:00",
+        "title": "Billar a 3 bandes",
+        "subtitle": "Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final",
+        "description": "28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"
       },
       {
-        "start": "2026-12-25T21:51:41+01:00",
-        "stop": "2026-12-25T22:05:02+01:00",
-        "title": "Temps de neu",
-        "subtitle": "Nadal amb esquís i barretina",
-        "description": "Celebrem la vigília de Nadal amb els esquís posats! L'Eloi Cordomí ens descobreix com el vent redistribueix la neu, mentre que l'Elisabeth Marina i l'Aymar Navarro estrenen temporada a Baqueira Beret. En Ferriol Llibre ens explica les diferències entre els esquís de competició, de pista i els all-mountain. Des dels Alps italians, la Núria Pau ens prepara per a la primera baixada, en Gerard Sol ens explica per què les botes han de dormir amb nosaltres i la Mireia Massagué ens descobreix què passa darrere les càmeres del Freeride World Tour. I acabem amb tres Pares Noel molt nostres, esquiant amb barretina!.",
+        "start": "2026-12-26T01:50:48+01:00",
+        "stop": "2026-12-26T02:44:50+01:00",
+        "title": "Onze",
+        "subtitle": "Un Onze de Cine",
+        "description": "Recull de les millors 'patotxades' de l'Onze per felicitar les festes.",
         "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/4/6/1701341704864.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-25T21:00:16+01:00",
-        "stop": "2026-12-25T21:23:03+01:00",
-        "title": "One piece",
-        "subtitle": "Vius o morts! El compte enrere del destí!",
-        "description": "Ja queda menys perquè en Ruffy es recuperi! Però a mesura que passa el temps, tots aquells que havien recuperat forces gràcies als poders de la princesa Manchérie defalleixen! Mentrestant, la Rebecca, controlada pel Doflamingo, està a punt d'atacar la Viola!",
+        "start": "2026-12-26T00:47:15+01:00",
+        "stop": "2026-12-26T01:08:46+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Cuques o mones?",
+        "description": "Avui en Martin, que sap que en un tros de selva de la mida d'un camp de futbol hi pot haver més de 70.000 espècies d'insectes diferents, està decidit a sortir a buscar cuques. El que passa és que en Chris té un altre pla: endur-se el seu germà miniaturitzat a la motxilla i anar a seguir mones aranya per dalt dels arbres. Qui se sortirà amb la seva?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-25T21:23:03+01:00",
-        "stop": "2026-12-25T21:40:02+01:00",
-        "title": "One piece",
-        "subtitle": "L'atac celestial! La rabiosa pistola del rei Kong d'en Ruffy!",
-        "description": "En Ruffy aconsegueix recuperar forces per tornar a utilitzar el haki i enfrontar-se de nou a en Doflamingo, però continua molt dèbil. La Gàbia continua tancant-se sobre Dressrosa, el Barret de Palla tindrà prou força per poder derrotar a en Doflamingo?",
+        "start": "2026-12-26T01:08:46+01:00",
+        "stop": "2026-12-26T01:28:41+01:00",
+        "title": "Viatges Pokémon",
+        "subtitle": "Per tots vosaltres les estrelles del mal!",
+        "description": "El Team Rocket ha tramat un pla molt entretingut: es tracta d'emetre un programa de ràdio a internet per trobar gent que s'afegeixi a l'equip, però com que veuen que el programa no té ni un sol oient, la Jessie, el James i el Meowth el reformulen i comencen a tenir molt d'èxit a base de jocs, sortejos i preguntes per als oients. El Ren i el professor Cirerer, que desconeixen la identitat dels carismàtics presentadors, es fan seguidors del programa. L'objectiu original de trobar més membres pel Team Rocket potser s'ha perdut, però ara, el programa és tot un èxit!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-25T21:09:15+01:00",
-        "stop": "2026-12-25T22:04:13+01:00",
-        "title": "Festival de Màgia de Badalona",
-        "subtitle": "Festival de màgia de Badalona 2023",
-        "description": "Gala del XXIII Memorial 'Li Chang', celebrat a Badalona els dies 25 i 26 de febrer de 2023, al Teatre Zorrilla.Aquesta edició reuneix sis magnífics mags de gran nivell, projecció i reconeixement internacional. Una gala que, un any més, ha dirigit Enric Magoo.La 23ena edició del Festival Internacional de Màgia de Badalona - Memorial Li-Chang- compta amb el bo i millor del món de l'il·lusionisme i amb una programació variada, cosmopolita i de qualitat. A mans de reconeguts mags i magues, tant locals i nacionals com internacionals, vinguts de països d'arreu d'Europa i del món, destaca l'ampli ventall de disciplines de màgia que s'hi podran veure: des d'espectacles de màgia de prop amb sorprenents trucs i efectes, fins a shows i cabarets nocturns, plens de ritme i humor, passant per originals manipulacions, amb tot tipus d'elements o, fins i tot, un espectacular de ballet aeri.L'espectacle inclou les actuacions de: Dario Adiletta (Itàlia) i la seva 'Màgia de l'aigua'. Des d'Alemanya, 'Les mans màgiques' d'Alana ens captiven amb elegància i molt bon humor. Álvaro Cortés, el jove mag Badaloní amb més projecció internacional, guanyador del Premi Jove Li-Chang i Premi Nacional de Màgia, presenta el seu gran xou de màgia teatral. La poesia aèria, visual i emocionant de Frères Chaix -els dos germans Gaëtan i Godefroy-, ens visiten des de la veïna França amb un espectacle aerodinàmic. Des de Corea, Hyunjoon Kim, un dels mags i més bon manipulador del món, ens torna a visitar al festival amb la seva il·lusió irrefrenable. I, de tornada a casa, després de voltar pels festivals internacionals més prestigiosos del món, el Mag Marín ens presenta un espectacle de colors, juganer i divertit.",
-        "genre": "CIRC",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/6/1797836512867.jpg"
+        "start": "2026-12-26T00:04:07+01:00",
+        "stop": "2026-12-26T01:16:12+01:00",
+        "title": "Còmics",
+        "subtitle": "Eugenio",
+        "description": "Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal",
+        "genre": "GAGS. HUMOR",
+        "image": ""
       },
       {
-        "start": "2026-12-25T22:04:13+01:00",
-        "stop": "2026-12-25T23:33:38+01:00",
-        "title": "Eugenio",
-        "subtitle": "Eugenio",
-        "description": "'EUGENIO' (2018), una producció de REC Videoproduccions, en coproducció amb TVE i Televisió de Catalunya, amb la col·laboració del Departament de Cultura de la Generalitat de Catalunya.Milions de persones de diverses generacions van riure amb els seus acudits. Tenia classe, un estil únic i una gran popularitat. No obstant, la mort prematura de la seva dona Conchita, peça clau en el seu èxit professional, va ser el punt d'inflexió que va marcar la seva vida. Es va apoderar d'ell una tristesa que el va portar a una espiral autodestructiva de la qual no va saber escapar. Dues dècades després de la seva mort, per primer cop, la seva família i els amics expliquen com va ser la vida d'Eugenio.Direcció: Xavier Baig i Jordi RoviraGuió: Òscar Moreno i Jordi RoviraRealització, fotografia i muntatge: Xavier BaigProductor: Xavier Baig i Òscar MorenoProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Elisa PlazaLingüista: Dolors SenserrichGrafisme: Xavier Dávila",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1579190261433.jpg"
+        "start": "2026-12-26T01:16:12+01:00",
+        "stop": "2026-12-26T02:56:02+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "L'espia anglès",
+        "description": "L'ESPIA ANGLÈS 'The Courier'Direcció: Dominic CookeGuió: Tom O'ConnorProducció: 42, SunnyMarch, FilmNation EntertainmentAny: 2020Durada: 111País: Regne UnitMúsica: Abel KorzeniowskiFotografia: Sean BobbittIntèrprets: Benedict Cumberbatch, Merab Ninidze, Rachel Brosnahan, Jessie Buckley, Angus Wright, Kirill Pirogov, Elina Alminas, Joseph Balderrama, Russell Balogh, Deano Mitchison, Laurel Lefkow, Arthur Wilde, Andrey Kurganov, Željko Ivanek, Anton Lesser, Maria Mironova, Vladimir Chuprikov, Fred Haig, James Schofield Cox, Miles RichardsonDurant la Guerra Freda entre els Estats Units i Rússia, l'enginyer Greville Wynne s'infiltra com a espia en el MI6, servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic, Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos i així evitar una catàstrofe.",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/3/1795168751934.jpg"
       }
     ],
     "oca1": [],
