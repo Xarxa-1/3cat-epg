@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26T04:57:35.290110+00:00",
+  "updated": "2026-12-26T11:29:07.396642+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-26T05:55:23+01:00",
-        "stop": "2026-12-26T05:58:06+01:00",
-        "title": "Videoclips catalans",
-        "subtitle": "Vienna & Roserona - El bany",
-        "description": "",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-26T12:14:28+01:00",
+        "stop": "2026-12-26T13:48:53+01:00",
+        "title": "Emociona't amb la SCCC",
+        "subtitle": "",
+        "description": "La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.",
+        "genre": "POP-ROCK",
+        "image": "https://deliverty.ccma.cat/deliverty/ccrtvi/resources/jpg/4/5/1735055572854.jpg"
       },
       {
-        "start": "2026-12-26T05:58:06+01:00",
-        "stop": "2026-12-26T06:00:00+01:00",
-        "title": "Videoclips catalans",
-        "subtitle": "Xavi Sarrià - La nit ferida",
-        "description": "",
-        "genre": "ALTRES",
+        "start": "2026-12-26T13:49:48+01:00",
+        "stop": "2026-12-26T14:17:21+01:00",
+        "title": "Viure als Pirineus",
+        "subtitle": "Uns pastors dels Pirineus (Primavera - Estiu)",
+        "description": "Cédric Lacraberie i Yann Brianti tenen tots dos quaranta anys i són pastors. Aquests dos amics de la infantesa han decidit compartir la seva vida i la seva passió al cor de les muntanyes dels Pirineus, a 1.000 metres d'alçada, on fan de pagesos i s'ocupen d'un ramat d'unes 200 ovelles.Amb el desig de compartir les seves experiències, en Cédric i en Yann van crear, fa 10 anys, 'Vie d'estive', una masia que domina la vall de Campan, davant mateix del Pic del Migdia de Bigorre. Es tracta d'una masia oberta al turisme rural que proposa als visitants la possibilitat de compartir el dia a dia de la vida de pastor. En qualsevol estació de l'any, tothom pot participar en les feines del camp.Originaris d'aquesta mateixa regió, aquests dos enamorats de la naturalesa i de la seva terra han pres la decisió de seguir les tècniques més tradicionals dels pastors, compartint el seu estil de vida i mirant de trencar la imatge rústega i solitària que habitualment comporta aquesta mena de vida. A la masia, els visitants poden participar en les activitats de la transhumància a l'alta muntanya (2.300 metres), en les cures que cal fer a les bèsties i en la sega de l'herba, però també hi poden descobrir tot un seguit de productes tradicionals i uns paisatges impressionants, que canvien d'estació en estació.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-26T01:00:00+01:00",
-        "stop": "2026-12-26T06:00:00+01:00",
+        "start": "2026-12-26T12:00:00+01:00",
+        "stop": "2026-12-26T14:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,73 +72,73 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-26T06:00:00+01:00",
-        "stop": "2026-12-26T07:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-26T14:30:00+01:00",
+        "stop": "2026-12-26T16:30:00+01:00",
+        "title": "Telenotícies migdia",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-26T06:13:08+01:00",
-        "stop": "2026-12-26T07:19:37+01:00",
-        "title": "I l'Àliga vola: Sergi Mingote, K2",
-        "subtitle": "L'Àliga vola",
-        "description": "'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/2/1787664698524.jpg"
+        "start": "2026-12-26T11:40:09+01:00",
+        "stop": "2026-12-26T12:41:56+01:00",
+        "title": "E3",
+        "subtitle": "El petit peó",
+        "description": "BCN Sports Film 2026 Premi a la millor producció catalana. Arturo Pomar, un nen mallorquí prodigi dels escacs, es converteix en una figura popular de la postguerra espanyola, instrumentalitzat pel règim franquista amb finalitats propagandístiques. El documental ressegueix la trajectòria d'un jugador excepcional que no va abandonar mai la seva passió pels escacs.",
+        "genre": "REPORTATGES",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1797934975775.jpg"
       },
       {
-        "start": "2026-12-26T07:19:37+01:00",
-        "stop": "2026-12-26T08:52:11+01:00",
-        "title": "El Fitxatge",
-        "subtitle": "El fitxatge",
-        "description": "Agost del 1973, Johan Cruyff -el millor futbolista del món- arriba a l'aeroport de Barcelona on una multitud d'aficionats el rep com un ídol. El Barça fa 14 anys que no guanya la Lliga. Darrera 'del fitxatge més car de la dècada' hi ha una història d'intriga política, investigacions internacionals, xantatges i un dur enfrontament entre clubs a porta tancada als afores d'Amsterdam.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1721633615501.jpg"
+        "start": "2026-12-26T12:41:56+01:00",
+        "stop": "2026-12-26T13:45:51+01:00",
+        "title": "E3",
+        "subtitle": "The Flying Viking",
+        "description": "BCN Sports Film 2026 Premi a la millor pel·lícula d'esports d'aventura – Álvaro Bultó. Tres amics comparteixen el somni de volar com els ocells mitjançant vestits amb ales, una de les modalitats més arriscades dels esports extrems. El documental explora els límits de la passió, el valor de l'amistat i el preu que es pot arribar a pagar per perseguir els propis somnis.",
+        "genre": "REPORTATGES",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1797934975775.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-26T05:55:32+01:00",
-        "stop": "2026-12-26T05:57:59+01:00",
-        "title": "Looloo Kids (cançons)",
-        "subtitle": "N'eren deu en un llit (amb en Jaume)",
-        "description": "N'eren deu en un llit, i el més petit li diu al del costat que rodoli per deixar-li lloc, però el del final cau del llit, i així van caient tots fins que només queda el més petit.",
+        "start": "2026-12-26T12:27:05+01:00",
+        "stop": "2026-12-26T12:33:35+01:00",
+        "title": "En Grizzy i els Lèmmings",
+        "subtitle": "Lèmmings de construcció",
+        "description": "Per poder fer una becaina tranquil, en Grizzy tanca l'armari on el guardabosc desa el menjar per evitar que els lèmmings n'agafin, i, per evitar que forcin el cadenat que hi posa, llença totes les eines de la cabana barranc avall. Però els lèmmings troben un capsa de miniblocs de construcció amb què poden fer moltes coses: un martell per trencar el cadenat, per exemple... o qualsevol altra cosa que se'ls acudeixi. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-26T05:57:59+01:00",
-        "stop": "2026-12-26T06:00:00+01:00",
-        "title": "Looloo Kids (cançons)",
-        "subtitle": "Xocolata",
-        "description": "Ara els nens canten la cançó de la xocolata. ",
+        "start": "2026-12-26T12:33:35+01:00",
+        "stop": "2026-12-26T12:40:05+01:00",
+        "title": "En Grizzy i els Lèmmings",
+        "subtitle": "La constel·lació de Lèmmings",
+        "description": "Els Lèmmings munten una discoteca dins un iglú que han construït a prop de la cabana i hi posen la música a tot drap. El soroll no deixa dormir a en Grizzy, que els confisca la bola de discoteca i llança els Lèmmings ben lluny d'allà. Els rosegadors aterren a una cova de gel on descobreixen una consola que il·lumina les estrelles del cel i controla les aurores boreals: tot el cel comença a fer pampallugues. Llavors els Lèmmings transformen la banquisa en una discoteca a l'aire lliure.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-26T05:54:46+01:00",
-        "stop": "2026-12-26T05:57:33+01:00",
-        "title": "Videoclips",
-        "subtitle": "",
-        "description": "",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-26T12:19:06+01:00",
+        "stop": "2026-12-26T12:42:39+01:00",
+        "title": "Res és impossible",
+        "subtitle": "Amsterdam",
+        "description": "Avui, Antonio Díaz viatja a Amsterdam, la capital dels Països Baixos, una ciutat amb 1.300 ponts i 60 canals en què la bici és referència per entendre un estil de vida. Els parcs, Van Gogh, l'aigua dels canals, les bicis i la seva gent seran la inspiració per tornar a arrencar somriures nerviosos, crits de sorpresa i mirades de fascinació.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1698243782310.jpg"
       },
       {
-        "start": "2026-12-26T05:57:33+01:00",
-        "stop": "2026-12-26T06:00:00+01:00",
-        "title": "Videoclips",
-        "subtitle": "",
-        "description": "",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-26T12:42:39+01:00",
+        "stop": "2026-12-26T13:06:47+01:00",
+        "title": "Res és impossible",
+        "subtitle": "Eivissa",
+        "description": "Aquesta setmana, Antonio Díaz fa una pausa per prendre's unes vacances merescudes. Tindrem temps per gaudir de la companyia de Joaquín, el fantàstic jugador del Betis, i d'Eivissa, dues opcions en què els riures, la desconnexió i la festa estan garantits. Això sí, no hi patiu, que la màgia és farà present a cada pas.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1698243782310.jpg"
       }
     ],
     "oca1": [],
