@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26T11:29:07.396642+00:00",
+  "updated": "2026-12-26T16:56:42.347309+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-26T12:14:28+01:00",
-        "stop": "2026-12-26T13:48:53+01:00",
-        "title": "Emociona't amb la SCCC",
-        "subtitle": "",
-        "description": "La Simfònica de Cobla i Corda de Catalunya presenta el seu nou projecte –Emociona't amb la SCCC- i ens proposa un nou viatge emocional per les melodies nadalenques més emblemàtiques de tots els temps: 'The Spirit of Christmas'.Un concert amb artistes convidats –Beth, Elena Gadel, La Pau, Miki Núñez, Joan Garrido i Mariona Escoda- que ens oferiran una tria de temes nadalencs del repertori català i universal per a tots els públics, amb la participació de la Polifònica de Puigreig i la direcció de Francesc Cassú.Enregistrat el dia 25 de novembre de 2023 a l'Auditori de Girona.",
-        "genre": "POP-ROCK",
-        "image": "https://deliverty.ccma.cat/deliverty/ccrtvi/resources/jpg/4/5/1735055572854.jpg"
+        "start": "2026-12-26T17:11:46+01:00",
+        "stop": "2026-12-26T18:37:19+01:00",
+        "title": "Teatre",
+        "subtitle": "Per fi sol",
+        "description": "Producció: Histrion 2020, SLUDirecció: José Corbacho i Carles SansGuió: Carles SansActor: Carles SansAra que Tricicle es pren un descans indefinit, Carles Sans, després de 40 anys en silenci aprofita a PER FI SOL! per parlar de divertides anècdotes professionals i personals viscudes durant tot aquest temps. Confessions tant sorprenents com que abans de convèncer als seus socis de formar una companyia es va interessar abans en les seves xicotes, o com va aconseguir superar la seva última colonoscòpia mentre la doctora li parlava de Tricicle. Ens explica també la primera vegada que els seus pares el van veure actuar amb en Joan i el Paco a un cafè teatre de Barcelona, o quan els van llepar l'orella quan estaven actuant a el Japó i també el memorable ridícul que van fer a un Jumbo quan tenia pànic a volar. Aquest és l'espectacle que tots els seguidors de Tricicle voldran veure perquè s'explica els secrets d'una companyia molt estimada que ha fet record de públic allà on ha anat. PER FI SOL! Apareix en el moment més oportú com si fos un 'making off' de la vida de Tricicle.És un espectacle basat en fets reals que farà riure a aquells que vulguin saber més de Tricicle, una companyia, que segons s'ha dit, forma part de la memòria emocional del nostre país. A PER FI SOL! no és únicament el què es diu, sinó com s'explica, ja que es combina la paraula i el gest de Carles Sans, que dibuixa una galeria de personatges creant una entranyable empatia entre actor i espectadors. La seva expressivitat gestual i històries fan gaudir al públic perquè descobreixen vivències molt divertides que encara ningú coneix.",
+        "genre": "TEATRE",
+        "image": ""
       },
       {
-        "start": "2026-12-26T13:49:48+01:00",
-        "stop": "2026-12-26T14:17:21+01:00",
-        "title": "Viure als Pirineus",
-        "subtitle": "Uns pastors dels Pirineus (Primavera - Estiu)",
-        "description": "Cédric Lacraberie i Yann Brianti tenen tots dos quaranta anys i són pastors. Aquests dos amics de la infantesa han decidit compartir la seva vida i la seva passió al cor de les muntanyes dels Pirineus, a 1.000 metres d'alçada, on fan de pagesos i s'ocupen d'un ramat d'unes 200 ovelles.Amb el desig de compartir les seves experiències, en Cédric i en Yann van crear, fa 10 anys, 'Vie d'estive', una masia que domina la vall de Campan, davant mateix del Pic del Migdia de Bigorre. Es tracta d'una masia oberta al turisme rural que proposa als visitants la possibilitat de compartir el dia a dia de la vida de pastor. En qualsevol estació de l'any, tothom pot participar en les feines del camp.Originaris d'aquesta mateixa regió, aquests dos enamorats de la naturalesa i de la seva terra han pres la decisió de seguir les tècniques més tradicionals dels pastors, compartint el seu estil de vida i mirant de trencar la imatge rústega i solitària que habitualment comporta aquesta mena de vida. A la masia, els visitants poden participar en les activitats de la transhumància a l'alta muntanya (2.300 metres), en les cures que cal fer a les bèsties i en la sega de l'herba, però també hi poden descobrir tot un seguit de productes tradicionals i uns paisatges impressionants, que canvien d'estació en estació.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-26T18:37:19+01:00",
+        "stop": "2026-12-26T18:57:55+01:00",
+        "title": "No tenim vergonya",
+        "subtitle": "",
+        "description": "",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-26T12:00:00+01:00",
-        "stop": "2026-12-26T14:30:00+01:00",
+        "start": "2026-12-26T16:30:00+01:00",
+        "stop": "2026-12-26T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,73 +72,73 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-26T14:30:00+01:00",
-        "stop": "2026-12-26T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-26T18:30:00+01:00",
+        "stop": "2026-12-26T20:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-26T11:40:09+01:00",
-        "stop": "2026-12-26T12:41:56+01:00",
-        "title": "E3",
-        "subtitle": "El petit peó",
-        "description": "BCN Sports Film 2026 Premi a la millor producció catalana. Arturo Pomar, un nen mallorquí prodigi dels escacs, es converteix en una figura popular de la postguerra espanyola, instrumentalitzat pel règim franquista amb finalitats propagandístiques. El documental ressegueix la trajectòria d'un jugador excepcional que no va abandonar mai la seva passió pels escacs.",
-        "genre": "REPORTATGES",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1797934975775.jpg"
+        "start": "2026-12-26T17:01:56+01:00",
+        "stop": "2026-12-26T18:06:16+01:00",
+        "title": "Núñez",
+        "subtitle": "Del malson al dream team",
+        "description": "El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.",
+        "genre": "Docu-Entreteniment",
+        "image": ""
       },
       {
-        "start": "2026-12-26T12:41:56+01:00",
-        "stop": "2026-12-26T13:45:51+01:00",
-        "title": "E3",
-        "subtitle": "The Flying Viking",
-        "description": "BCN Sports Film 2026 Premi a la millor pel·lícula d'esports d'aventura – Álvaro Bultó. Tres amics comparteixen el somni de volar com els ocells mitjançant vestits amb ales, una de les modalitats més arriscades dels esports extrems. El documental explora els límits de la passió, el valor de l'amistat i el preu que es pot arribar a pagar per perseguir els propis somnis.",
-        "genre": "REPORTATGES",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/7/1797934975775.jpg"
+        "start": "2026-12-26T18:06:16+01:00",
+        "stop": "2026-12-26T19:10:41+01:00",
+        "title": "Núñez",
+        "subtitle": "L'home que volia ser estimat",
+        "description": "Coincidint amb l'eufòria dels Jocs Olímpics de Barcelona, Núñez aconsegueix per fi el que havia promès: el Barça és l'equip més gran d'Europa. El 'Dream team', que deu el seu nom precisament a l'equip de bàsquet dels Estats Units durant els Jocs, és admirat per tothom. Però, coincidint amb una altra final de Copa d'Europa, el somni es trenca i esdevé un malson que conduirà a una de les rodes de premsa més famoses i grotesques de la història: la de la destitució de Johann Cruyff. L'intent de Núñez de reconstruir el seu projecte i unir el barcelonisme tindrà alts i baixos, però coincidint amb les primeres informacions dels suborns de l'empresa Núñez i Navarro a inspectors d'Hisenda, abandonarà la presidència del club. Han estat vint-i-dos anys de mandat, plens de llums i obres, d'èxits i de fracassos, emmirallats en vint-i-tres anys de la presidència d'un altre símbol: Jordi Pujol. El final és irònicament similar per a tots dos. És el final d'una etapa del Barça i de Catalunya.",
+        "genre": "Docu-Entreteniment",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-26T12:27:05+01:00",
-        "stop": "2026-12-26T12:33:35+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "Lèmmings de construcció",
-        "description": "Per poder fer una becaina tranquil, en Grizzy tanca l'armari on el guardabosc desa el menjar per evitar que els lèmmings n'agafin, i, per evitar que forcin el cadenat que hi posa, llença totes les eines de la cabana barranc avall. Però els lèmmings troben un capsa de miniblocs de construcció amb què poden fer moltes coses: un martell per trencar el cadenat, per exemple... o qualsevol altra cosa que se'ls acudeixi. ",
+        "start": "2026-12-26T17:38:27+01:00",
+        "stop": "2026-12-26T17:59:08+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Tothom es troba a París",
+        "description": "La selecció japonesa arriba a França, el país amfitrió del Mundial Júnior. El Tsubasa és incapaç de contenir l'entusiasme i surt a recórrer els carrers de París fent tocs a la pilota. A la Torre Eiffel hi té lloc un retrobament inoblidable.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-26T12:33:35+01:00",
-        "stop": "2026-12-26T12:40:05+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "La constel·lació de Lèmmings",
-        "description": "Els Lèmmings munten una discoteca dins un iglú que han construït a prop de la cabana i hi posen la música a tot drap. El soroll no deixa dormir a en Grizzy, que els confisca la bola de discoteca i llança els Lèmmings ben lluny d'allà. Els rosegadors aterren a una cova de gel on descobreixen una consola que il·lumina les estrelles del cel i controla les aurores boreals: tot el cel comença a fer pampallugues. Llavors els Lèmmings transformen la banquisa en una discoteca a l'aire lliure.",
+        "start": "2026-12-26T17:59:08+01:00",
+        "stop": "2026-12-26T18:22:01+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Soc el Taro Misaki",
+        "description": "Durant la cerimònia inaugural, el Misaki recorda que a Nankatsu, la seva mare li va demanar al seu pare la seva custòdia i el Misaki va acceptar reunir-se amb ella.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-26T12:19:06+01:00",
-        "stop": "2026-12-26T12:42:39+01:00",
-        "title": "Res és impossible",
-        "subtitle": "Amsterdam",
-        "description": "Avui, Antonio Díaz viatja a Amsterdam, la capital dels Països Baixos, una ciutat amb 1.300 ponts i 60 canals en què la bici és referència per entendre un estil de vida. Els parcs, Van Gogh, l'aigua dels canals, les bicis i la seva gent seran la inspiració per tornar a arrencar somriures nerviosos, crits de sorpresa i mirades de fascinació.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1698243782310.jpg"
+        "start": "2026-12-26T16:55:38+01:00",
+        "stop": "2026-12-26T18:10:23+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "El pregó",
+        "description": "Van jurar que no es veurien les cares mai més. Però, per una quantitat raonable de diners, faran una excepció. Els germans Osorio, glòries oblidades de la música electrònica dels 90, han tocat fons. Quan els contracten per anar plegats a fer el pregó al seu poble natal, a Proverzo, no s'imaginen el que els ve a sobre. Si en surten amb vida ja serà molt...",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": "https://img.3cat.cat/multimedia/jpg/8/9/1725442920998.jpg"
       },
       {
-        "start": "2026-12-26T12:42:39+01:00",
-        "stop": "2026-12-26T13:06:47+01:00",
-        "title": "Res és impossible",
-        "subtitle": "Eivissa",
-        "description": "Aquesta setmana, Antonio Díaz fa una pausa per prendre's unes vacances merescudes. Tindrem temps per gaudir de la companyia de Joaquín, el fantàstic jugador del Betis, i d'Eivissa, dues opcions en què els riures, la desconnexió i la festa estan garantits. Això sí, no hi patiu, que la màgia és farà present a cada pas.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1698243782310.jpg"
+        "start": "2026-12-26T18:10:23+01:00",
+        "stop": "2026-12-26T19:06:12+01:00",
+        "title": "Serrat, el noi del Poble-sec",
+        "subtitle": "Serrat, el noi del Poble-sec",
+        "description": "Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1579190261433.jpg"
       }
     ],
     "oca1": [],
