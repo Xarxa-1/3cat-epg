@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T00:03:44.030546+00:00",
+  "updated": "2026-12-27T05:39:55.751663+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,17 +43,17 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-26T23:25:14+01:00",
-        "stop": "2026-12-27T01:20:21+01:00",
-        "title": "Concert",
-        "subtitle": "Els Pets: 'Agost' i 'Bon dia'",
-        "description": "El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-27T06:00:01+01:00",
+        "stop": "2026-12-27T07:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-27T01:20:21+01:00",
-        "stop": "2026-12-27T04:00:00+01:00",
+        "start": "2026-12-27T07:00:00+01:00",
+        "stop": "2026-12-27T09:33:23+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -63,8 +63,8 @@
     ],
     "324": [
       {
-        "start": "2026-12-27T01:00:00+01:00",
-        "stop": "2026-12-27T06:00:00+01:00",
+        "start": "2026-12-27T06:00:00+01:00",
+        "stop": "2026-12-27T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-27T06:00:00+01:00",
-        "stop": "2026-12-27T07:00:00+01:00",
+        "start": "2026-12-27T07:00:00+01:00",
+        "stop": "2026-12-27T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-27T00:26:42+01:00",
-        "stop": "2026-12-27T01:20:27+01:00",
-        "title": "Onze",
-        "subtitle": "Un Onze de Cine",
-        "description": "Recull de les millors 'patotxades' de l'Onze per felicitar les festes.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2026-12-27T05:59:16+01:00",
+        "stop": "2026-12-27T07:19:45+01:00",
+        "title": "Billar a 3 bandes",
+        "subtitle": "Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final",
+        "description": "28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"
       },
       {
-        "start": "2026-12-27T01:20:27+01:00",
-        "stop": "2026-12-27T02:19:04+01:00",
-        "title": "Núñez",
-        "subtitle": "No és un dels nostres",
-        "description": "La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.",
-        "genre": "Docu-Entreteniment",
-        "image": ""
+        "start": "2026-12-27T07:19:45+01:00",
+        "stop": "2026-12-27T07:41:22+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-27T00:50:15+01:00",
-        "stop": "2026-12-27T01:11:03+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Psiconductora",
-        "description": "Traumatitzada des que la van akumatitzar, l'Aglaé té fòbia a les papallones i fins i tot li fa por sortir de casa. A la Marinette li agradaria trobar una solució màgica per ajudar la seva amiga, però, com per desgràcia descobrirà, Ladybug no pot arreglar tots els problemes.",
+        "start": "2026-12-27T06:24:08+01:00",
+        "stop": "2026-12-27T06:46:46+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les Tres Bessones i la reina de la neu",
+        "description": "En un poblet de muntanya nevat on les ha castigades l'Avorrida, les nenes han conegut en Kay i la Gerda. Les Bessones i els seus nous amics juguen amb la neu sense adonar-se que hi ha algú que els vigila: és la reina de la neu, una bruixa dolenta que s'enduu en Kay al seu castell de gel… Quan les nenes van a rescatar-lo, cauen en mans d'uns bandolers…",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-27T01:11:03+01:00",
-        "stop": "2026-12-27T01:32:01+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Yaksi Gozen",
-        "description": "Mentre l'Adrien es pregunta com pot ser tan sorprenent com la Mariette, la Kagami i el Félix es pregunten com evitar les sorpreses desagradables. Però una supermalvada capgirarà els plans dels quatre adolescents.",
+        "start": "2026-12-27T06:46:46+01:00",
+        "stop": "2026-12-27T07:10:09+01:00",
+        "title": "Les Tres Bessones",
+        "subtitle": "Les tres bessones i el vestit nou de l'emperador",
+        "description": "L'emperador contracta les Bessones perquè li dissenyin un vestit nou. Quan el tenen a punt, l'Avorrida el fa desaparèixer. Les nenes no tenen temps de fer un altre vestit i decideixen dir-li a l'emperador que li han fet un vestit que només pot veure la gent intel·ligent. Ell s'ho creu i acaba desfilant nu davant de la multitud.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-26T23:57:30+01:00",
-        "stop": "2026-12-27T01:34:45+01:00",
-        "title": "Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨",
-        "subtitle": "Documental del concert d'Oques Grasses",
-        "description": "",
-        "genre": "POP-ROCK",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/2/1712775961825.jpg"
+        "start": "2026-12-27T06:04:27+01:00",
+        "stop": "2026-12-27T06:35:13+01:00",
+        "title": "Quèquicom",
+        "subtitle": "Cervell i realitat virtual",
+        "description": "Coneixerem la història de Ferran Esteban, de 18 anys, el saltador de trampolí que apareix en un capítol de 'Polseres vermelles', que era un dels millors saltadors júnior d'Europa. Va tenir una mala caiguda i va quedar tetraplègic. Ara està aprenent a fer anar un ordinador només amb el pensament. Participa en un assaig de l'Institut Guttmann que explora les possiblitats de relacionar-nos amb les màquines usant les ones cerebrals. Mel Slater, de la Universitat de Barcelona, desenvolupa una estratègia diferent: fer anar robots amb gestos del cos, però perseguint la immersió de l'usuari en una realitat virtual, com si fos una teletransportació.",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       },
       {
-        "start": "2026-12-27T01:34:45+01:00",
-        "stop": "2026-12-27T02:55:45+01:00",
-        "title": "Binu, història de dues estrelles",
-        "subtitle": "Binu, història de dues estrelles",
-        "description": "El Racó d'en Binu va ser el primer restaurant català en rebre dues estrelles Michelin fora de Barcelona. Avui, en Francesc i la Francina, propietaris del restaurant, resisteixen el pas del temps.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1742290016260.jpg"
+        "start": "2026-12-27T06:35:13+01:00",
+        "stop": "2026-12-27T07:00:46+01:00",
+        "title": "Quèquicom",
+        "subtitle": "qqc i ... Descobriments (part 2)",
+        "description": "El taverner Brand, va pensar que, pel color, el pipí havia de contenir or. Amb l'ajut de tot un regiment de soldats va acumular centenars de litres de matèria primera. No va veure brillar l'or, sinó el fòsfor: havia inventat la forma d'aïllar aquest element químic.Aquesta anècdota obre el segon capítol de 'Quèquicom i... els descobriments'. I també sabrem com es va observar la primera cèl·lula mirant una làmina de suro al microscopi; la manera com Gaudí va aplicar l'arc catenari; o quina relació hi ha entre el beri-beri i l'arròs blanc. Els pirates feien mal alè i tenien la boca lletja perquè encara no sabien que cal prendre vitamina C.",
+        "genre": "MAGAZINE ESPECIALITZAT",
+        "image": ""
       }
     ],
     "oca1": [],
