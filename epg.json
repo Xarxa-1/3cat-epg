@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T18:02:19.219009+00:00",
+  "updated": "2026-12-27T22:13:30.409573+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-27T18:58:29+01:00",
-        "stop": "2026-12-27T19:02:53+01:00",
-        "title": "Atrapa'm si pots. Els millors moments.",
-        "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
+        "start": "2026-12-27T22:55:48+01:00",
+        "stop": "2026-12-28T00:29:48+01:00",
+        "title": "Pel·lícula",
+        "subtitle": "La mort de Guillem",
+        "description": "LA MORT DE GUILLEMProductores: Som*Batabat, Lastor Media i Suica Films, en coproducció amb TV3 i À Punt, 2020Direcció: Carlos Marques-MarcetGuionistes: Alfred Pérez-Fargas i Roger DanèsDirecció de fotografia: Àlex García MartínezMúsica original: TarquimIntèrprets: Pablo Molinero (Guillem Agulló-pare), Gloria March (Carme Salvador-mare), Jany Collado (Guillem Agulló-fill), Mar Linares (Betlem Agulló-germana), Bàrbara Calatayud (Carmina Agulló-germana), Xavi Giménez (Toni Montesinos), Diego Braguinsky (Virgilio Latorre), Jordi Bateller (Taxema Laullón), Carles Martínez (José María Morató) i Miguel León (Voro)Sinopsi:Guillem Agulló i Salvador, un jove de divuit anys militant de l'esquerra independentista i contra el feixisme, és assassinat d'una punyalada al cor per un grup de neonazis l'11 d'abril del 1993. Destrossats, els seus pares, Guillem i Carme, lluitaran perquè no es manipuli la mort del seu fill i perquè no sigui considerada fruit d'una simple baralla entre bandes. El camí, ple d'obstacles i amenaces i enmig d'una guerra bruta mediàtica, estarà a punt de destrossar la família, que haurà d'aprendre a viure fent el dol per la mort d'un fill mentre lluita per la seva memòria, una memòria que de mica en mica esdevé el símbol d'una causa que ells mai no haurien pensat encapçalar.'La mort de Guillem' compta amb el suport de la Conselleria d'Educació, Cultura i Esport de la Generalitat Valenciana, l'Institut Valencià de Cultura i l'Institut Català de les Empreses Culturals, així com amb la col·laboració d'IB3, la Conselleria de Participació, Transparència, Cooperació Democràtica de la Generalitat Valenciana i Verkami. ",
+        "genre": "PEL·LÍCULA / TELEFILM",
         "image": ""
       },
       {
-        "start": "2026-12-27T19:02:53+01:00",
-        "stop": "2026-12-27T19:09:31+01:00",
-        "title": "Atrapa'm si pots. Els millors moments.",
+        "start": "2026-12-28T00:29:48+01:00",
+        "stop": "2026-12-28T04:22:29+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
-        "image": ""
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-27T18:30:00+01:00",
-        "stop": "2026-12-27T20:00:00+01:00",
+        "start": "2026-12-27T23:00:00+01:00",
+        "stop": "2026-12-28T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,28 +72,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-27T20:00:00+01:00",
-        "stop": "2026-12-27T21:50:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-28T00:30:00+01:00",
+        "stop": "2026-12-28T01:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-27T17:55:00+01:00",
-        "stop": "2026-12-27T19:44:06+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Barça-Inter FS / Primera Divisió / J14",
-        "description": "Penúltima jornada del Torneig d'Obertura. Amb una victòria, els blaugranes tindrien assegurada la segona posició que dona accés directe als play-offs pel títol de Lliga.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+        "start": "2026-12-27T23:05:05+01:00",
+        "stop": "2026-12-28T00:05:10+01:00",
+        "title": "Bàsquet",
+        "subtitle": "- Post Barça-R. Madrid / Lliga / J14",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-27T19:44:06+01:00",
-        "stop": "2026-12-27T20:15:00+01:00",
+        "start": "2026-12-28T00:05:10+01:00",
+        "stop": "2026-12-28T00:36:39+01:00",
         "title": "Zona zàping",
         "subtitle": "Resum de l'any 2026 (1ª part)",
         "description": "En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.",
@@ -103,55 +103,45 @@
     ],
     "sx3": [
       {
-        "start": "2026-12-27T18:57:33+01:00",
-        "stop": "2026-12-27T19:03:33+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "L'entrenament d'en Bitzer",
-        "description": "En Bitzer, convençut que el granger té intenció de buscar-li un substitut, inicia un entrenament molt rigorós per posar-se en forma amb l'ajuda d'en Shaun. Un cop acabat, en Bitzer comença a portar la granja amb mà de ferro, com si es tractés d'un campament militar. Qui l'aturarà abans que faci tornar boig tothom?!",
+        "start": "2026-12-27T23:13:05+01:00",
+        "stop": "2026-12-27T23:23:51+01:00",
+        "title": "La tropa del corral",
+        "subtitle": "Festa grossa",
+        "description": "En Prince truca la Tropa perquè la Bertha s'ha quedat encallada a la gatonera. Mentre la Maggie, la Flo i en Jo corren a ajudar-la, en Clive i en Billy es queden a la granja per preparar la festa anual que celebren l'únic dia de l'any que el granger se'n va de la ciutat.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-27T19:03:33+01:00",
-        "stop": "2026-12-27T19:09:33+01:00",
-        "title": "El xai Shaun",
-        "subtitle": "Els testos s'asssemblen a les olles",
-        "description": "El granger, que encara que costi de creure ara es dedica a l'escultura, ha agafat el pobre Bitzer perquè li faci de model. Però el que n'ha sortit més malparat és en Timmy, que ha vist com el seu osset de peluix ha quedat esclafat a sota d'un bloc de pedra gegant! En Shaun i companyia seran els encarregats de recuperar la preuada joguina.",
+        "start": "2026-12-27T23:23:51+01:00",
+        "stop": "2026-12-27T23:34:37+01:00",
+        "title": "La tropa del corral",
+        "subtitle": "Amb l'Esther en són sis",
+        "description": "L'Albert truca la Tropa per demanar ajuda, però qui agafa el telèfon és l'Esther, que es vol unir a l'equip perquè està impressionada amb les gestes heroiques del grup. La Tropa hi accedeix i li fan seguir unes normes molt estrictes, però l'ambient es tensa quan l'actuació de l'Esther supera la de la resta.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-27T18:44:20+01:00",
-        "stop": "2026-12-27T19:53:35+01:00",
-        "title": "Còmics",
-        "subtitle": "Mary Santpere",
-        "description": "Una gran artista (en tots els sentits) que va triomfar als escenaris i al cinema traient partit del seu físic, tan enorme com el seu talent per connectar amb el públic d'una manera natural, propera i entranyable. Al programa tornarà un personatge que fa 22 anys que no apareixia a TV3, i una personalitat molt coneguda relacionada amb l'actualitat i la informació recrearà un número musical de la Mary",
-        "genre": "GAGS. HUMOR",
+        "start": "2026-12-27T22:48:14+01:00",
+        "stop": "2026-12-27T23:31:43+01:00",
+        "title": "Els habitants de la fi del món",
+        "subtitle": "Portugal",
+        "description": "Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-27T19:53:35+01:00",
-        "stop": "2026-12-27T20:59:40+01:00",
-        "title": "Còmics",
-        "subtitle": "+ de 30 anys rient",
-        "description": "Des dels seus orígens, fa més de 30 anys, TV3 ha inclòs molt humor a la graella de programació: del 'Filiprim' al 'Polònia', passant pel 'Sense títol' o 'Una altra cosa', 'Persones humanes', 'Malalts de tele' i sèries com 'Plats bruts'. El programa reviu molts dels millors moments dels espais d'humor de la cadena i reuneix en l'escenari alguns dels protagonistes d'una sèrie mítica... acompanyats per altres personatges que no s'haurien imaginat mai que podrien participar en un dels seus capítols",
-        "genre": "GAGS. HUMOR",
+        "start": "2026-12-27T23:31:43+01:00",
+        "stop": "2026-12-28T00:15:53+01:00",
+        "title": "Ben Fogle: Retorn a la fi del món",
+        "subtitle": "Austràlia",
+        "description": "En Ben Fogle torna a la selva de Queensland per retrobar-se amb la Bette, una dona de vuitanta-un anys que viu sola envoltada de natura. Després d'una devastadora inundació, la Bette lluita per reconstruir la seva vida i la seva llar. Un relat de resiliència, amor per la natura i nous començaments fins i tot a la vellesa.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
-    "oca1": [
-      {
-        "start": "2026-12-27T18:50:00+01:00",
-        "stop": "2026-12-27T20:14:55+01:00",
-        "title": "E3D",
-        "subtitle": "- Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026",
-        "description": "La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"
-      }
-    ],
+    "oca1": [],
     "oca2": [],
     "oca3": [],
     "oca4": []
