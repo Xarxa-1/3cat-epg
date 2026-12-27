@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T12:06:34.308834+00:00",
+  "updated": "2026-12-27T18:02:19.219009+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-27T13:00:51+01:00",
-        "stop": "2026-12-27T14:10:12+01:00",
-        "title": "El Foraster",
-        "subtitle": "Hospital de Sant Pau",
-        "description": "L'Hospital de Sant Pau (Barcelona) celebra 625 anys d'història i en Quim el visita amb la intenció de descobrir què s'amaga darrere d'un dels hospitals més antics d'Europa. La primera parada serà a la consulta de proves d'asma i al·lèrgia, on coneixerà la Teresa, una professional que, curiosament, també conviu amb les seves pròpies al·lèrgies. Tot seguit, a la recepció de traumatologia, la Cris i en Dani li deixaran ben clar que el riure forma part del dia a dia d'aquest centre.En Quim també coneixerà en Martí i en Josep, un sanitari i un voluntari que van descobrir la seva vocació d'ajudar els altres arran d'una experiència personal. Els Pallapupes i la coral de pacients amb Parkinson li demostraran que, en un hospital, també hi ha tractaments molt eficaços que no surten en cap recepta. Durant la seva estada, en Quim tindrà temps d'entrar en un quiròfan, assistir a la graduació de la catorzena promoció d'infermeria de Sant Pau i compartir el torn de nit amb alguns dels professionals que vetllen perquè un hospital com aquest no s'aturi mai.Finalment, coneixerà en Jordi, un pacient amb qui viurà un dels moments més emotius del seu pas per Sant Pau, i la prova que en aquest hospital, fins i tot en els moments més difícils, hi ha espai per a l'esperança i la il·lusió.",
-        "genre": "VARIETATS",
+        "start": "2026-12-27T18:58:29+01:00",
+        "stop": "2026-12-27T19:02:53+01:00",
+        "title": "Atrapa'm si pots. Els millors moments.",
+        "subtitle": "",
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
         "image": ""
       },
       {
-        "start": "2026-12-27T14:10:12+01:00",
-        "stop": "2026-12-27T14:29:59+01:00",
-        "title": "Crackòvia",
-        "subtitle": "Ja és Nadal a can 'Crackòvia'!",
-        "description": "L'esperit nadalenc envaeix el 'Crackòvia'. Celebrem l'arribada de les festes amb la tradicional encesa de llums. L'única diferència? Que al 'Crackòvia', en comptes d'encendre llums, encenem l'Iniesta (Oriol Cruz). El nostre estimat Gusiluz, a banda de reaparèixer per beneir Nadal, és entrevistat per l'enfant terrible català per excel·lència: Joel Díaz (Carles Roig).Les celebracions nadalenques, però, no s'aturen aquí. En aquest programa festiu també trenquem el torró amb en Gavi (Jaume Ibars), escoltem la narració del dinar de Nadal de Gerard Romero (Pep Plaza), fem cagar el 'Frenkie The Tronk' (Alan Lillo) i coneixem les tradicions nadalenques més estrambòtiques de la Caroline Graham Hansen (Ona Vinyamata). A més, ens preparem per donar la benvinguda al nou any com cal amb les campanades de Manolo González (Cesc Casanovas) i Eder Sarabia.En aquest programa també rebem la visita d'un 'president Puigdemont' molt semblant a Josep Pedrerol (Carlos Latre); obrim el lot de Nadal de Catalunya Ràdio amb Jordi Costa (Ivan Labanda) i Sònia Gelmà; visitem els nens malalts a l'hospital amb Florentino Pérez (Jordi Rios) i Vinícius Júnior (Soribah Ceesay), i mengem pernil de qualitat sense que el nostre doctor se n'assabenti gràcies a Manolo Lama (Raúl Pérez) i Manu Carreño, els 'Bricomanolos'.Per acabar, Johan Cruyff i Josep Lluís Núñez faran l'amic invisible amb menys misteri de la història (això sí, respectant el límit de pressupost) i la plantilla del Barça cantarà nadales i demanarà al Tió de Nadal que li cagui la sisena Champions al ritme de 'La Morocha' de Luck Ra i BM.",
-        "genre": "GAGS. HUMOR",
+        "start": "2026-12-27T19:02:53+01:00",
+        "stop": "2026-12-27T19:09:31+01:00",
+        "title": "Atrapa'm si pots. Els millors moments.",
+        "subtitle": "",
+        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
+        "genre": "CONCURS",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-27T12:00:00+01:00",
-        "stop": "2026-12-27T14:30:00+01:00",
+        "start": "2026-12-27T18:30:00+01:00",
+        "stop": "2026-12-27T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,76 +72,86 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-27T14:30:00+01:00",
-        "stop": "2026-12-27T16:30:00+01:00",
-        "title": "Telenotícies migdia",
+        "start": "2026-12-27T20:00:00+01:00",
+        "stop": "2026-12-27T21:50:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
         "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-27T11:35:24+01:00",
-        "stop": "2026-12-27T14:36:37+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
-        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
+        "start": "2026-12-27T17:55:00+01:00",
+        "stop": "2026-12-27T19:44:06+01:00",
+        "title": "Futbol sala",
+        "subtitle": "Barça-Inter FS / Primera Divisió / J14",
+        "description": "Penúltima jornada del Torneig d'Obertura. Amb una victòria, els blaugranes tindrien assegurada la segona posició que dona accés directe als play-offs pel títol de Lliga.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
       },
       {
-        "start": "2026-12-27T14:36:37+01:00",
-        "stop": "2026-12-27T15:31:53+01:00",
-        "title": "Més enllà de les muntanyes",
-        "subtitle": "Més enllà de les muntanyes",
-        "description": "Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/1/1794823549210.jpg"
+        "start": "2026-12-27T19:44:06+01:00",
+        "stop": "2026-12-27T20:15:00+01:00",
+        "title": "Zona zàping",
+        "subtitle": "Resum de l'any 2026 (1ª part)",
+        "description": "En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-27T13:05:12+01:00",
-        "stop": "2026-12-27T13:26:58+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "La ximpanzé i jo",
-        "description": "El Chris està molt emocionat perquè han d'anar a fer una aventura amb un grup de ximpanzés. Però just abans de començar, es fa un esquinç al turmell i s'ha de quedar tot sol a la nau Tortuga fent repòs. Però la cosa no li anirà tan malament, perquè vindrà una cria de ximpanzé i l'ajudarà a entendre més coses d'aquests simis.",
+        "start": "2026-12-27T18:57:33+01:00",
+        "stop": "2026-12-27T19:03:33+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "L'entrenament d'en Bitzer",
+        "description": "En Bitzer, convençut que el granger té intenció de buscar-li un substitut, inicia un entrenament molt rigorós per posar-se en forma amb l'ajuda d'en Shaun. Un cop acabat, en Bitzer comença a portar la granja amb mà de ferro, com si es tractés d'un campament militar. Qui l'aturarà abans que faci tornar boig tothom?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-27T13:26:58+01:00",
-        "stop": "2026-12-27T13:49:14+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Mossecs d'ant",
-        "description": "Com que avui és festa i l'equip Kratt no té cap aventura, el Chris i el Martin han pensat anar d'acampada. Quan són al camp, coneixen una cria d'ant que ha perdut la mare i es veuen obligats a complir una missió: mirar que mare i fill es retrobin. Per aconseguir-ho, però, hauran de superar uns quants obstacles.",
+        "start": "2026-12-27T19:03:33+01:00",
+        "stop": "2026-12-27T19:09:33+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "Els testos s'asssemblen a les olles",
+        "description": "El granger, que encara que costi de creure ara es dedica a l'escultura, ha agafat el pobre Bitzer perquè li faci de model. Però el que n'ha sortit més malparat és en Timmy, que ha vist com el seu osset de peluix ha quedat esclafat a sota d'un bloc de pedra gegant! En Shaun i companyia seran els encarregats de recuperar la preuada joguina.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-27T12:45:16+01:00",
-        "stop": "2026-12-27T13:35:13+01:00",
-        "title": "De bon humor",
-        "subtitle": "Humor al teatre",
-        "description": "Teatre i humor sovint s'han donat la mà des que van començar a existir. És ben sabut que la dramatúrgia còmica està present tan a les obres clàssiques com a les contemporànies, i que la comèdia continua omplint les butaques de les sales d'arreu.En aquest capítol hem posat rumb cap al teatre, i ens hem trobat amb els integrants de la companyia teatral La Cubana, que ja té gairebé quaranta anys. Amb ells hem repassat la història d'aquesta institució del teatre còmic. Amb el seu director Jordi Milán hem visitat els locals d'assaig de la companyia, els seus grans magatzems d'attrezzo i hem espiat darrere les bambolines de l'obra de teatre Gente Bien, estrenada al teatre Coliseum de Barcelona. I també hem anat fins a Vitòria per veure com els integrants del trio còmic El Tricicle segueixen fent riure el públic d'allà on van. Amb el Joan Gràcia, el Carles Sans i el Paco Mir hem repassat la carrera d'El Tricicle i hem parlat de la vida, del teatre i de la força que té el gest a l'hora de fer riure. Ells són tres apassionats de la seva feina i els pares d'un tipus de teatre gestual que ha marcat escola. Als carrers de Barcelona hem vist com treballa el Leandre Ribera, un clown i un poeta del gest que té per escenari el carrer. En aquest capítol el Leandre ens acosta a les claus per comunicar sense ni una paraula. I ens explica que el silenci també és un llenguatge i que, per ell, el riure és una eina que l'ajuda a crear un espai d'empatia amb el públic. També parlarem de les tècniques d'improvisació amb els actors d'ImproBCN, un recurs d'èxit i original per sorprendre i despertar el riure a l'espectador.",
-        "genre": "ALTRES",
+        "start": "2026-12-27T18:44:20+01:00",
+        "stop": "2026-12-27T19:53:35+01:00",
+        "title": "Còmics",
+        "subtitle": "Mary Santpere",
+        "description": "Una gran artista (en tots els sentits) que va triomfar als escenaris i al cinema traient partit del seu físic, tan enorme com el seu talent per connectar amb el públic d'una manera natural, propera i entranyable. Al programa tornarà un personatge que fa 22 anys que no apareixia a TV3, i una personalitat molt coneguda relacionada amb l'actualitat i la informació recrearà un número musical de la Mary",
+        "genre": "GAGS. HUMOR",
         "image": ""
       },
       {
-        "start": "2026-12-27T13:35:13+01:00",
-        "stop": "2026-12-27T14:21:53+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El xumet",
-        "description": "A quina edat s'ha de treure el xumet a la canalla? Quina és la millor manera de fer-ho? En anglès es coneix com a 'pacifier', que significa 'pacificador'. Si no fos perquè la paraula 'xumet' és de les més boniques en català, 'pacificador' seria la millor alternativa. Ens visita la Duna Ametller, modista especialitzada en roba d'època catalana. La moda no para de canviar i la millor sempre és la que deixem enrere. Sortim a passejar amb la Coco per la mort del Gran Lafayette, el 1911 a Escòcia.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2026-12-27T19:53:35+01:00",
+        "stop": "2026-12-27T20:59:40+01:00",
+        "title": "Còmics",
+        "subtitle": "+ de 30 anys rient",
+        "description": "Des dels seus orígens, fa més de 30 anys, TV3 ha inclòs molt humor a la graella de programació: del 'Filiprim' al 'Polònia', passant pel 'Sense títol' o 'Una altra cosa', 'Persones humanes', 'Malalts de tele' i sèries com 'Plats bruts'. El programa reviu molts dels millors moments dels espais d'humor de la cadena i reuneix en l'escenari alguns dels protagonistes d'una sèrie mítica... acompanyats per altres personatges que no s'haurien imaginat mai que podrien participar en un dels seus capítols",
+        "genre": "GAGS. HUMOR",
+        "image": ""
       }
     ],
-    "oca1": [],
+    "oca1": [
+      {
+        "start": "2026-12-27T18:50:00+01:00",
+        "stop": "2026-12-27T20:14:55+01:00",
+        "title": "E3D",
+        "subtitle": "- Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026",
+        "description": "La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"
+      }
+    ],
     "oca2": [],
     "oca3": [],
     "oca4": []
