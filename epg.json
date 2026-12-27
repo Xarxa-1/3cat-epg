@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26T20:38:42.193787+00:00",
+  "updated": "2026-12-27T00:03:44.030546+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-26T21:05:57+01:00",
-        "stop": "2026-12-26T22:10:38+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "start": "2026-12-26T23:25:14+01:00",
+        "stop": "2026-12-27T01:20:21+01:00",
+        "title": "Concert",
+        "subtitle": "Els Pets: 'Agost' i 'Bon dia'",
+        "description": "El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-26T22:10:38+01:00",
-        "stop": "2026-12-26T23:25:35+01:00",
-        "title": "El monòleg de l'any",
-        "subtitle": "Verificant el 2026",
-        "description": "Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.",
-        "genre": "TALK-SHOW",
-        "image": ""
+        "start": "2026-12-27T01:20:21+01:00",
+        "stop": "2026-12-27T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-26T21:05:00+01:00",
-        "stop": "2026-12-26T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-27T01:00:00+01:00",
+        "stop": "2026-12-27T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-26T23:00:00+01:00",
-        "stop": "2026-12-27T00:30:00+01:00",
+        "start": "2026-12-27T06:00:00+01:00",
+        "stop": "2026-12-27T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-26T21:36:45+01:00",
-        "stop": "2026-12-26T22:08:14+01:00",
-        "title": "Zona zàping",
-        "subtitle": "Resum de l'any 2026 (2ª part)",
-        "description": "Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
+        "start": "2026-12-27T00:26:42+01:00",
+        "stop": "2026-12-27T01:20:27+01:00",
+        "title": "Onze",
+        "subtitle": "Un Onze de Cine",
+        "description": "Recull de les millors 'patotxades' de l'Onze per felicitar les festes.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       },
       {
-        "start": "2026-12-26T22:08:14+01:00",
-        "stop": "2026-12-26T22:44:48+01:00",
-        "title": "Billar a 3 bandes",
-        "subtitle": "Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final",
-        "description": "28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"
+        "start": "2026-12-27T01:20:27+01:00",
+        "stop": "2026-12-27T02:19:04+01:00",
+        "title": "Núñez",
+        "subtitle": "No és un dels nostres",
+        "description": "La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.",
+        "genre": "Docu-Entreteniment",
+        "image": ""
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-26T21:20:40+01:00",
-        "stop": "2026-12-26T21:40:49+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "El misteri del rosa dels flamencs",
-        "description": "Quan l'Aviva fa el vestit de poder de flamenc, el color no funciona i el vestit surt del tot blanc. L'equip dels germans Kratt no entén per què. L'ADN és correcte, han seguit el procediment adequat... D'on ve el color rosa dels flamencs? Els nostres amics decideixen resoldre el misteri del rosa dels flamencs.",
+        "start": "2026-12-27T00:50:15+01:00",
+        "stop": "2026-12-27T01:11:03+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Psiconductora",
+        "description": "Traumatitzada des que la van akumatitzar, l'Aglaé té fòbia a les papallones i fins i tot li fa por sortir de casa. A la Marinette li agradaria trobar una solució màgica per ajudar la seva amiga, però, com per desgràcia descobrirà, Ladybug no pot arreglar tots els problemes.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-26T21:40:49+01:00",
-        "stop": "2026-12-26T22:00:59+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Taques al desert",
-        "description": "El Chris està enfeinat organitzant els discos de poder animal, quan reben una trucada del Manuel, un dels membres de l'equip dels germans Kratt que viu al desert de Sonora. Diu que ha vist un ocelot vora casa seva. Un ocelot al desert? És molt estrany, ja que aquests felins salvatges acostumen a viure a la selva. L'equip dels germans Kratt es proposa una nova missió animal: trobar un ocelot al desert.",
+        "start": "2026-12-27T01:11:03+01:00",
+        "stop": "2026-12-27T01:32:01+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Yaksi Gozen",
+        "description": "Mentre l'Adrien es pregunta com pot ser tan sorprenent com la Mariette, la Kagami i el Félix es pregunten com evitar les sorpreses desagradables. Però una supermalvada capgirarà els plans dels quatre adolescents.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-26T21:10:39+01:00",
-        "stop": "2026-12-26T21:59:54+01:00",
-        "title": "Festival de Màgia de Badalona",
-        "subtitle": "Festival de Màgia de Badalona 2024",
-        "description": "Badalona va obrir les portes del 23 al 25 de febrer a la màgia en un cap de setmana molt especial! Torna el Festival Internacional de Màgia – Memorial Li-Chang al Teatre Zorrilla per presentar-nos els espectacles més sorprenents i fantàstics.El festival comptarà amb la presència de l'alacantí Adrián Carratalá. El mag conduirà les gales aquesta 24a edició acompanyat de Katerina Muzychuk. Tres vegades campió d'Espanya i semifinalista de Got Talent, també ha causat sensació a concursos internacionals com el programa 'Penn and Teller Fool us', a Las Vegas.Els joves malaguenys Javi Cruz & Anahí s'incorporen a aquesta cita singular. Acostumats a actuar en creuers, ara els toca jugar dalt de l'escenari amb aparicions i desaparicions, il·lusions i escapismes.Des de Moscou, arriben Elena Gordeeva i Vadim Gordeev amb un espectacle de màgia teatral que ens endinsa en el món dels invents. S'hi ha d'anar amb molta cura, ja que les coses no són el que semblen.Els seguiran Javier Luxor i Irene Lové. La parella de mentalistes de Madrid demostraran els seus poders telepàtics per oferir-nos una gala divertida i moderna d'endevinació dels pensaments.Amb un ambient més místic, el sud-coreà Young-Min Kim presentarà una actuació de màgia visual, plàstica i poètica. Les seves arts l'han convertit en el guanyador del Premi Mundial de Màgia (FISM) i altres reconeixements internacionals.El francès Gerald Le Guilloux tancarà el cartell més encantador amb un espectacle molt especial. La combinació de màgia clàssica amb efectes innovadors li han permès lluir-se als millors festivals de màgia del món.",
-        "genre": "CIRC",
-        "image": "https://img.3cat.cat/multimedia/jpg/2/6/1736101309962.jpg"
+        "start": "2026-12-26T23:57:30+01:00",
+        "stop": "2026-12-27T01:34:45+01:00",
+        "title": "Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨",
+        "subtitle": "Documental del concert d'Oques Grasses",
+        "description": "",
+        "genre": "POP-ROCK",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/2/1712775961825.jpg"
       },
       {
-        "start": "2026-12-26T21:59:54+01:00",
-        "stop": "2026-12-26T23:57:17+01:00",
-        "title": "Concert de Sant Esteve",
-        "subtitle": "Concert de Sant Esteve 2026",
-        "description": "La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &mdash;en consonància amb el lema de la temporada 2026-27 del Palau&mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.",
-        "genre": "CLÀSSICA",
-        "image": ""
+        "start": "2026-12-27T01:34:45+01:00",
+        "stop": "2026-12-27T02:55:45+01:00",
+        "title": "Binu, història de dues estrelles",
+        "subtitle": "Binu, història de dues estrelles",
+        "description": "El Racó d'en Binu va ser el primer restaurant català en rebre dues estrelles Michelin fora de Barcelona. Avui, en Francesc i la Francina, propietaris del restaurant, resisteixen el pas del temps.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/6/1742290016260.jpg"
       }
     ],
     "oca1": [],
