@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T09:45:51.797331+00:00",
+  "updated": "2026-12-28T20:33:54.571182+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-28T10:00:00+01:00",
-        "stop": "2026-12-28T12:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-28T21:00:00+01:00",
+        "stop": "2026-12-28T22:05:57+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-28T12:00:00+01:00",
-        "stop": "2026-12-28T12:25:31+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-28T22:05:57+01:00",
+        "stop": "2026-12-28T23:06:51+01:00",
+        "title": "El Foraster",
+        "subtitle": "Capafonts",
+        "description": "Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.",
+        "genre": "VARIETATS",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-28T10:00:00+01:00",
-        "stop": "2026-12-28T12:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-28T21:00:00+01:00",
+        "stop": "2026-12-28T23:00:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-28T12:00:00+01:00",
-        "stop": "2026-12-28T14:00:00+01:00",
+        "start": "2026-12-28T23:00:00+01:00",
+        "stop": "2026-12-29T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-28T10:43:59+01:00",
-        "stop": "2026-12-28T11:10:50+01:00",
-        "title": "Salpem!",
-        "subtitle": "Costa Daurada Sud",
-        "description": "'Salpem!' proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/5/1720171610057.jpg"
+        "start": "2026-12-28T21:34:28+01:00",
+        "stop": "2026-12-28T22:03:21+01:00",
+        "title": "Espòiler",
+        "subtitle": "",
+        "description": "'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.",
+        "genre": "REPORTATGES",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"
       },
       {
-        "start": "2026-12-28T11:10:50+01:00",
-        "stop": "2026-12-28T11:49:47+01:00",
-        "title": "La Mar de Bé",
-        "subtitle": "Helsa",
-        "description": "Helsa és el nom de la primera embarcació on pujarà en Quim Casellas per entrar en contacte amb l'ofici de pescador. Acompanyat d'en Joan Massaguer, patró i pescador de l'embarcació, descobrirà els secrets de la pesca de tresmall i les propietats de la sèpia. També parlarà amb en Pere Estradera, president del Grup d'Acció Local Pesquer de la Costa Brava (GALP) per conèixer com s'organitzen els pescadors i les pescadores del nostre territori. I acabarà a la cuina preparant una recepta per llepar-nos els dits: 'ceviche' de sèpia amb llet de tigre, esponja de blat de moro i pols de quicos. ",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-28T22:03:21+01:00",
+        "stop": "2026-12-28T22:59:02+01:00",
+        "title": "Un dia inesperat",
+        "subtitle": "Un dia inesperat",
+        "description": "L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/2/1794823780121.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-28T10:45:19+01:00",
-        "stop": "2026-12-28T10:56:50+01:00",
-        "title": "Les Sisters",
-        "subtitle": "Benvinguts al planeta Gòtica",
-        "description": "La Wendy prepara un concert en directe per les xarxes socials del seu nou grup gòtic amb el Maxence. Per desempallegar-se de la Marine, li fa creure que torna al seu planeta d'origen, Gòtica, i que val més que surti de casa, que és la seva nau espacial, si no vol que el cap li exploti com una crispeta! Quan s'adona que la seva germana li pren el pèl, la Marine decideix sabotejar el suposat viatge intergalàctic.",
+        "start": "2026-12-28T21:22:52+01:00",
+        "stop": "2026-12-28T21:40:45+01:00",
+        "title": "One piece",
+        "subtitle": "Sense precedents! La sorprenent decisió de l'almirall Fujitora!",
+        "description": "Mentre els habitants de Dressrosa celebren la victòria contra en Doflamingo, en Jesús Burgess, dels pirates d'en Barbanegra, es burla de l'Ace davant d'en Sabo, que l'arremet amb ràbia. En una altra part de l'illa, en Fujitora li anuncia una decisió important al rei Riku.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-28T10:56:50+01:00",
-        "stop": "2026-12-28T11:08:26+01:00",
-        "title": "Les Sisters",
-        "subtitle": "La caça del monstre",
-        "description": "La Marine sent parlar del Terribilus, un monstre d'una pel·lícula per a adults. Sap que no existeix, però no se sap mai... Per no passar por busca la protecció de la seva germana gran. La Wendy veu que l'ha d'ajudar i li diu que és una caçadora de monstres professional i que pot ensenyar-li a ser-ho ella, també. Després d'un bon entrenament surten totes dues a buscar el Terribilus!",
+        "start": "2026-12-28T21:40:45+01:00",
+        "stop": "2026-12-28T21:59:08+01:00",
+        "title": "One piece",
+        "subtitle": "Una ona expansiva! La Pitjor Generació es posa en marxa!",
+        "description": "Les repercussions de la derrota d'en Doflamingo ressonen a tot el món. Les accions d'en Fujitora han deixat l'Armada en una mala posició i la Pitjor Generació entra en acció.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-28T10:09:02+01:00",
-        "stop": "2026-12-28T10:56:38+01:00",
-        "title": "This Is Art",
-        "subtitle": "Vergonya",
-        "description": "La vergonya té moltes cares i es disfressa de moltes maneres. Per Cyrano de Bergerac, té forma de nas. En el programa d'avui descobrirem que la vergonya, amb la seva capacitat particular per anul·lar la resta d'emocions, ha estat el motor d'una llarga llista d'obres d'art.I ho farem a través de la història del mateix Cyrano. El cèlebre personatge de la literatura universal serà el nostre protagonista; valent amb l'espasa i brillant amb la ploma, però incapaç de declarar l'amor a Roxanne per la vergonya que li provoca el seu nas. Amb Ramon Gener comprovarem les contradiccions que és capaç de generar aquesta emoció en l'art. Per què ens fa vergonya la nuesa, però, en canvi, la veiem com una cosa natural a 'Les senyoretes del carrer d'Avinyó', de Picasso?Al contrari que Cyrano, alguns van saber utilitzar el nas per fer riure i acabar amb la vergonya. Leo Bassi, reconegut bufó de fama internacional, ens explicarà com els pallassos han aconseguit transformar aquesta emoció en la millor arma contra les convencions socials. En realitat, deixar de banda la nostra timidesa (el nostre 'nas'), de vegades, resulta més complicat del que sembla. Repassarem la llista d'artistes que es van avergonyir de les seves pròpies creacions, com ara Berlioz o Bacon, i descobrirem amb Ramon Gener com l'art contemporani ha aconseguit deixar enrere la vergonya a través d'artistes que juguen a exposar la seva intimitat, com Tracey Emin. I és que evitar tenir la mateixa sort que Cyrano, que no es va atrevir mai a parlar d'amor a Roxanne, passa per fer una cosa que el nostre protagonista no va ser mai capaç de dur a terme: deixar enrere el nostre nas i arrencar-se la vergonya per poder, per fi, ser lliures. ",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-28T21:01:51+01:00",
+        "stop": "2026-12-28T21:35:22+01:00",
+        "title": "Jet lag",
+        "subtitle": "The End",
+        "description": "La relació entre la Sílvia i la Sofia passa per una greu crisi...El Santi confessa a la Carla que ja se sent preparat per mantenir relacions sexuals. La Carla s'angoixa: Anirà bé? Estaran a l'altura? Les expectatives es compliran?!!!L'Esther vol que l'Andreu parli d'home a home amb el seu fill de sis anys, el Josep Maria, i li expliqui tot el referent al despertar sexual.Actors convidats: Àurea Màrquez, Toni Gonzàlez, Eli Iranzo, Ramon Giné, Gemma Figueras i Gerard Serralabós",
+        "genre": "TELESÈRIE",
         "image": ""
       },
       {
-        "start": "2026-12-28T10:56:38+01:00",
-        "stop": "2026-12-28T11:25:04+01:00",
-        "title": "Òpera en texans",
-        "subtitle": "Rigoletto",
-        "description": "Ja la tenim aquí. 'La donna è mobile'. El 'hit' més famós de tota la història de la música, de 400 anys d'òpera. 'Òpera en texans' munta un karaoke popular al parc de la Ciutadella. També presenta la versió sorprenent que n'han fet els Pepet i Marieta. Però 'Rigoletto' és molt més que 'La donna è mobile'. És un drama colossal, el drama d'un pare esguerrat que fa tot el possible per defensar la seva filla. Una òpera magnífica que obliga Verdi a transformar la manera d'escriure les òperes.",
-        "genre": "ÒPERA",
+        "start": "2026-12-28T21:35:22+01:00",
+        "stop": "2026-12-28T22:07:32+01:00",
+        "title": "Jet lag",
+        "subtitle": "Projeccions",
+        "description": "Projeccions Guió: Lluís LlortTots, excepte la Carla, decideixen passar el cap de setmana junts amb les criatures a la muntanya però la seva intenció es veu frustrada per culpa del mal temps que farà que l'hagin de passar igualment junts però a casa. Les diferents maneres d'educar i les projeccions de cada família sobre els fills farà que el cap de setmana no sigui tan plàcid com havien previst.La Carla es prepara un càsting per una pel·lícula amb l'ajuda de la Diana.",
+        "genre": "TELESÈRIE",
         "image": ""
       }
     ],
