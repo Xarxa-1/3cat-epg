@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T22:13:30.409573+00:00",
+  "updated": "2026-12-28T02:10:02.403972+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-27T22:55:48+01:00",
-        "stop": "2026-12-28T00:29:48+01:00",
-        "title": "Pel·lícula",
-        "subtitle": "La mort de Guillem",
-        "description": "LA MORT DE GUILLEMProductores: Som*Batabat, Lastor Media i Suica Films, en coproducció amb TV3 i À Punt, 2020Direcció: Carlos Marques-MarcetGuionistes: Alfred Pérez-Fargas i Roger DanèsDirecció de fotografia: Àlex García MartínezMúsica original: TarquimIntèrprets: Pablo Molinero (Guillem Agulló-pare), Gloria March (Carme Salvador-mare), Jany Collado (Guillem Agulló-fill), Mar Linares (Betlem Agulló-germana), Bàrbara Calatayud (Carmina Agulló-germana), Xavi Giménez (Toni Montesinos), Diego Braguinsky (Virgilio Latorre), Jordi Bateller (Taxema Laullón), Carles Martínez (José María Morató) i Miguel León (Voro)Sinopsi:Guillem Agulló i Salvador, un jove de divuit anys militant de l'esquerra independentista i contra el feixisme, és assassinat d'una punyalada al cor per un grup de neonazis l'11 d'abril del 1993. Destrossats, els seus pares, Guillem i Carme, lluitaran perquè no es manipuli la mort del seu fill i perquè no sigui considerada fruit d'una simple baralla entre bandes. El camí, ple d'obstacles i amenaces i enmig d'una guerra bruta mediàtica, estarà a punt de destrossar la família, que haurà d'aprendre a viure fent el dol per la mort d'un fill mentre lluita per la seva memòria, una memòria que de mica en mica esdevé el símbol d'una causa que ells mai no haurien pensat encapçalar.'La mort de Guillem' compta amb el suport de la Conselleria d'Educació, Cultura i Esport de la Generalitat Valenciana, l'Institut Valencià de Cultura i l'Institut Català de les Empreses Culturals, així com amb la col·laboració d'IB3, la Conselleria de Participació, Transparència, Cooperació Democràtica de la Generalitat Valenciana i Verkami. ",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": ""
-      },
-      {
-        "start": "2026-12-28T00:29:48+01:00",
-        "stop": "2026-12-28T04:22:29+01:00",
+        "start": "2026-12-28T01:00:00+01:00",
+        "stop": "2026-12-28T04:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-28T04:00:00+01:00",
+        "stop": "2026-12-28T04:44:53+01:00",
+        "title": "Cava de Blues",
+        "subtitle": "Bullfrog Electric Blues Experience",
+        "description": "Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón & The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés & The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo & Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone & The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos & The Papa's Red Band-The Paparellos",
+        "genre": "JAZZ",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-27T23:00:00+01:00",
-        "stop": "2026-12-28T00:30:00+01:00",
+        "start": "2026-12-28T01:00:00+01:00",
+        "stop": "2026-12-28T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-28T00:30:00+01:00",
-        "stop": "2026-12-28T01:00:00+01:00",
+        "start": "2026-12-28T06:00:00+01:00",
+        "stop": "2026-12-28T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-27T23:05:05+01:00",
-        "stop": "2026-12-28T00:05:10+01:00",
+        "start": "2026-12-28T01:57:52+01:00",
+        "stop": "2026-12-28T03:52:11+01:00",
         "title": "Bàsquet",
-        "subtitle": "- Post Barça-R. Madrid / Lliga / J14",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "subtitle": "Barça-R. Madrid / Lliga / J14",
+        "description": "Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"
       },
       {
-        "start": "2026-12-28T00:05:10+01:00",
-        "stop": "2026-12-28T00:36:39+01:00",
-        "title": "Zona zàping",
-        "subtitle": "Resum de l'any 2026 (1ª part)",
-        "description": "En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
+        "start": "2026-12-28T03:52:11+01:00",
+        "stop": "2026-12-28T04:05:59+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-27T23:13:05+01:00",
-        "stop": "2026-12-27T23:23:51+01:00",
-        "title": "La tropa del corral",
-        "subtitle": "Festa grossa",
-        "description": "En Prince truca la Tropa perquè la Bertha s'ha quedat encallada a la gatonera. Mentre la Maggie, la Flo i en Jo corren a ajudar-la, en Clive i en Billy es queden a la granja per preparar la festa anual que celebren l'únic dia de l'any que el granger se'n va de la ciutat.",
+        "start": "2026-12-28T03:05:01+01:00",
+        "stop": "2026-12-28T03:15:01+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La cursa del plàtan",
+        "description": "A l'aventura poptàstica d'avui, la Mà Amiga ha construït un circuit d'obstacles temàtic dedicat als plàtans! Però, quan la Phoebe es posi competitiva, podran arribar junts a la meta, ella i el seu equip?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-27T23:23:51+01:00",
-        "stop": "2026-12-27T23:34:37+01:00",
-        "title": "La tropa del corral",
-        "subtitle": "Amb l'Esther en són sis",
-        "description": "L'Albert truca la Tropa per demanar ajuda, però qui agafa el telèfon és l'Esther, que es vol unir a l'equip perquè està impressionada amb les gestes heroiques del grup. La Tropa hi accedeix i li fan seguir unes normes molt estrictes, però l'ambient es tensa quan l'actuació de l'Esther supera la de la resta.",
+        "start": "2026-12-28T03:15:01+01:00",
+        "stop": "2026-12-28T03:25:01+01:00",
+        "title": "Pop, la ciutat de paper",
+        "subtitle": "La primera gran acampada",
+        "description": "A l'aventura poptàstica d'avui, la colla d'amics se'n van d'acampada! Al Zip no li fa gaire gràcia dormir en un lloc fosc lluny de casa, però no els hi diu als seus amics. Com més s'allunya de casa, més espantat està. Serà capaç de superar les seves pors?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-27T22:48:14+01:00",
-        "stop": "2026-12-27T23:31:43+01:00",
-        "title": "Els habitants de la fi del món",
-        "subtitle": "Portugal",
-        "description": "Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.",
+        "start": "2026-12-28T02:55:30+01:00",
+        "stop": "2026-12-28T04:24:22+01:00",
+        "title": "McCurry, la recerca del color",
+        "subtitle": "McCurry, la recerca del color",
+        "description": "SINOPSI McCURRY, THE PURSUIT OF COLORMcCURRY, LA RECERCA DEL COLOR'McCurry, la recerca del color' és el primer retrat íntim d'un dels narradors visuals més cèlebres dels nostres temps, molt conegut per la seva famosa fotografia de la noia afganesa. El documental descriu el recorregut vital i professional del fotògraf Steve McCurry, des d'una infància difícil i traumàtica fins que va descobrir la vocació de fotògraf que el va impulsar a viatjar pel món gairebé sempre sol, fent fotografies que descriuen la complexitat de la vida humana. Les entrevistes exclusives amb familiars, amics, col·legues i amb el mateix fotògraf, donen vida a les històries que hi ha darrere d'algunes de les fotografies més icòniques del segle XX.",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "image": "https://img.3cat.cat/multimedia/jpg/0/7/1714727331470.jpg"
       },
       {
-        "start": "2026-12-27T23:31:43+01:00",
-        "stop": "2026-12-28T00:15:53+01:00",
-        "title": "Ben Fogle: Retorn a la fi del món",
-        "subtitle": "Austràlia",
-        "description": "En Ben Fogle torna a la selva de Queensland per retrobar-se amb la Bette, una dona de vuitanta-un anys que viu sola envoltada de natura. Després d'una devastadora inundació, la Bette lluita per reconstruir la seva vida i la seva llar. Un relat de resiliència, amor per la natura i nous començaments fins i tot a la vellesa.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-28T04:24:22+01:00",
+        "stop": "2026-12-28T05:12:03+01:00",
+        "title": "La Renaixença",
+        "subtitle": "L'estetoscopi",
+        "description": "L'estetoscopi té dos punts de vista: l'estri que porten els metges penjats al coll com qui porta un collaret o aquell aparell que et posen a l'esquena o a la panxa que et fa fotre un salt de tan fred que està. Ens visita Ypnosi, un grup que a les xarxes es descriu com a post eroski psycho funk. No sabem què és, però semblen simpàtics. Interpreten 'La història', amb Arnau Tordera i Laia Glück. A 'Històries per passejar el gos', portem la Lluna a l'incendi del circ de Niterói (el Brasil), el 1961.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "oca1": [],
