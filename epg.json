@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T20:33:54.571182+00:00",
+  "updated": "2026-12-29T03:12:58.966744+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-28T21:00:00+01:00",
-        "stop": "2026-12-28T22:05:57+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "start": "2026-12-29T04:00:00+01:00",
+        "stop": "2026-12-29T04:46:17+01:00",
+        "title": "Cava de Blues",
+        "subtitle": "- Dusan's Flying Blues Band",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-28T22:05:57+01:00",
-        "stop": "2026-12-28T23:06:51+01:00",
-        "title": "El Foraster",
-        "subtitle": "Capafonts",
-        "description": "Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.",
-        "genre": "VARIETATS",
+        "start": "2026-12-29T04:46:17+01:00",
+        "stop": "2026-12-29T05:46:17+01:00",
+        "title": "Jazz a l'estudi",
+        "subtitle": "- Hat",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-28T21:00:00+01:00",
-        "stop": "2026-12-28T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-29T01:00:00+01:00",
+        "stop": "2026-12-29T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-28T23:00:00+01:00",
-        "stop": "2026-12-29T00:30:00+01:00",
+        "start": "2026-12-29T06:00:00+01:00",
+        "stop": "2026-12-29T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-28T21:34:28+01:00",
-        "stop": "2026-12-28T22:03:21+01:00",
-        "title": "Espòiler",
+        "start": "2026-12-29T04:12:51+01:00",
+        "stop": "2026-12-29T04:29:12+01:00",
+        "title": "3CatInfo Esports",
         "subtitle": "",
-        "description": "'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.",
-        "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       },
       {
-        "start": "2026-12-28T22:03:21+01:00",
-        "stop": "2026-12-28T22:59:02+01:00",
-        "title": "Un dia inesperat",
-        "subtitle": "Un dia inesperat",
-        "description": "L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.",
-        "genre": "DOCUMENTAL",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/2/1794823780121.jpg"
+        "start": "2026-12-29T04:29:12+01:00",
+        "stop": "2026-12-29T05:33:12+01:00",
+        "title": "Trial",
+        "subtitle": "Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026",
+        "description": "La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-28T21:22:52+01:00",
-        "stop": "2026-12-28T21:40:45+01:00",
-        "title": "One piece",
-        "subtitle": "Sense precedents! La sorprenent decisió de l'almirall Fujitora!",
-        "description": "Mentre els habitants de Dressrosa celebren la victòria contra en Doflamingo, en Jesús Burgess, dels pirates d'en Barbanegra, es burla de l'Ace davant d'en Sabo, que l'arremet amb ràbia. En una altra part de l'illa, en Fujitora li anuncia una decisió important al rei Riku.",
+        "start": "2026-12-29T03:55:14+01:00",
+        "stop": "2026-12-29T04:16:21+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Climatika",
+        "description": "En aquest episodi, Ladybug s'haurà d'enfrontar amb els terrorífics fenòmens atmosfèrics que és capaç de generar la temible Climatika, una noia rabiosa per haver perdut el concurs de noia del temps de la televisió i que l'Esfinx reclutarà per dur a terme la seva venjança contra els nostres superherois. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-28T21:40:45+01:00",
-        "stop": "2026-12-28T21:59:08+01:00",
-        "title": "One piece",
-        "subtitle": "Una ona expansiva! La Pitjor Generació es posa en marxa!",
-        "description": "Les repercussions de la derrota d'en Doflamingo ressonen a tot el món. Les accions d'en Fujitora han deixat l'Armada en una mala posició i la Pitjor Generació entra en acció.",
+        "start": "2026-12-29T04:16:21+01:00",
+        "stop": "2026-12-29T04:28:16+01:00",
+        "title": "La família Teixó-Guineu",
+        "subtitle": "El tresor de l'avi",
+        "description": "Quan era petit, l'avi guineu i el seu millor amic van amagar una capseta amb un tresor en un lloc secret del bosc. Per recordar-se'n, es van inventar un enigma amb tot de pistes molt ben pensades. L'avi ja no recorda què hi havia dins la capsa, però l'enigma, encara el pot recitar sencer. Aleshores, els nens se l'aprenen de memòria i surten a buscar el tresor de l'avi. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-28T21:01:51+01:00",
-        "stop": "2026-12-28T21:35:22+01:00",
-        "title": "Jet lag",
-        "subtitle": "The End",
-        "description": "La relació entre la Sílvia i la Sofia passa per una greu crisi...El Santi confessa a la Carla que ja se sent preparat per mantenir relacions sexuals. La Carla s'angoixa: Anirà bé? Estaran a l'altura? Les expectatives es compliran?!!!L'Esther vol que l'Andreu parli d'home a home amb el seu fill de sis anys, el Josep Maria, i li expliqui tot el referent al despertar sexual.Actors convidats: Àurea Màrquez, Toni Gonzàlez, Eli Iranzo, Ramon Giné, Gemma Figueras i Gerard Serralabós",
-        "genre": "TELESÈRIE",
-        "image": ""
+        "start": "2026-12-29T02:57:31+01:00",
+        "stop": "2026-12-29T04:22:14+01:00",
+        "title": "L'última filla",
+        "subtitle": "L'última filla",
+        "description": "Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/8/1769596048584.jpg"
       },
       {
-        "start": "2026-12-28T21:35:22+01:00",
-        "stop": "2026-12-28T22:07:32+01:00",
-        "title": "Jet lag",
-        "subtitle": "Projeccions",
-        "description": "Projeccions Guió: Lluís LlortTots, excepte la Carla, decideixen passar el cap de setmana junts amb les criatures a la muntanya però la seva intenció es veu frustrada per culpa del mal temps que farà que l'hagin de passar igualment junts però a casa. Les diferents maneres d'educar i les projeccions de cada família sobre els fills farà que el cap de setmana no sigui tan plàcid com havien previst.La Carla es prepara un càsting per una pel·lícula amb l'ajuda de la Diana.",
-        "genre": "TELESÈRIE",
-        "image": ""
+        "start": "2026-12-29T04:22:14+01:00",
+        "stop": "2026-12-29T05:09:27+01:00",
+        "title": "La Renaixença",
+        "subtitle": "La lligacama",
+        "description": "Sabeu que la lligacama servia per aguantar les mitges i mitjons de tothom durant l'edat mitjana? Fins al segle XX no eren elàstics i queien. Tot tan sensual com la imatge que en tenim avui dia. Dediquem el capítol a la lligacama. Ve a veure'ns Litus Ballbé, un exjugador professional d'hoquei herba que va decidir deixar-ho tot per ordenar-se capellà. Dels Jocs Olímpics de Londres 2012 a l'església. Sortim a passejar la Guspi fins al sisme de la Candelera. No anem gaire lluny, perquè va passar a Queralbs... però l'any 1428.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       }
     ],
     "oca1": [],
