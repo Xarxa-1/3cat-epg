@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T18:41:31.351698+00:00",
+  "updated": "2026-12-29T23:55:53.810920+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-29T19:09:36+01:00",
-        "stop": "2026-12-29T19:44:55+01:00",
-        "title": "Està passant",
-        "subtitle": "",
-        "description": "Coneixem la sentència del judici a Roger Espanyol, l'Andrés Fanjold és cocteler i la Judit és la Maria Dolors Martí, una ravera catalana.",
-        "genre": "GAGS. HUMOR",
-        "image": "https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"
+        "start": "2026-12-30T00:31:57+01:00",
+        "stop": "2026-12-30T02:12:24+01:00",
+        "title": "Concert",
+        "subtitle": "- Concert 'Llach - Gener 76'",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-29T19:44:55+01:00",
-        "stop": "2026-12-29T21:00:00+01:00",
-        "title": "Gala de les estrelles del futbol català",
-        "subtitle": "Gala de les Estrelles del Futbol Català 2026",
-        "description": "14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1797939556849.jpg"
+        "start": "2026-12-30T02:12:24+01:00",
+        "stop": "2026-12-30T03:02:33+01:00",
+        "title": "La Renaixença",
+        "subtitle": "- Millors moments - setmana 3",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-29T18:30:00+01:00",
-        "stop": "2026-12-29T20:00:00+01:00",
+        "start": "2026-12-30T00:30:00+01:00",
+        "stop": "2026-12-30T01:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-29T20:00:00+01:00",
-        "stop": "2026-12-29T21:00:00+01:00",
+        "start": "2026-12-30T01:00:00+01:00",
+        "stop": "2026-12-30T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,77 +83,67 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-29T19:00:00+01:00",
-        "stop": "2026-12-29T20:25:00+01:00",
-        "title": "Tot Costa",
-        "subtitle": "El Barça torna a la feina amb el dubte de Joan Garcia",
-        "description": "El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+        "start": "2026-12-30T00:15:16+01:00",
+        "stop": "2026-12-30T01:22:09+01:00",
+        "title": "Gales esportives",
+        "subtitle": "Gala de les Estrelles del Futbol Català 2026",
+        "description": "14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1797939556849.jpg"
       },
       {
-        "start": "2026-12-29T20:25:00+01:00",
-        "stop": "2026-12-29T21:22:59+01:00",
-        "title": "Bàsquet",
-        "subtitle": "Kids&Us Manresa-Balkan Botevgrad / Eurocup / J12",
-        "description": "El conjunt del Bages defensa la quarta posició del grup, l'última que permet la classificació per als vuitens. Els manresans tenen 5 victòries i 6 derrotes. El Balkan Botevgrad només ha guanyat 2 partits i és el cuer. A Bulgària, els catalans van guanyar 65-76.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
+        "start": "2026-12-30T01:22:09+01:00",
+        "stop": "2026-12-30T01:38:56+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-29T18:39:15+01:00",
-        "stop": "2026-12-29T19:56:06+01:00",
-        "title": "Bojos pel surf",
-        "subtitle": "Bojos pel surf",
-        "description": "BOJOS PEL SURF (Surf's up)Pel·lícula d'animació que explica la història d'una competició de surf entre pingüins. Cody és un pingüí adolescent que competirà per primer cop de manera professional. Cody deixa la seva família per viatjar a l'illa de Pen Gu. Pel camí coneix diversos pingüins, tots relacionats amb el món del surf professional.Idioma versió original: anglèsProducció: Columbia Pictures, 2007 (Estats Units)Direció: Chris Buck i Ash BrannonDurada: 81 minutsGuió: Lisa Addario, Christian Darren, Don Rhymer i Joe SyracuseMúsica: Mychael DannaLlarg-metratge d'animació",
-        "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1787823614361.jpg"
+        "start": "2026-12-30T00:46:51+01:00",
+        "stop": "2026-12-30T01:07:30+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "El concurs cocogàtor",
+        "description": "El Chris proposa als membres de l'equip que distingeixin entre el cocodril i l'al·ligàtor, i llavors els dos germans en diuen les principals diferències. Però com que ningú no sap explicar per quin motiu tenen aquestes diferències, l'equip organitza una competició. Es divideixen en dos equips, un que investigui els cocodrils i l'altre els al·ligàtors, per descobrir quins motius expliquen les diferències entre aquests dos animals tan semblants.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       },
       {
-        "start": "2026-12-29T19:56:06+01:00",
-        "stop": "2026-12-29T20:17:03+01:00",
-        "title": "InfoK",
-        "subtitle": "ESPECIAL PAU CASALS",
-        "description": "'InfoK' és un informatiu diari infantil i juvenil que s'emet de dilluns a dijous a les 20.00 h. pel Super3, el canal infantil de Televisió de Catalunya, amb una durada de 15 minuts. Està en antena des del 23 d'abril de l'any 2001. Es tracta de la primera iniciativa d'aquest gènere a la televisió catalana i espanyola, inspirada en l'experiència de dos programes molt solvents i de llarga trajectòria com són 'Newsround', de la BBC, i 'Jeugdjournaal' de la cadena holandesa NOS.Les notícies que apareixen a l'InfoK intenten explicar: 1. Què passa al món? 2. Què passa al món dels nens? 3. Què fan els nens. Els continguts es presenten en format de peces breus -les notícies d'actualitat o semiactualitat d'interès per a l'audiència infantil- i en format de reportatge -informacions més elaborades que incorporen un tractament de postproducció i musical més treballat-. Hi ha algunes seccions diàries, com els clips, que són notícies breus i curioses, la previsió meteorològica i el tancament musical. També hi ha d'altres reportatges que tractem amb una certa periodicitat, com les recomanacions de llibres, les propostes d'activitats per fer durant el cap de setmana, les notícies explicades per l'anomenat nen-reporter i les crides a la participació (que inclouen enviament de fotos, vídeos o textos per part dels telespectadors). Equip:Direcció i presentació: Núria VilanovaProducció: Núria ViolanRealització: Marta TobajasCap d'edició: Jordi AguileraRedacció: Anna Arboix, Alaaddine Azzouzi, Nuria Casals, Oriol Company i Miquel PirisAjudant de realització: Javi GascónPostproducció vídeo: Lluís Xufré i Bep DomínguezGrafisme: Pep PresasProducció Executiva: Blanca Cot",
-        "genre": "INFORMATIU DIÀRI",
+        "start": "2026-12-30T01:07:30+01:00",
+        "stop": "2026-12-30T01:27:23+01:00",
+        "title": "Viatges Pokémon",
+        "subtitle": "Donant suport a l’heroi local!",
+        "description": "Ara que la família de la Lylia torna a estar reunida, l'Ash, el Goh i la Chloe els acompanyen a casa seva, a Alola. La visita dona a l'Ash l'oportunitat de demostrar com han millorat les seves habilitats des que es va convertir en el campió de la regió: han organitzat un Battle Royale, i el professor Kukui, el Gladio i el Kiawe seran els seus oponents! El combat és intens i l'Estadi Royale és ple de gent que anima l'Ash i li desitja molt èxit en el pròxim torneig dels Vuit Mestres. Després del combat, l'Ash se'n va a la platja, on ben aviat es troba amb el professor Kokui i el Tapu Koko. El guardià de l'illa mostra a l'Ash el seu suport i el nostre heroi promet esforçar-s'hi al màxim! ",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-29T19:10:50+01:00",
-        "stop": "2026-12-29T20:01:08+01:00",
-        "title": "This Is Art",
-        "subtitle": "Emoció",
-        "description": "En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
+        "start": "2026-12-30T00:36:45+01:00",
+        "stop": "2026-12-30T01:36:13+01:00",
+        "title": "Pau Casals, l'home que va fer sentir el silenci",
+        "subtitle": "Pau Casals, l'home que va fer sentir el silenci",
+        "description": "'Pau Casals, l'home que va fer sentir el silenci' (2011), un documental de RBA Audiovisuales en coproducció amb TELEVISIÓ DE CATALUNYA i amb la col·laboració de Fundació Pau Casals, Memorial Democràtic i l'ICEC. Va fer sonar la música més sublim i la va fer callar allà on la pau, la justícia i la llibertat no eren respectades. La música no podia elevar els esperits mentre la gent patia, era humiliada o moria. Però, ¿podia potser donar una llum d'esperança, l'esperança que un món millor és possible?Pau Casals va ser un músic importantíssim, que ocupa un lloc molt destacat a la història de la música. Però també va ser un símbol perquè va encarnar com ningú i abans que tots la figura de l'artista compromès. Ho va fer fins al punt de sacrificar el seu art, de fer callar la música durant anys i fer sentir un silenci que va ser eloqüent com un clam de llibertat.Pau Casals va viure convençut que la música podia portar a un món millor, més fraternal i just. Un món nou que la realitat del segle més violent de la història va negar-li un cop i un altre. La lluita entre aquest ideal esperançat i aquesta realitat dolorosa va ser la vida de Pau Casals. En ella se centra aquest documental, fet amb la col·laboració de la Fundació Pau Casals, la participació directa de la viuda del mestre, Marta Casals Istomin, testimonis de grans músics i una detallada documentació que presenta materials poc coneguts dels arxius personals, alguns fins ara inèdits.Producció executiva: Jordi Sellas i Francisco Vargas EcheverríaProducció executiva TVC: Jordi Ambròs Producció: Susanna AlcorizaProducció delegada TVC: Ruth Llòria Direcció i guió: Jaume BoixAssessorament històric: Núria BallesterRealització: Miguel E. LópezDirecció de producció: Cristina BoschDirecció de fotografia: Raül FabregatMúsics: Eulàlia Subirà, Marina González, Bruna González, Minerva Comerma, Helena Castells, Gemma Dalmau, Clara Dalmau, Pere Puertas, Quim Puertas, Pau Codina, Jordi Claret i Fe",
         "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-29T20:01:08+01:00",
-        "stop": "2026-12-29T20:29:50+01:00",
-        "title": "Tot torna",
-        "subtitle": "1988",
-        "description": "Repassem el 1988, l'any que se celebra el mil·lenari de Catalunya, Jordi Pujol s'enfronta a uns manifestants a Santa Coloma de Gramenet i els jugadors del Barça intenten fer fora Josep Lluís Núñez. Mentrestant, al 'Bona cuina', entre rimes d'en Pastallé, apareix, així tot d'una, Ferran Adrià, el cuiner.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-30T01:36:13+01:00",
+        "stop": "2026-12-30T03:07:14+01:00",
+        "title": "Sagrada família, el repte de Gaudí",
+        "subtitle": "Sagrada Família, el repte de Gaudí",
+        "description": "Sagrada Família, el repte de Gaudí (2022), una producción de Produccions Quart en coproducció amb Atomis Media i Gedeon Programmes, amb la participació de Televisió de Catalunya, Arte, M+, Tourespaña, i el suport de l'ICEC.Dirigit per Marc Jampolsky, reconegut internacionalment pels seus documentals sobre grans monuments històrics com Versalles o el Vaticà, 'Sagrada Família, el repte de Gaudí' relata la desmesura artística de Gaudí en la recta final de la construcció del temple, l'únic del món començat al segle XIX que encara es continua aixecant al XX. Equip:Direcció: Marc JampolskyGuió: Marc Jampolsky i Marie ThiryRealització: Raul FernándezProducció: Abigaïl Schaaff, Isavel Raventós, Stephane MillereProducció executiva TV3: Jordi Ambròs HortensiEdició continguts TV3: Montse Armengou MartínRealització TV3: Jacob Peña GómezProducció delegada TV3: Daniel Barea DelgadoDirector de fotografia: Raul FernándezMuntatge: Giller PerruDirector de producció: Rejané Gay, Diane Riethof i Jorge VelascoMúsica: Bruno CourtinLingüista: David ArnauGrafisme: Christophe DentinVeu en off: Luis Posadas",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/3/1730743738033.jpg"
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [
-      {
-        "start": "2026-12-29T18:59:50+01:00",
-        "stop": "2026-12-29T20:30:00+01:00",
-        "title": "Tot Costa",
-        "subtitle": "",
-        "description": "El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
-      }
-    ],
+    "oca3": [],
     "oca4": []
   }
 }
