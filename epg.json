@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T03:12:58.966744+00:00",
+  "updated": "2026-12-29T11:00:01.684989+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-29T04:00:00+01:00",
-        "stop": "2026-12-29T04:46:17+01:00",
-        "title": "Cava de Blues",
-        "subtitle": "- Dusan's Flying Blues Band",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      },
-      {
-        "start": "2026-12-29T04:46:17+01:00",
-        "stop": "2026-12-29T05:46:17+01:00",
-        "title": "Jazz a l'estudi",
-        "subtitle": "- Hat",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-29T01:00:00+01:00",
-        "stop": "2026-12-29T06:00:00+01:00",
+        "start": "2026-12-29T10:00:00+01:00",
+        "stop": "2026-12-29T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +52,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-29T06:00:00+01:00",
-        "stop": "2026-12-29T07:00:00+01:00",
+        "start": "2026-12-29T12:00:00+01:00",
+        "stop": "2026-12-29T12:25:32+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-29T10:00:00+01:00",
+        "stop": "2026-12-29T12:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-29T12:00:00+01:00",
+        "stop": "2026-12-29T14:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-29T04:12:51+01:00",
-        "stop": "2026-12-29T04:29:12+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-29T11:30:47+01:00",
+        "stop": "2026-12-29T12:11:00+01:00",
+        "title": "La Mar de Bé",
+        "subtitle": "Nova Gacela",
+        "description": "Són les set del matí i les embarcacions naveguen mar endins fins arribar al calador de Sant Sebastià, un dels més emblemàtics de la costa catalana, per capturar l'espècie de referència de Palamós: la gamba. Per en Quim serà un autèntic dia de pesca, amb vent, soroll i mala mar, al costat d'en Conrad Massaguer, patró i armador de la Nova Gacela. El xef viurà tot el procés de la pesca de la gamba: des de la captura fins a la venda a la llotja. També visitarà el Museu de la Pesca de Palamós i ens ensenyarà a cuinar una recepta molt coneguda de l'històric cuiner Santi Santamaria: ravioli de gamba amb tàrtar de ceps i el seu pil-pil. ",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-29T04:29:12+01:00",
-        "stop": "2026-12-29T05:33:12+01:00",
-        "title": "Trial",
-        "subtitle": "Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026",
-        "description": "La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.",
+        "start": "2026-12-29T12:11:00+01:00",
+        "stop": "2026-12-29T15:10:27+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
+        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-29T03:55:14+01:00",
-        "stop": "2026-12-29T04:16:21+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Climatika",
-        "description": "En aquest episodi, Ladybug s'haurà d'enfrontar amb els terrorífics fenòmens atmosfèrics que és capaç de generar la temible Climatika, una noia rabiosa per haver perdut el concurs de noia del temps de la televisió i que l'Esfinx reclutarà per dur a terme la seva venjança contra els nostres superherois. ",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
-        "image": ""
+        "start": "2026-12-29T11:44:43+01:00",
+        "stop": "2026-12-29T13:00:40+01:00",
+        "title": "Col·legues al bosc",
+        "subtitle": "Col·legues al bosc",
+        "description": "COL·LEGUES AL BOSC (Open season)Idioma versió original: anglèsProducció: Sony Pictures, 2006 (Estats Units)Direcció: Roger Allers, Jill Culton i Anthony StacchiDurada: 85 minutsGuió: Steve Bencich i Ron J. FriedmanMúsica: Ramin DjawadiPel·lícula d'animacióBoog és un ós domesticat que viu amb Beth, la dona que se'n cuida. Boog, malgrat que no viu al bosc amb els altres óssos, és feliç, però tot canvia quan coneix Elliot, un cérvol salvatge molt xerraire a qui un caçador ha deixat sense una de les seves banyes.",
+        "genre": "PEL·LÍCULA / TELEFILM",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1787740762859.jpg"
       },
       {
-        "start": "2026-12-29T04:16:21+01:00",
-        "stop": "2026-12-29T04:28:16+01:00",
-        "title": "La família Teixó-Guineu",
-        "subtitle": "El tresor de l'avi",
-        "description": "Quan era petit, l'avi guineu i el seu millor amic van amagar una capseta amb un tresor en un lloc secret del bosc. Per recordar-se'n, es van inventar un enigma amb tot de pistes molt ben pensades. L'avi ja no recorda què hi havia dins la capsa, però l'enigma, encara el pot recitar sencer. Aleshores, els nens se l'aprenen de memòria i surten a buscar el tresor de l'avi. ",
+        "start": "2026-12-29T13:00:40+01:00",
+        "stop": "2026-12-29T13:23:05+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "A la recerca del fantasma del gegant",
+        "description": "Els membres de la Lliga de Detectius Júnior ajuden a trobar una gateta que s'ha perdut. Sense voler es converteixen en els testimonis d'una coartada en un cas d'assassinat. El sospitós diu que va veure un home gegant que ningú més ha vist.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-29T02:57:31+01:00",
-        "stop": "2026-12-29T04:22:14+01:00",
-        "title": "L'última filla",
-        "subtitle": "L'última filla",
-        "description": "Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/8/1769596048584.jpg"
+        "start": "2026-12-29T11:31:29+01:00",
+        "stop": "2026-12-29T12:08:48+01:00",
+        "title": "QuèQui",
+        "subtitle": "Caçadors de meteorits",
+        "description": "Els meteorits són una amenaça per a la nostra civilització, però alhora contenen molècules essencials per a la vida. En buscarem al cel, al desert i a les teulades de les masies.",
+        "genre": "ALTRES",
+        "image": ""
       },
       {
-        "start": "2026-12-29T04:22:14+01:00",
-        "stop": "2026-12-29T05:09:27+01:00",
-        "title": "La Renaixença",
-        "subtitle": "La lligacama",
-        "description": "Sabeu que la lligacama servia per aguantar les mitges i mitjons de tothom durant l'edat mitjana? Fins al segle XX no eren elàstics i queien. Tot tan sensual com la imatge que en tenim avui dia. Dediquem el capítol a la lligacama. Ve a veure'ns Litus Ballbé, un exjugador professional d'hoquei herba que va decidir deixar-ho tot per ordenar-se capellà. Dels Jocs Olímpics de Londres 2012 a l'església. Sortim a passejar la Guspi fins al sisme de la Candelera. No anem gaire lluny, perquè va passar a Queralbs... però l'any 1428.",
+        "start": "2026-12-29T12:08:48+01:00",
+        "stop": "2026-12-29T12:39:12+01:00",
+        "title": "Quan arribin els marcians",
+        "subtitle": "La fi de l'amor i Koko-Jean Davis",
+        "description": "REPORTATGE: LA FI DE L'AMOR?En aquest planeta ja tot pot convertir-se en un bé de consum, un producte d'usar i tirar, també l'amor. La tecnologia ens fa més evident que mai que tenim moltíssima oferta per triar, hi ha qui comença témer que alguns ja no sàpiguen com enamorar-se. Ens situem amb un podcast especial de 'Les Golfes' en què Júlia Bacardit i Anna Pazos ens comparteixen lectures. L'artista visual Nataly Prada ens comparteix el seu projecte 'Match Gold', un documental creatiu sorgit a partir de crear-se nou perfils diferents al Tinder. L'assaig poètic de Pol Guasch, el premiat 'La part del foc' evoca l'amor, en diàleg amb les idees del pensador francès Maurice Blanchot. Amb tots ells mirem d'entendre com estimem ara mateix i si ho podrem continuar fent durant gaire temps més.L'ABDUCCIÓ: KOKO-JEAN DAVIS La que va ser cantant dels Excitements, Koko-Jean Davis, arriba amb les seves millors gales a la nau marciana amb un seguit de concerts que portarà el quartet a Barcelona el 10, a Tarragona el 17 i a Lleida el 18 de desembre. CAP DE SETMANA A LA TERRA  Les propostes d'aquesta setmana són: &bull;Concert de Lluc Casares Septet a la Nova Jazz Cava de Terrassa el 3 de desembre.&bull;Festival d'audiovisual per a joves 'Reteena'. Diversos espais, Barcelona, del 4 al 12 de desembre. &bull;Exposició 'MIAS. The making of making (architecture)'. Disseny Hub, Barcelona. Fins al 9 de gener. &bull;Pel·lícula 'Sis dies corrents', dirigida per Neus Ballús. ",
         "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "image": "https://statics.ccma.cat/multimedia/jpg/2/9/1506511873092.jpg"
       }
     ],
     "oca1": [],
