@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T11:00:01.684989+00:00",
+  "updated": "2026-12-29T18:41:31.351698+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-29T10:00:00+01:00",
-        "stop": "2026-12-29T12:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-29T19:09:36+01:00",
+        "stop": "2026-12-29T19:44:55+01:00",
+        "title": "Està passant",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "Coneixem la sentència del judici a Roger Espanyol, l'Andrés Fanjold és cocteler i la Judit és la Maria Dolors Martí, una ravera catalana.",
+        "genre": "GAGS. HUMOR",
+        "image": "https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"
       },
       {
-        "start": "2026-12-29T12:00:00+01:00",
-        "stop": "2026-12-29T12:25:32+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2026-12-29T19:44:55+01:00",
+        "stop": "2026-12-29T21:00:00+01:00",
+        "title": "Gala de les estrelles del futbol català",
+        "subtitle": "Gala de les Estrelles del Futbol Català 2026",
+        "description": "14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1797939556849.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-29T10:00:00+01:00",
-        "stop": "2026-12-29T12:00:00+01:00",
+        "start": "2026-12-29T18:30:00+01:00",
+        "stop": "2026-12-29T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-29T12:00:00+01:00",
-        "stop": "2026-12-29T14:00:00+01:00",
+        "start": "2026-12-29T20:00:00+01:00",
+        "stop": "2026-12-29T21:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,67 +83,77 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-29T11:30:47+01:00",
-        "stop": "2026-12-29T12:11:00+01:00",
-        "title": "La Mar de Bé",
-        "subtitle": "Nova Gacela",
-        "description": "Són les set del matí i les embarcacions naveguen mar endins fins arribar al calador de Sant Sebastià, un dels més emblemàtics de la costa catalana, per capturar l'espècie de referència de Palamós: la gamba. Per en Quim serà un autèntic dia de pesca, amb vent, soroll i mala mar, al costat d'en Conrad Massaguer, patró i armador de la Nova Gacela. El xef viurà tot el procés de la pesca de la gamba: des de la captura fins a la venda a la llotja. També visitarà el Museu de la Pesca de Palamós i ens ensenyarà a cuinar una recepta molt coneguda de l'històric cuiner Santi Santamaria: ravioli de gamba amb tàrtar de ceps i el seu pil-pil. ",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-29T19:00:00+01:00",
+        "stop": "2026-12-29T20:25:00+01:00",
+        "title": "Tot Costa",
+        "subtitle": "El Barça torna a la feina amb el dubte de Joan Garcia",
+        "description": "El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
       },
       {
-        "start": "2026-12-29T12:11:00+01:00",
-        "stop": "2026-12-29T15:10:27+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
-        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
+        "start": "2026-12-29T20:25:00+01:00",
+        "stop": "2026-12-29T21:22:59+01:00",
+        "title": "Bàsquet",
+        "subtitle": "Kids&Us Manresa-Balkan Botevgrad / Eurocup / J12",
+        "description": "El conjunt del Bages defensa la quarta posició del grup, l'última que permet la classificació per als vuitens. Els manresans tenen 5 victòries i 6 derrotes. El Balkan Botevgrad només ha guanyat 2 partits i és el cuer. A Bulgària, els catalans van guanyar 65-76.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-29T11:44:43+01:00",
-        "stop": "2026-12-29T13:00:40+01:00",
-        "title": "Col·legues al bosc",
-        "subtitle": "Col·legues al bosc",
-        "description": "COL·LEGUES AL BOSC (Open season)Idioma versió original: anglèsProducció: Sony Pictures, 2006 (Estats Units)Direcció: Roger Allers, Jill Culton i Anthony StacchiDurada: 85 minutsGuió: Steve Bencich i Ron J. FriedmanMúsica: Ramin DjawadiPel·lícula d'animacióBoog és un ós domesticat que viu amb Beth, la dona que se'n cuida. Boog, malgrat que no viu al bosc amb els altres óssos, és feliç, però tot canvia quan coneix Elliot, un cérvol salvatge molt xerraire a qui un caçador ha deixat sense una de les seves banyes.",
+        "start": "2026-12-29T18:39:15+01:00",
+        "stop": "2026-12-29T19:56:06+01:00",
+        "title": "Bojos pel surf",
+        "subtitle": "Bojos pel surf",
+        "description": "BOJOS PEL SURF (Surf's up)Pel·lícula d'animació que explica la història d'una competició de surf entre pingüins. Cody és un pingüí adolescent que competirà per primer cop de manera professional. Cody deixa la seva família per viatjar a l'illa de Pen Gu. Pel camí coneix diversos pingüins, tots relacionats amb el món del surf professional.Idioma versió original: anglèsProducció: Columbia Pictures, 2007 (Estats Units)Direció: Chris Buck i Ash BrannonDurada: 81 minutsGuió: Lisa Addario, Christian Darren, Don Rhymer i Joe SyracuseMúsica: Mychael DannaLlarg-metratge d'animació",
         "genre": "PEL·LÍCULA / TELEFILM",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1787740762859.jpg"
+        "image": "https://img.3cat.cat/multimedia/jpg/1/6/1787823614361.jpg"
       },
       {
-        "start": "2026-12-29T13:00:40+01:00",
-        "stop": "2026-12-29T13:23:05+01:00",
-        "title": "El detectiu Conan",
-        "subtitle": "A la recerca del fantasma del gegant",
-        "description": "Els membres de la Lliga de Detectius Júnior ajuden a trobar una gateta que s'ha perdut. Sense voler es converteixen en els testimonis d'una coartada en un cas d'assassinat. El sospitós diu que va veure un home gegant que ningú més ha vist.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-29T19:56:06+01:00",
+        "stop": "2026-12-29T20:17:03+01:00",
+        "title": "InfoK",
+        "subtitle": "ESPECIAL PAU CASALS",
+        "description": "'InfoK' és un informatiu diari infantil i juvenil que s'emet de dilluns a dijous a les 20.00 h. pel Super3, el canal infantil de Televisió de Catalunya, amb una durada de 15 minuts. Està en antena des del 23 d'abril de l'any 2001. Es tracta de la primera iniciativa d'aquest gènere a la televisió catalana i espanyola, inspirada en l'experiència de dos programes molt solvents i de llarga trajectòria com són 'Newsround', de la BBC, i 'Jeugdjournaal' de la cadena holandesa NOS.Les notícies que apareixen a l'InfoK intenten explicar: 1. Què passa al món? 2. Què passa al món dels nens? 3. Què fan els nens. Els continguts es presenten en format de peces breus -les notícies d'actualitat o semiactualitat d'interès per a l'audiència infantil- i en format de reportatge -informacions més elaborades que incorporen un tractament de postproducció i musical més treballat-. Hi ha algunes seccions diàries, com els clips, que són notícies breus i curioses, la previsió meteorològica i el tancament musical. També hi ha d'altres reportatges que tractem amb una certa periodicitat, com les recomanacions de llibres, les propostes d'activitats per fer durant el cap de setmana, les notícies explicades per l'anomenat nen-reporter i les crides a la participació (que inclouen enviament de fotos, vídeos o textos per part dels telespectadors). Equip:Direcció i presentació: Núria VilanovaProducció: Núria ViolanRealització: Marta TobajasCap d'edició: Jordi AguileraRedacció: Anna Arboix, Alaaddine Azzouzi, Nuria Casals, Oriol Company i Miquel PirisAjudant de realització: Javi GascónPostproducció vídeo: Lluís Xufré i Bep DomínguezGrafisme: Pep PresasProducció Executiva: Blanca Cot",
+        "genre": "INFORMATIU DIÀRI",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-29T11:31:29+01:00",
-        "stop": "2026-12-29T12:08:48+01:00",
-        "title": "QuèQui",
-        "subtitle": "Caçadors de meteorits",
-        "description": "Els meteorits són una amenaça per a la nostra civilització, però alhora contenen molècules essencials per a la vida. En buscarem al cel, al desert i a les teulades de les masies.",
-        "genre": "ALTRES",
+        "start": "2026-12-29T19:10:50+01:00",
+        "stop": "2026-12-29T20:01:08+01:00",
+        "title": "This Is Art",
+        "subtitle": "Emoció",
+        "description": "En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2026-12-29T12:08:48+01:00",
-        "stop": "2026-12-29T12:39:12+01:00",
-        "title": "Quan arribin els marcians",
-        "subtitle": "La fi de l'amor i Koko-Jean Davis",
-        "description": "REPORTATGE: LA FI DE L'AMOR?En aquest planeta ja tot pot convertir-se en un bé de consum, un producte d'usar i tirar, també l'amor. La tecnologia ens fa més evident que mai que tenim moltíssima oferta per triar, hi ha qui comença témer que alguns ja no sàpiguen com enamorar-se. Ens situem amb un podcast especial de 'Les Golfes' en què Júlia Bacardit i Anna Pazos ens comparteixen lectures. L'artista visual Nataly Prada ens comparteix el seu projecte 'Match Gold', un documental creatiu sorgit a partir de crear-se nou perfils diferents al Tinder. L'assaig poètic de Pol Guasch, el premiat 'La part del foc' evoca l'amor, en diàleg amb les idees del pensador francès Maurice Blanchot. Amb tots ells mirem d'entendre com estimem ara mateix i si ho podrem continuar fent durant gaire temps més.L'ABDUCCIÓ: KOKO-JEAN DAVIS La que va ser cantant dels Excitements, Koko-Jean Davis, arriba amb les seves millors gales a la nau marciana amb un seguit de concerts que portarà el quartet a Barcelona el 10, a Tarragona el 17 i a Lleida el 18 de desembre. CAP DE SETMANA A LA TERRA  Les propostes d'aquesta setmana són: &bull;Concert de Lluc Casares Septet a la Nova Jazz Cava de Terrassa el 3 de desembre.&bull;Festival d'audiovisual per a joves 'Reteena'. Diversos espais, Barcelona, del 4 al 12 de desembre. &bull;Exposició 'MIAS. The making of making (architecture)'. Disseny Hub, Barcelona. Fins al 9 de gener. &bull;Pel·lícula 'Sis dies corrents', dirigida per Neus Ballús. ",
+        "start": "2026-12-29T20:01:08+01:00",
+        "stop": "2026-12-29T20:29:50+01:00",
+        "title": "Tot torna",
+        "subtitle": "1988",
+        "description": "Repassem el 1988, l'any que se celebra el mil·lenari de Catalunya, Jordi Pujol s'enfronta a uns manifestants a Santa Coloma de Gramenet i els jugadors del Barça intenten fer fora Josep Lluís Núñez. Mentrestant, al 'Bona cuina', entre rimes d'en Pastallé, apareix, així tot d'una, Ferran Adrià, el cuiner.",
         "genre": "ALTRES",
-        "image": "https://statics.ccma.cat/multimedia/jpg/2/9/1506511873092.jpg"
+        "image": ""
       }
     ],
     "oca1": [],
     "oca2": [],
-    "oca3": [],
+    "oca3": [
+      {
+        "start": "2026-12-29T18:59:50+01:00",
+        "stop": "2026-12-29T20:30:00+01:00",
+        "title": "Tot Costa",
+        "subtitle": "",
+        "description": "El Barça ja prepara el derbi de dissabte contra l'Espanyol, avui ha tornat a la feina amb el dubte de Joan Garcia. El porter s'ha exercitat amb màscara i la seva presència al partit és una incògnita. En parlem amb el Miguel Rico, la Mireia Ruiz i el Gerard Autet. A més, prèvia del Catgas – Barça amb Uri Santos i Miquel Feixas i entrevista a Dani Miret i Moncho Fernández",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"
+      }
+    ],
     "oca4": []
   }
 }
