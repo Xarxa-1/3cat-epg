@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T04:51:20.055307+00:00",
+  "updated": "2026-12-30T12:30:00.445831+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-30T05:51:00+01:00",
-        "stop": "2026-12-30T05:53:25+01:00",
-        "title": "Videoclips catalans",
-        "subtitle": "- Júlia Blum - Encara he de cagar-la més",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-30T13:22:58+01:00",
+        "stop": "2026-12-30T13:59:53+01:00",
+        "title": "Gent de Primera",
+        "subtitle": "Quan el lloc et transforma",
+        "description": "Com s'adapta el sector primari als nous temps? Coneixem una granja altament tecnificada que fa burrates... però catalanes! Al Delta, una espècie invasora és ara un plat gurmet; al Maresme, una planta vinguda de lluny s'ha habituat al nostre clima; al Gironès fan renéixer horts centenaris, i al Pallars Sobirà, les estacions mouen el ramat.",
+        "genre": "ALTRES",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/4/1788948305645.jpg"
       },
       {
-        "start": "2026-12-30T05:53:25+01:00",
-        "stop": "2026-12-30T05:55:42+01:00",
-        "title": "Videoclips catalans",
-        "subtitle": "- Magalí Sare - Inframon",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-30T13:59:53+01:00",
+        "stop": "2026-12-30T14:30:06+01:00",
+        "title": "Telenotícies comarques",
+        "subtitle": "",
+        "description": "",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-30T01:00:00+01:00",
-        "stop": "2026-12-30T06:00:00+01:00",
+        "start": "2026-12-30T12:00:00+01:00",
+        "stop": "2026-12-30T14:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,73 +72,73 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-30T06:00:00+01:00",
-        "stop": "2026-12-30T07:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-30T14:00:00+01:00",
+        "stop": "2026-12-30T14:30:00+01:00",
+        "title": "Telenotícies comarques",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-30T06:15:45+01:00",
-        "stop": "2026-12-30T06:49:09+01:00",
-        "title": "E3",
-        "subtitle": "T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord",
-        "description": "Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.",
-        "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1719825714219.jpg"
+        "start": "2026-12-30T13:09:31+01:00",
+        "stop": "2026-12-30T14:17:18+01:00",
+        "title": "Gales esportives",
+        "subtitle": "Gala de les Estrelles del Futbol Català 2026",
+        "description": "14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1797939556849.jpg"
       },
       {
-        "start": "2026-12-30T06:49:09+01:00",
-        "stop": "2026-12-30T07:05:12+01:00",
-        "title": "3CatInfo Esports",
-        "subtitle": "",
-        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
+        "start": "2026-12-30T14:17:18+01:00",
+        "stop": "2026-12-30T14:53:59+01:00",
+        "title": "Billar a 3 bandes",
+        "subtitle": "Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 2a final",
+        "description": "28a edició del campionat barceloní, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-30T05:48:59+01:00",
-        "stop": "2026-12-30T05:51:15+01:00",
-        "title": "Looloo Kids (cançons)",
-        "subtitle": "L'abecedari en anglès (a l'escola)",
-        "description": "En Jaume i la seva família canten tot l'abecedari en anglès, en què cada lletra correspon a una paraula.",
+        "start": "2026-12-30T13:17:51+01:00",
+        "stop": "2026-12-30T13:38:21+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "En Buchi torna un favor.",
+        "description": "En Takagi rep una trucada d'un home que diu que li vol donar certa informació per tornar-li un favor. Però quan va al parc on han quedat, l'home apareix assassinat amb una nota a la butxaca. En Kogoro i en Conan, que en aquell moment l'acompanyen, decideixen investigar el cas.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-30T05:51:15+01:00",
-        "stop": "2026-12-30T05:53:20+01:00",
-        "title": "Looloo Kids (cançons)",
-        "subtitle": "Dorm petit meu",
-        "description": "Una cançó de bressol d'un nen, o potser d'un ocellet, que dorm a dalt d'un arbre mentre el vent el bressola. ",
+        "start": "2026-12-30T13:38:21+01:00",
+        "stop": "2026-12-30T14:02:29+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "Seguiu aquella cara!",
+        "description": "Tot passejant, l'Ayumi veu per casualitat un home que s'assembla molt a un fugitiu buscat per la policia per un crim comès cinc anys enrere i els Detectius Júnior decideixen seguir-lo. Però hi ha un altre home que també sembla molt interessat a seguir-lo i que els insisteix que el deixin fer a ell i que se'n vagin. Qui és aquest home misteriós? I l'home que ha vist l'Ayumi al carrer, és el fugitiu de debò?",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-30T05:49:12+01:00",
-        "stop": "2026-12-30T05:55:07+01:00",
-        "title": "Xarxa Natura",
-        "subtitle": "Delta de l''Ebre",
-        "description": "En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "start": "2026-12-30T13:01:11+01:00",
+        "stop": "2026-12-30T13:29:57+01:00",
+        "title": "Animals arquitectes",
+        "subtitle": "Benedetta Tagliabue",
+        "description": "La Benedetta Tagliabue va fundar EMBT amb la seva parella, Enric Miralles, i junts van fer edificis tan icònics com el Parlament d'Escòcia o el Mercat de Santa Caterina. Després de la mort de Miralles, ella va tirar endavant amb l'estudi i ara és una arquitecta reconeguda arreu del món, la nostra arquitecta estrella de confiança. L'entrevistem en el seu magnífic pis de Ciutat Vella i descobrim la seva manera d'entendre l'arquitectura i el seu vessant més espiritual.",
         "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/4/1/1721308939614.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/6/1698653096861.jpg"
       },
       {
-        "start": "2026-12-30T05:55:07+01:00",
-        "stop": "2026-12-30T05:56:47+01:00",
-        "title": "VIDEOCLIPS CATALANS",
-        "subtitle": "- XICU - RUNES I GLÒRIA",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-30T13:29:57+01:00",
+        "stop": "2026-12-30T13:58:12+01:00",
+        "title": "Animals arquitectes",
+        "subtitle": "Josep Bunyesc",
+        "description": "El lleidatà Josep Bunyesc és un arquitecte de natura i muntanya, el Kilian Jornet de l'arquitectura. Construeix els edificis més alts de Catalunya, a més de 2.000 m, i és l'ideòleg de les cases positives, construccions sostenibles que generen més energia que la que consumeixen. La seva arquitectura incorpora materials locals com la fusta, la palla o la pedra, i es caracteritza per un gran respecte per l'entorn.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/6/1698653096861.jpg"
       }
     ],
     "oca1": [],
