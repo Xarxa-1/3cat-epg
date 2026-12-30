@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T23:55:53.810920+00:00",
+  "updated": "2026-12-30T04:51:20.055307+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,19 +43,19 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-30T00:31:57+01:00",
-        "stop": "2026-12-30T02:12:24+01:00",
-        "title": "Concert",
-        "subtitle": "- Concert 'Llach - Gener 76'",
+        "start": "2026-12-30T05:51:00+01:00",
+        "stop": "2026-12-30T05:53:25+01:00",
+        "title": "Videoclips catalans",
+        "subtitle": "- Júlia Blum - Encara he de cagar-la més",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-30T02:12:24+01:00",
-        "stop": "2026-12-30T03:02:33+01:00",
-        "title": "La Renaixença",
-        "subtitle": "- Millors moments - setmana 3",
+        "start": "2026-12-30T05:53:25+01:00",
+        "stop": "2026-12-30T05:55:42+01:00",
+        "title": "Videoclips catalans",
+        "subtitle": "- Magalí Sare - Inframon",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
@@ -63,8 +63,8 @@
     ],
     "324": [
       {
-        "start": "2026-12-30T00:30:00+01:00",
-        "stop": "2026-12-30T01:00:00+01:00",
+        "start": "2026-12-30T01:00:00+01:00",
+        "stop": "2026-12-30T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-30T01:00:00+01:00",
-        "stop": "2026-12-30T06:00:00+01:00",
+        "start": "2026-12-30T06:00:00+01:00",
+        "stop": "2026-12-30T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,17 +83,17 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-30T00:15:16+01:00",
-        "stop": "2026-12-30T01:22:09+01:00",
-        "title": "Gales esportives",
-        "subtitle": "Gala de les Estrelles del Futbol Català 2026",
-        "description": "14a edició de la Gala de les Estrelles que organitza la Federació Catalana de Futbol per premiar els millors futbolistes en 12 categories. Alèxia Putellas i Pau Cubarsí són els guanyadors més destacats. El lliurament dels guardons es fa a l'Antiga Fàbrica Estrella Damm.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/4/1797939556849.jpg"
+        "start": "2026-12-30T06:15:45+01:00",
+        "stop": "2026-12-30T06:49:09+01:00",
+        "title": "E3",
+        "subtitle": "T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord",
+        "description": "Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.",
+        "genre": "REPORTATGES",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1719825714219.jpg"
       },
       {
-        "start": "2026-12-30T01:22:09+01:00",
-        "stop": "2026-12-30T01:38:56+01:00",
+        "start": "2026-12-30T06:49:09+01:00",
+        "stop": "2026-12-30T07:05:12+01:00",
         "title": "3CatInfo Esports",
         "subtitle": "",
         "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
@@ -103,42 +103,42 @@
     ],
     "sx3": [
       {
-        "start": "2026-12-30T00:46:51+01:00",
-        "stop": "2026-12-30T01:07:30+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "El concurs cocogàtor",
-        "description": "El Chris proposa als membres de l'equip que distingeixin entre el cocodril i l'al·ligàtor, i llavors els dos germans en diuen les principals diferències. Però com que ningú no sap explicar per quin motiu tenen aquestes diferències, l'equip organitza una competició. Es divideixen en dos equips, un que investigui els cocodrils i l'altre els al·ligàtors, per descobrir quins motius expliquen les diferències entre aquests dos animals tan semblants.",
+        "start": "2026-12-30T05:48:59+01:00",
+        "stop": "2026-12-30T05:51:15+01:00",
+        "title": "Looloo Kids (cançons)",
+        "subtitle": "L'abecedari en anglès (a l'escola)",
+        "description": "En Jaume i la seva família canten tot l'abecedari en anglès, en què cada lletra correspon a una paraula.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-30T01:07:30+01:00",
-        "stop": "2026-12-30T01:27:23+01:00",
-        "title": "Viatges Pokémon",
-        "subtitle": "Donant suport a l’heroi local!",
-        "description": "Ara que la família de la Lylia torna a estar reunida, l'Ash, el Goh i la Chloe els acompanyen a casa seva, a Alola. La visita dona a l'Ash l'oportunitat de demostrar com han millorat les seves habilitats des que es va convertir en el campió de la regió: han organitzat un Battle Royale, i el professor Kukui, el Gladio i el Kiawe seran els seus oponents! El combat és intens i l'Estadi Royale és ple de gent que anima l'Ash i li desitja molt èxit en el pròxim torneig dels Vuit Mestres. Després del combat, l'Ash se'n va a la platja, on ben aviat es troba amb el professor Kokui i el Tapu Koko. El guardià de l'illa mostra a l'Ash el seu suport i el nostre heroi promet esforçar-s'hi al màxim! ",
+        "start": "2026-12-30T05:51:15+01:00",
+        "stop": "2026-12-30T05:53:20+01:00",
+        "title": "Looloo Kids (cançons)",
+        "subtitle": "Dorm petit meu",
+        "description": "Una cançó de bressol d'un nen, o potser d'un ocellet, que dorm a dalt d'un arbre mentre el vent el bressola. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-30T00:36:45+01:00",
-        "stop": "2026-12-30T01:36:13+01:00",
-        "title": "Pau Casals, l'home que va fer sentir el silenci",
-        "subtitle": "Pau Casals, l'home que va fer sentir el silenci",
-        "description": "'Pau Casals, l'home que va fer sentir el silenci' (2011), un documental de RBA Audiovisuales en coproducció amb TELEVISIÓ DE CATALUNYA i amb la col·laboració de Fundació Pau Casals, Memorial Democràtic i l'ICEC. Va fer sonar la música més sublim i la va fer callar allà on la pau, la justícia i la llibertat no eren respectades. La música no podia elevar els esperits mentre la gent patia, era humiliada o moria. Però, ¿podia potser donar una llum d'esperança, l'esperança que un món millor és possible?Pau Casals va ser un músic importantíssim, que ocupa un lloc molt destacat a la història de la música. Però també va ser un símbol perquè va encarnar com ningú i abans que tots la figura de l'artista compromès. Ho va fer fins al punt de sacrificar el seu art, de fer callar la música durant anys i fer sentir un silenci que va ser eloqüent com un clam de llibertat.Pau Casals va viure convençut que la música podia portar a un món millor, més fraternal i just. Un món nou que la realitat del segle més violent de la història va negar-li un cop i un altre. La lluita entre aquest ideal esperançat i aquesta realitat dolorosa va ser la vida de Pau Casals. En ella se centra aquest documental, fet amb la col·laboració de la Fundació Pau Casals, la participació directa de la viuda del mestre, Marta Casals Istomin, testimonis de grans músics i una detallada documentació que presenta materials poc coneguts dels arxius personals, alguns fins ara inèdits.Producció executiva: Jordi Sellas i Francisco Vargas EcheverríaProducció executiva TVC: Jordi Ambròs Producció: Susanna AlcorizaProducció delegada TVC: Ruth Llòria Direcció i guió: Jaume BoixAssessorament històric: Núria BallesterRealització: Miguel E. LópezDirecció de producció: Cristina BoschDirecció de fotografia: Raül FabregatMúsics: Eulàlia Subirà, Marina González, Bruna González, Minerva Comerma, Helena Castells, Gemma Dalmau, Clara Dalmau, Pere Puertas, Quim Puertas, Pau Codina, Jordi Claret i Fe",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2026-12-30T05:49:12+01:00",
+        "stop": "2026-12-30T05:55:07+01:00",
+        "title": "Xarxa Natura",
+        "subtitle": "Delta de l''Ebre",
+        "description": "En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/4/1/1721308939614.jpg"
       },
       {
-        "start": "2026-12-30T01:36:13+01:00",
-        "stop": "2026-12-30T03:07:14+01:00",
-        "title": "Sagrada família, el repte de Gaudí",
-        "subtitle": "Sagrada Família, el repte de Gaudí",
-        "description": "Sagrada Família, el repte de Gaudí (2022), una producción de Produccions Quart en coproducció amb Atomis Media i Gedeon Programmes, amb la participació de Televisió de Catalunya, Arte, M+, Tourespaña, i el suport de l'ICEC.Dirigit per Marc Jampolsky, reconegut internacionalment pels seus documentals sobre grans monuments històrics com Versalles o el Vaticà, 'Sagrada Família, el repte de Gaudí' relata la desmesura artística de Gaudí en la recta final de la construcció del temple, l'únic del món començat al segle XIX que encara es continua aixecant al XX. Equip:Direcció: Marc JampolskyGuió: Marc Jampolsky i Marie ThiryRealització: Raul FernándezProducció: Abigaïl Schaaff, Isavel Raventós, Stephane MillereProducció executiva TV3: Jordi Ambròs HortensiEdició continguts TV3: Montse Armengou MartínRealització TV3: Jacob Peña GómezProducció delegada TV3: Daniel Barea DelgadoDirector de fotografia: Raul FernándezMuntatge: Giller PerruDirector de producció: Rejané Gay, Diane Riethof i Jorge VelascoMúsica: Bruno CourtinLingüista: David ArnauGrafisme: Christophe DentinVeu en off: Luis Posadas",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/3/1730743738033.jpg"
+        "start": "2026-12-30T05:55:07+01:00",
+        "stop": "2026-12-30T05:56:47+01:00",
+        "title": "VIDEOCLIPS CATALANS",
+        "subtitle": "- XICU - RUNES I GLÒRIA",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       }
     ],
     "oca1": [],
