@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T00:50:46.396815+00:00",
+  "updated": "2026-12-31T07:38:24.270838+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,8 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-31T01:39:34+01:00",
-        "stop": "2026-12-31T04:00:00+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      },
-      {
-        "start": "2026-12-31T04:00:00+01:00",
-        "stop": "2026-12-31T04:48:34+01:00",
-        "title": "Cava de Blues",
-        "subtitle": "- The Big Jamboree",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
-      }
-    ],
-    "324": [
-      {
-        "start": "2026-12-31T01:00:00+01:00",
-        "stop": "2026-12-31T06:00:00+01:00",
+        "start": "2026-12-31T07:00:00+01:00",
+        "stop": "2026-12-31T10:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +52,28 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-31T06:00:00+01:00",
-        "stop": "2026-12-31T07:00:00+01:00",
+        "start": "2026-12-31T10:00:00+01:00",
+        "stop": "2026-12-31T12:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      }
+    ],
+    "324": [
+      {
+        "start": "2026-12-31T07:00:00+01:00",
+        "stop": "2026-12-31T10:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+      },
+      {
+        "start": "2026-12-31T10:00:00+01:00",
+        "stop": "2026-12-31T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,17 +83,17 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-31T00:41:05+01:00",
-        "stop": "2026-12-31T02:02:13+01:00",
-        "title": "Futbol sala",
-        "subtitle": "Catgas Energia-Barça / Primera divisió / J15",
-        "description": "Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
+        "start": "2026-12-31T07:57:23+01:00",
+        "stop": "2026-12-31T08:43:29+01:00",
+        "title": "Aire Lliure",
+        "subtitle": "Plana d'Urgell, amb Manu Guix",
+        "description": "El cantant i compositor Manu Guix serà el protagonista principal del capítol que dedicarem a la Plana d'Urgell. Entre concert i concert en Manu busca temps per anar a córrer. En aquesta ocasió ho farà al costat de la Núria al voltant de l'estany d'Ivars. Posteriorment l'atleta i el music es tornaran a trobar a Barcelona per tocar el piano. ",
+        "genre": "REPORTATGES",
+        "image": ""
       },
       {
-        "start": "2026-12-31T02:02:13+01:00",
-        "stop": "2026-12-31T02:18:23+01:00",
+        "start": "2026-12-31T08:43:29+01:00",
+        "stop": "2026-12-31T08:59:43+01:00",
         "title": "3CatInfo Esports",
         "subtitle": "",
         "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
@@ -103,42 +103,42 @@
     ],
     "sx3": [
       {
-        "start": "2026-12-31T01:46:09+01:00",
-        "stop": "2026-12-31T02:05:54+01:00",
-        "title": "Viatges Pokémon",
-        "subtitle": "L’intens camí cap al mestratge!",
-        "description": "El tercer combat del Torneig dels Vuit Mestres presenta la Cíntia, la campiona de Sinnoh, contra l'Iris, la campiona de Tessèlia. Elles ja es coneixen molt bé, perquè la Cíntia havia ajudat l'Iris fent-li de mentora. La primera victòria és per a l'Iris i l'Excadrill, gràcies a un fort moviment perforador contra el Gastrodon de la Cíntia. Tot seguit, el Milotic de la Cíntia guanya el seu enfrontament, i d'aquesta manera totes dues perden un Pokémon. L'Iris fa sortir el Dragonite, que és derrotat, i després treu el Haxorus, que elimina el Milotic. Ara només els queda un Pokémon a totes dues. L'últim enfrontament és el Garchomp contra el Haxorus, i el duel de tipus drac és ferotge. Però el Mega Garchomp és massa fort per al Haxorus, i la Cíntia guanya.",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2026-12-31T08:32:01+01:00",
+        "stop": "2026-12-31T08:41:15+01:00",
+        "title": "A jugar! Amb en Titó i els Fa la la",
+        "subtitle": "A jugar per Nadal",
+        "description": "És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?",
+        "genre": "ALTRES",
         "image": ""
       },
       {
-        "start": "2026-12-31T02:05:54+01:00",
-        "stop": "2026-12-31T02:27:01+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "El Dibuixant",
-        "description": "El Nathaniel és un noi tímid que està enamorat de la Marinette, però la Choé el posa en evidència. L'Esfinx aprofita la ràbia i la frustració del noi per convertir-lo amb un akuma en Dibuixant, un súper malvat que fa realitat tot el que dibuixa. El Nathaniel aprofitarà els seus nous poders per venjar-se de la Chloé.",
+        "start": "2026-12-31T08:41:15+01:00",
+        "stop": "2026-12-31T08:51:34+01:00",
+        "title": "El Mic i els seus amics",
+        "subtitle": "Cantem i ballem!",
+        "description": "'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-31T01:30:19+01:00",
-        "stop": "2026-12-31T02:22:36+01:00",
-        "title": "Banksy i la noia robada",
-        "subtitle": "Banksy i la noia robada",
-        "description": "El 26 de gener de 2019 a París roben la porta d'una sortida d'emergència de la famosa sala Bataclan, tràgic escenari d'un dels atacs terroristes més brutals d'Estat Islàmic. Però no es tracta d'una porta normal i corrent. En aquesta porta Bansky hi va pintar 'La noia trista' per retre homenatge a les víctimes de l'atac. En principi les autoritats franceses creuen que els lladres van actuar empesos per motius ideològics, per reafirmar la filosofia del terror, però Estat Islàmic va guardar silenci. La trama es complica fins que un dia la porta apareix en una granja remota dels turons dels Abruços, a Itàlia. Investigadors francesos i italians col·laboren per recuperar l'obra d'art robada i detenir els lladres. El documental serveix per plantejar-se el paper de les lleis en el món de l'art urbà i abocar-nos en una lluita entre dos mons: els pulcres mercats d'art contra el descarnat art de guerrilla; l'impuls etern de conservar el patrimoni artístic contra la naturalesa efímera de l'art de carrer. 'Bansky i la noia robada' és un viatge que explora l'atractiu captivador de l'art contemporani.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/5/9/1715954177595.jpg"
+        "start": "2026-12-31T08:03:14+01:00",
+        "stop": "2026-12-31T08:50:39+01:00",
+        "title": "El Foraster",
+        "subtitle": "La Vilella Baixa",
+        "description": "Aquesta setmana el Foraster visita Nova York. Una Nova York amb el seu Manhattan però rodejat de vinyes i als peus de la serra del Montsant: la Vilella Baixa (211 habitants), al Priorat. El Foraster hi arriba en dies de màxima activitat, en plena verema, i van tan de bòlit que fins i tot al bar del poble t'has de fer tu mateix el cafè. Tractors amunt i avall, premsant, carregant raïm, l'activitat és tan frenètica que haurà de dinar llom amb samfaina en una barraca de més de cent anys. Al poble el Foraster farà dues descobertes: que a la Vilella no només hi ha tren sinó que arriba fins al lavabo de casa, i que l'Eduard Punset hi ha comprat un nínxol per passar-hi l'eternitat. En cas que mori, és clar. ",
+        "genre": "VARIETATS",
+        "image": ""
       },
       {
-        "start": "2026-12-31T02:22:36+01:00",
-        "stop": "2026-12-31T03:44:54+01:00",
-        "title": "La veu de Thaïs",
-        "subtitle": "La veu de Thaïs",
-        "description": "Documental històric-biogràfic sobre Elena Jordi, la primera directora de cinema d'Espanya. Utilitzant una veu en off femenina, fotografies i metratge d'arxiu, el documental és un retrat biogràfic d'Elena Jordi, centrant-se en la seva vida a Barcelona i en la producció de Thaïs, l'única pel·lícula que va dirigir. Les entrevistes amb especialistes i familiars, acompanyen l'espectador a descobrir qui era aquesta dona, convertint-se, al final, en una reflexió sobre l'oblit del nostre patrimoni històric, cultural i humà.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/6/5/1706701545856.jpg"
+        "start": "2026-12-31T08:50:39+01:00",
+        "stop": "2026-12-31T09:51:18+01:00",
+        "title": "Gàdor i els taurons",
+        "subtitle": "Gàdor i els taurons",
+        "description": "En la seva croada personal en defensa dels taurons, la científica marina Gàdor Muntaner s'embarca en un viatge a la recerca de l'animal que troba tan fascinant. El viatge de la Gàdor ens porta a un mar i dos oceans. Acompanyada per l'instructor de busseig i càmera submarí Jordi Atienza, el periple de la Gàdor comença a la Mediterrània, a Mallorca, on fa immersió a la reserva marina de l'Illa del Toro. Aquí, el tauró blau, o tintorera, està en perill d'extinció. Després visita la Baixa Califòrnia, a Mèxic, on va escriure la seva tesi sobre els contaminants que afecten el gran tauró blanc i va fundar una ONG. Aquí, a l'oceà Pacífic, encara es pesquen taurons. La Gàdor treballa amb els pescadors locals perquè canviïn el model de negoci, per convèncer-los que val més un tauró viu que un tauró mort. La Gàdor acaba el seu viatge a les Maldives, a l'oceà Índic, on va veure el seu primer tauró, un moment que li va canviar la vida. I a la seva mare, que l'acompanyava, també. Allà es retroba amb el seu amic Mohamed i té l'objectiu final de comprovar com ha augmentat la població de taurons tigre a causa de la protecció que n'han fet. Seria el lloc on les coses es fan millor, si no fos que en altres zones dels atols hi ha illes flotants de plàstics. ",
+        "genre": "DOCUMENTAL",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/6/1732658813162.jpg"
       }
     ],
     "oca1": [],
