@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:50:45.847320+00:00",
+  "updated": "2026-12-31T00:50:46.396815+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-30T19:53:48+01:00",
-        "stop": "2026-12-30T21:00:00+01:00",
-        "title": "Atrapa'm si pots",
+        "start": "2026-12-31T01:39:34+01:00",
+        "stop": "2026-12-31T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.",
-        "genre": "CONCURS",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2026-12-30T21:00:00+01:00",
-        "stop": "2026-12-30T22:05:18+01:00",
-        "title": "Telenotícies vespre",
-        "subtitle": "",
-        "description": "",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "start": "2026-12-31T04:00:00+01:00",
+        "stop": "2026-12-31T04:48:34+01:00",
+        "title": "Cava de Blues",
+        "subtitle": "- The Big Jamboree",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-30T20:00:00+01:00",
-        "stop": "2026-12-30T21:00:00+01:00",
+        "start": "2026-12-31T01:00:00+01:00",
+        "stop": "2026-12-31T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,19 +72,19 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-30T21:00:00+01:00",
-        "stop": "2026-12-30T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2026-12-31T06:00:00+01:00",
+        "stop": "2026-12-31T07:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "esport3": [
       {
-        "start": "2026-12-30T20:25:00+01:00",
-        "stop": "2026-12-30T22:12:22+01:00",
+        "start": "2026-12-31T00:41:05+01:00",
+        "stop": "2026-12-31T02:02:13+01:00",
         "title": "Futbol sala",
         "subtitle": "Catgas Energia-Barça / Primera divisió / J15",
         "description": "Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.",
@@ -92,53 +92,53 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"
       },
       {
-        "start": "2026-12-30T22:12:22+01:00",
-        "stop": "2026-12-30T22:44:28+01:00",
-        "title": "Zona zàping",
-        "subtitle": "Resum de l'any 2026 (1ª part)",
-        "description": "En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
+        "start": "2026-12-31T02:02:13+01:00",
+        "stop": "2026-12-31T02:18:23+01:00",
+        "title": "3CatInfo Esports",
+        "subtitle": "",
+        "description": "Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-30T20:38:56+01:00",
-        "stop": "2026-12-30T20:59:56+01:00",
-        "title": "Henry Danger",
-        "subtitle": "Trobada pseudocasual",
-        "description": "La Piper convenç en Henry perquè l'ajudi a organitzar una trobada pseudocasual perfecta amb el noi que li agrada, però el seu elaborat pla no surt ben bé com esperava.",
-        "genre": "SÈRIE DRAMÀTICA",
+        "start": "2026-12-31T01:46:09+01:00",
+        "stop": "2026-12-31T02:05:54+01:00",
+        "title": "Viatges Pokémon",
+        "subtitle": "L’intens camí cap al mestratge!",
+        "description": "El tercer combat del Torneig dels Vuit Mestres presenta la Cíntia, la campiona de Sinnoh, contra l'Iris, la campiona de Tessèlia. Elles ja es coneixen molt bé, perquè la Cíntia havia ajudat l'Iris fent-li de mentora. La primera victòria és per a l'Iris i l'Excadrill, gràcies a un fort moviment perforador contra el Gastrodon de la Cíntia. Tot seguit, el Milotic de la Cíntia guanya el seu enfrontament, i d'aquesta manera totes dues perden un Pokémon. L'Iris fa sortir el Dragonite, que és derrotat, i després treu el Haxorus, que elimina el Milotic. Ara només els queda un Pokémon a totes dues. L'últim enfrontament és el Garchomp contra el Haxorus, i el duel de tipus drac és ferotge. Però el Mega Garchomp és massa fort per al Haxorus, i la Cíntia guanya.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-30T20:59:56+01:00",
-        "stop": "2026-12-30T21:22:43+01:00",
-        "title": "One piece",
-        "subtitle": "En Fujitora passa a l'acció! Un setge perfecte contra els del Barret de Palla!",
-        "description": "La Tsuru i en Sengoku, dos alts càrrecs de l'Armada, arriben a Dressrosa amb la intenció de capturar en Ruffy i la resta de la tripulació del Barret de Palla. Tanmateix, en Fujitora els explica el motiu pel qual encara no ha iniciat l'atac, però tot pot canviar d'un moment a l'altre.",
+        "start": "2026-12-31T02:05:54+01:00",
+        "stop": "2026-12-31T02:27:01+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "El Dibuixant",
+        "description": "El Nathaniel és un noi tímid que està enamorat de la Marinette, però la Choé el posa en evidència. L'Esfinx aprofita la ràbia i la frustració del noi per convertir-lo amb un akuma en Dibuixant, un súper malvat que fa realitat tot el que dibuixa. El Nathaniel aprofitarà els seus nous poders per venjar-se de la Chloé.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-30T20:31:15+01:00",
-        "stop": "2026-12-30T20:59:42+01:00",
-        "title": "Tot torna",
-        "subtitle": "2006",
-        "description": "Repassem el 2006, l'any que els catalans han de decidir què voten al referèndum de l'Estatut i quin politò es posen al mòbil. El papa de Roma viatja a València, els papers de Salamanca, a Catalunya, i el Barça, a París per aixecar la segona Champions.",
-        "genre": "ALTRES",
-        "image": ""
+        "start": "2026-12-31T01:30:19+01:00",
+        "stop": "2026-12-31T02:22:36+01:00",
+        "title": "Banksy i la noia robada",
+        "subtitle": "Banksy i la noia robada",
+        "description": "El 26 de gener de 2019 a París roben la porta d'una sortida d'emergència de la famosa sala Bataclan, tràgic escenari d'un dels atacs terroristes més brutals d'Estat Islàmic. Però no es tracta d'una porta normal i corrent. En aquesta porta Bansky hi va pintar 'La noia trista' per retre homenatge a les víctimes de l'atac. En principi les autoritats franceses creuen que els lladres van actuar empesos per motius ideològics, per reafirmar la filosofia del terror, però Estat Islàmic va guardar silenci. La trama es complica fins que un dia la porta apareix en una granja remota dels turons dels Abruços, a Itàlia. Investigadors francesos i italians col·laboren per recuperar l'obra d'art robada i detenir els lladres. El documental serveix per plantejar-se el paper de les lleis en el món de l'art urbà i abocar-nos en una lluita entre dos mons: els pulcres mercats d'art contra el descarnat art de guerrilla; l'impuls etern de conservar el patrimoni artístic contra la naturalesa efímera de l'art de carrer. 'Bansky i la noia robada' és un viatge que explora l'atractiu captivador de l'art contemporani.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/5/9/1715954177595.jpg"
       },
       {
-        "start": "2026-12-30T20:59:42+01:00",
-        "stop": "2026-12-30T21:01:23+01:00",
-        "title": "SENSE FI CANAL 33",
-        "subtitle": "",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2026-12-31T02:22:36+01:00",
+        "stop": "2026-12-31T03:44:54+01:00",
+        "title": "La veu de Thaïs",
+        "subtitle": "La veu de Thaïs",
+        "description": "Documental històric-biogràfic sobre Elena Jordi, la primera directora de cinema d'Espanya. Utilitzant una veu en off femenina, fotografies i metratge d'arxiu, el documental és un retrat biogràfic d'Elena Jordi, centrant-se en la seva vida a Barcelona i en la producció de Thaïs, l'única pel·lícula que va dirigir. Les entrevistes amb especialistes i familiars, acompanyen l'espectador a descobrir qui era aquesta dona, convertint-se, al final, en una reflexió sobre l'oblit del nostre patrimoni històric, cultural i humà.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/6/5/1706701545856.jpg"
       }
     ],
     "oca1": [],
