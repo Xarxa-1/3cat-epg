@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T15:45:23.539806+00:00",
+  "updated": "2026-12-31T21:40:51.325362+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-31T16:11:45+01:00",
-        "stop": "2026-12-31T16:52:24+01:00",
-        "title": "La Riera",
-        "subtitle": "Un mossèn atabalat",
-        "description": "Mossèn Bernat té un dia intens, amb uns quants fronts oberts: L'Oriol, en Mauri i en Joan. Les vacances que pretenia en Claudi són impossibles. Sempre que no hi hagi una solució d'emergència, esclar... Amb el suport de la seva filla, en Mauri s'acosta fins a la residència on s'està el pare Isidre. L'Ernest es fica de ple entre en Casellas i la Laura. Fan falta mesures desesperades, potser.",
-        "genre": "TELENOVEL·LA",
-        "image": ""
+        "start": "2026-12-31T22:37:27+01:00",
+        "stop": "2026-12-31T23:32:10+01:00",
+        "title": "Polònia",
+        "subtitle": "Les altres campanades, a 'Polònia'",
+        "description": "'Polònia' especial Cap d'Any. Enguany, els presentadors de les campanades tornen a ser Laura Escanes i Miki Núñez, però a 'Polònia' hem tingut accés a les proves dels presentadors descartats. Així, veiem com acomiaden l'any diferents parelles: Feijóo (David Marcé) i Abascal (Noé Blancafort), Nogueras (Alba Florejachs) i Rufián (Xavi Espinosa) o Quim Monzó (Pep Plaza) i Pere Gimferrer (Cesc Casanovas), entre d'altres. A més, entre presentació i presentació, aprofitem per veure un resum amb els millors esquetxos de l'any. Recordem, per exemple, 'L'odissea' de Puigdemont (Queco Novell) per tornar a Catalunya, 'Una bola y negra', la nova pel·lícula dels Fatxis, els alter ego del Javis, o l'anunci de 'Destrossa dels Vents', un casal de vacances per als joves del moviment Blocus. També hi ha musicals sobre els temes que han marcat el 2026, com 'My house', sobre l'àtic d'Ayuso (Lara Díez); 'Maricarmen', per repassar les protestes de l'habitatge; 'Javier, el votant de Vox', on Sílvia Orriols (Nesa Vidaurrázaga) busca nous militants per Aliança Catalana, o 'Sense pressa', paròdia d''Under pressure', amb Oriol Junqueras (Cesc Casanovas) acusant Salvador Illa (Queco Novell) de no tenir pressa per aprovar els pressupostos de la Generalitat. I naturalment, no ens oblidem de les eleccions del 29N, amb musicals com 'Bye bye, Feijóo', on els membres de Vox i la dreta mediàtica demanen les carteres de ministres que els corresponen, o el 'Depende' electoral, en què tots els candidats demanen el vot per al seu partit. ",
+        "genre": "GAGS. HUMOR",
+        "image": "https://img.ccma.cat/multimedia/jpg/4/4/1665652336244.jpg"
       },
       {
-        "start": "2026-12-31T16:52:24+01:00",
-        "stop": "2026-12-31T17:44:50+01:00",
-        "title": "Documental",
-        "subtitle": "Pitarra. Oblidat o desconegut?",
-        "description": "'PITARRA, OBLIDAT O DESCONEGUT?' (2016), una producció de LaPiscina (Patrícia Sagués) en coproducció amb Aitor Laiseka Zabala i amb la col·laboració de Televisió de Catalunya.Frederic Soler i Hubert (Barcelona, 1839–1895), més conegut amb el pseudònim Serafí Pitarra, va ser el dramaturg que va aconseguir portar el teatre en català, desaparegut en aquells moments, al segle XIX, dels carrers als grans teatres de Barcelona, i va arribar a tota la població, amb un discurs popular, irònic i satíric. Va aconseguir tenir durant diverses setmanes una obra en cartellera amb un èxit absolut, i va obrir el camí a altres dramaturgs en llengua catalana. Pitarra ens ha donat una llarga llista d'expressions que, avui en dia, encara es fan servir al carrer, com ara 'ser un carronya' o 'Àngela Maria!', extretes de les seves obres, cosa que ens indica com n'arribava a ser de popular. Però amb el temps va entrar en l'oblit. I ens preguntem: oblidat o desconegut?Direcció i guió: Aitor Laiseka ZabalaProductor: Patrícia Sagués Productor executiu TVC: Jordi AmbròsDirector fotografia: Alonso García TrigosMuntatge: Adriana FortGrafisme: Laura CampilloVeu en off: Olalla Moreno",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "start": "2026-12-31T23:32:10+01:00",
+        "stop": "2026-12-31T23:57:00+01:00",
+        "title": "Campanades de Cap d'Any",
+        "subtitle": "Que vinguin els anys",
+        "description": "",
+        "genre": "ESPECIALS",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2026-12-31T16:30:00+01:00",
-        "stop": "2026-12-31T17:00:00+01:00",
-        "title": "Notícies 3CatInfo",
+        "start": "2026-12-31T21:00:00+01:00",
+        "stop": "2026-12-31T23:00:00+01:00",
+        "title": "Telenotícies vespre",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "description": "",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
       },
       {
-        "start": "2026-12-31T17:00:00+01:00",
-        "stop": "2026-12-31T18:30:00+01:00",
+        "start": "2026-12-31T23:00:00+01:00",
+        "stop": "2027-01-01T00:20:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-31T16:10:41+01:00",
-        "stop": "2026-12-31T17:10:21+01:00",
-        "title": "El viatge de l'Unai",
-        "subtitle": "El viatge de l'Unai",
-        "description": "'EL VIATGE DE L'UNAI' (2016), una producció d'Ohm Productions en coproducció amb Televisió de Catalunya.La història real d'un nen de deu anys, l'Unai, i la seva família en un viatge extraordinari al voltant del món. El pare, fotògraf de natura, té la missió de buscar set animals emblemàtics per fotografiar-los i mostrar la delicada situació en què es troben. Durant més d'un any, l'Unai segueix els passos del pare compartint amb la seva germana i la mare unes experiències vitals úniques, que transmeten un amor incondicional per la natura. Llops, elefants, pumes, bisons, pingüins, calaus i cocodrils són els animals protagonistes d'un viatge apassionant per tots els continents.Direcció i fotografia: Andoni CanelaGuió: Julio Mazarico, Meritxell Margarit i Unai CanelaRealització: Andoni Canela i Roger LleixàProductor: Quim FolgueraProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Joan PavonMuntatge: Roger LleixàDirector de producció: Quim FolgueraMúsica: Albert GuinovartGrafisme: Cristina ZambranoVeu en off: Unai Canela",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/7/1666107241173.jpg"
+        "start": "2026-12-31T20:30:55+01:00",
+        "stop": "2026-12-31T22:47:56+01:00",
+        "title": "ZZ",
+        "subtitle": "- Especial Cap d'Any",
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2026-12-31T17:10:21+01:00",
-        "stop": "2026-12-31T18:16:43+01:00",
-        "title": "Sol a Groenlàndia",
-        "subtitle": "Sol a Groenlàndia",
-        "description": "'Sol a Groenlàndia' (2025) una producció de OHM Proyectos de Implantación en coproducció amb Wanda Films i 3Cat, i la col·laboració de Rumbak. L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre filma els bous i descobreix la vida salvatge de l'Àrtic. A l'hivern, l'Unai es trasllada a l'oceà glaçat per intentar trobar l'os polar. Passa diverses setmanes tot sol en un poblat abandonat, però no aconsegueix veure'n cap. El seu pare, un experimentat fotògraf de natura, arriba per ajudar-lo. Finalment, junts, aconsegueixen observar i filmar els ossos polars. Equip:Direcció i guió: Unai Canela Realització: Unai Canela i Andoni Canela Productor: José María Morales Productor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó Vila Coordinació de continguts 3Cat: Ricard Belis Garcia Productor delegat 3Cat: Daniel Barea Delgado Director fotografia: Andoni Canela Muntatge: Unai CanelaDirector de producció: Miguel Morales Música: Kirill Valeev, Marina Iñesta, Biel Pons, Damià Lingüista: Anna Sadurní Grafisme: Adrià Rodríguez Veu en off: Unai Canela  ",
-        "genre": "DOCUMENTAL DE CREACIÓ",
-        "image": "https://img.3cat.cat/multimedia/jpg/3/5/1751879429353.jpg"
+        "start": "2026-12-31T22:47:56+01:00",
+        "stop": "2026-12-31T23:57:00+01:00",
+        "title": "Onze",
+        "subtitle": "Un Onze de Cine",
+        "description": "Recull de les millors 'patotxades' de l'Onze per felicitar les festes.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-31T16:43:48+01:00",
-        "stop": "2026-12-31T16:56:04+01:00",
-        "title": "El Mic i els seus amics",
-        "subtitle": "El gall i els adormits",
-        "description": "En Cincsegons, el Cargol i la Mosca fan veure que dormen quan veuen venir el Mic disfressat de gall.",
+        "start": "2026-12-31T22:25:34+01:00",
+        "stop": "2026-12-31T22:44:28+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "Persecució a Yokohama. El segrestador desaparegut (segona part)",
+        "description": "La Chihaya i en Takagi han localitzat tres sospitosos i tenen un pla per identificar el segrestador, però per portar-lo a terme necessiten una tercera persona, i la Chihaya li demana ajuda a l'inspector Yokomizu. Mentrestant, en Conan i els Detectius Júnior interroguen els veïns del barri on viu la petita Shiori per intentar trobar-la i desxifrar el missatge que duia el gat a la boca.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-31T16:56:04+01:00",
-        "stop": "2026-12-31T17:07:25+01:00",
-        "title": "Titó",
-        "subtitle": "Excursió als Pastorets",
-        "description": "És Nadal! I per Nadal a molts teatres del nostre territori es fan 'Els Pastorets'. A l'excursió d'avui ens vestirem de Lluquet i en John C Satanàs se'ns emportarà a les calderes d'en Pere Botero!",
-        "genre": "ALTRES",
+        "start": "2026-12-31T22:44:28+01:00",
+        "stop": "2026-12-31T23:06:18+01:00",
+        "title": "El detectiu Conan",
+        "subtitle": "El misteri de la trobada de noies 4",
+        "description": "Aquesta vegada, l'escenari de la trobada de noies és el bufet lliure de pastissos de l'hotel Royal de Haido. Tot d'una, però, les dues noies de la taula del costat comencen a mostrar símptomes d'enverinament i cauen desplomades. Una mor a l'acte i l'altra és trasllada a l'hospital en estat crític. La inspectora Sato, la Ran, la Sonoko, l'Ayumi i la Haibara hauran de descobrir qui les ha enverinat.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-31T16:31:32+01:00",
-        "stop": "2026-12-31T17:00:49+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Cuir, pell per sempre.",
-        "description": "Malgrat l'evolució dels teixits, el cuir continua sent un material insubtituïble en articles tan diversos com el calçat, les pilotes o les granotes dels pilots de motociclisme. Viatjarem de l'excorxador a l'adoberia per entendre com s'extreu la pell de vedella i com es tracta per convertir-la en cuir. Intervenen Miquel Vila , assessor del gremi d'adobers d'Igualada; Teresa Mir, cap de Serveis, Empreses Càtedra A3 de la UPC, i José Fernández, patronistes de granotes per al motociclisme de competició a Cdreams.",
-        "genre": "MAGAZINE ESPECIALITZAT",
-        "image": ""
+        "start": "2026-12-31T22:10:20+01:00",
+        "stop": "2026-12-31T23:00:46+01:00",
+        "title": "La Renaixença",
+        "subtitle": "L'espanta-sogres",
+        "description": "PREEEEEEEEEEEEEET! Això que acabeu de llegir és el so d'un espanta-sogres, l'objecte al qual dediquem el programa. Com no li havíem de dedicar un capítol a un dels trastos que en un dia com el d'avui acaben segur a dins la nostra boca? Bé, ens visita l'Anna Díaz, una lluitadora i professora de jiu-jitsu brasiler. Quina manera d'acabar el 2026: a pinyes. I parlant de pinyes, acabem l'any passejant el gos per un accident de tren provocat a fi de fer una mica de publicitat.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       },
       {
-        "start": "2026-12-31T17:00:49+01:00",
-        "stop": "2026-12-31T17:28:07+01:00",
-        "title": "Quèquicom",
-        "subtitle": "Evolució, rere els passos de Darwin",
-        "description": "Charles Darwin va proposar la selecció natural com a mecanisme de l'evolució, inspirat en els pinsans de les illes Galápagos, els fòssils de la Patagònia, o els coloms domèstics. A Catalunya podem trobar exemples perfectament equivalents: els escarabats cavernícoles del Pirineu, els fòssils de rosegador, o una nova raça de porc nan destinada a la recerca biomèdica.",
-        "genre": "MAGAZINE ESPECIALITZAT",
+        "start": "2026-12-31T23:00:46+01:00",
+        "stop": "2026-12-31T23:25:30+01:00",
+        "title": "Mr. Bean",
+        "subtitle": "Bon Nadal Mr. Bean",
+        "description": "Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.",
+        "genre": "TELESÈRIE",
         "image": ""
       }
     ],
