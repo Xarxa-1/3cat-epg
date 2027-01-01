@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T21:40:51.325362+00:00",
+  "updated": "2027-01-01T02:09:04.092427+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,37 +43,37 @@
   "epg": {
     "tv3": [
       {
-        "start": "2026-12-31T22:37:27+01:00",
-        "stop": "2026-12-31T23:32:10+01:00",
-        "title": "Polònia",
-        "subtitle": "Les altres campanades, a 'Polònia'",
-        "description": "'Polònia' especial Cap d'Any. Enguany, els presentadors de les campanades tornen a ser Laura Escanes i Miki Núñez, però a 'Polònia' hem tingut accés a les proves dels presentadors descartats. Així, veiem com acomiaden l'any diferents parelles: Feijóo (David Marcé) i Abascal (Noé Blancafort), Nogueras (Alba Florejachs) i Rufián (Xavi Espinosa) o Quim Monzó (Pep Plaza) i Pere Gimferrer (Cesc Casanovas), entre d'altres. A més, entre presentació i presentació, aprofitem per veure un resum amb els millors esquetxos de l'any. Recordem, per exemple, 'L'odissea' de Puigdemont (Queco Novell) per tornar a Catalunya, 'Una bola y negra', la nova pel·lícula dels Fatxis, els alter ego del Javis, o l'anunci de 'Destrossa dels Vents', un casal de vacances per als joves del moviment Blocus. També hi ha musicals sobre els temes que han marcat el 2026, com 'My house', sobre l'àtic d'Ayuso (Lara Díez); 'Maricarmen', per repassar les protestes de l'habitatge; 'Javier, el votant de Vox', on Sílvia Orriols (Nesa Vidaurrázaga) busca nous militants per Aliança Catalana, o 'Sense pressa', paròdia d''Under pressure', amb Oriol Junqueras (Cesc Casanovas) acusant Salvador Illa (Queco Novell) de no tenir pressa per aprovar els pressupostos de la Generalitat. I naturalment, no ens oblidem de les eleccions del 29N, amb musicals com 'Bye bye, Feijóo', on els membres de Vox i la dreta mediàtica demanen les carteres de ministres que els corresponen, o el 'Depende' electoral, en què tots els candidats demanen el vot per al seu partit. ",
-        "genre": "GAGS. HUMOR",
-        "image": "https://img.ccma.cat/multimedia/jpg/4/4/1665652336244.jpg"
+        "start": "2027-01-01T02:35:12+01:00",
+        "stop": "2027-01-01T04:00:00+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-31T23:32:10+01:00",
-        "stop": "2026-12-31T23:57:00+01:00",
-        "title": "Campanades de Cap d'Any",
-        "subtitle": "Que vinguin els anys",
-        "description": "",
-        "genre": "ESPECIALS",
-        "image": ""
+        "start": "2027-01-01T04:00:00+01:00",
+        "stop": "2027-01-01T04:45:47+01:00",
+        "title": "Cava de Blues",
+        "subtitle": "Biel's Lower & East Combo",
+        "description": "Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón & The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés & The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo & Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone & The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos & The Papa's Red Band-The Paparellos",
+        "genre": "JAZZ",
+        "image": "https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"
       }
     ],
     "324": [
       {
-        "start": "2026-12-31T21:00:00+01:00",
-        "stop": "2026-12-31T23:00:00+01:00",
-        "title": "Telenotícies vespre",
+        "start": "2027-01-01T01:00:00+01:00",
+        "stop": "2027-01-01T06:00:00+01:00",
+        "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
         "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2026-12-31T23:00:00+01:00",
-        "stop": "2027-01-01T00:20:00+01:00",
+        "start": "2027-01-01T06:00:00+01:00",
+        "stop": "2027-01-01T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,8 +83,8 @@
     ],
     "esport3": [
       {
-        "start": "2026-12-31T20:30:55+01:00",
-        "stop": "2026-12-31T22:47:56+01:00",
+        "start": "2027-01-01T01:18:01+01:00",
+        "stop": "2027-01-01T03:33:45+01:00",
         "title": "ZZ",
         "subtitle": "- Especial Cap d'Any",
         "description": "Sense Descripció",
@@ -92,52 +92,52 @@
         "image": ""
       },
       {
-        "start": "2026-12-31T22:47:56+01:00",
-        "stop": "2026-12-31T23:57:00+01:00",
-        "title": "Onze",
-        "subtitle": "Un Onze de Cine",
-        "description": "Recull de les millors 'patotxades' de l'Onze per felicitar les festes.",
-        "genre": "MAGAZINE",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"
+        "start": "2027-01-01T03:33:45+01:00",
+        "stop": "2027-01-01T05:03:25+01:00",
+        "title": "Billar a 3 bandes",
+        "subtitle": "Dani Sánchez - Dong-eun Lim / PBA Tour",
+        "description": "El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2026-12-31T22:25:34+01:00",
-        "stop": "2026-12-31T22:44:28+01:00",
-        "title": "El detectiu Conan",
-        "subtitle": "Persecució a Yokohama. El segrestador desaparegut (segona part)",
-        "description": "La Chihaya i en Takagi han localitzat tres sospitosos i tenen un pla per identificar el segrestador, però per portar-lo a terme necessiten una tercera persona, i la Chihaya li demana ajuda a l'inspector Yokomizu. Mentrestant, en Conan i els Detectius Júnior interroguen els veïns del barri on viu la petita Shiori per intentar trobar-la i desxifrar el missatge que duia el gat a la boca.",
+        "start": "2027-01-01T02:48:45+01:00",
+        "stop": "2027-01-01T03:09:23+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Simon diu",
+        "description": "Un hipnotitzador frustrat pel seu fracàs en un programa de televisió és la víctima perfecta, en aquesta ocasió, perquè l'Esfinx intenti prendre'ls els prodigis a Ladybug i el Gat Noir. L'objectiu del Simon-diu, l'hipnotitzador akumitzat, és el Gabriel Agreste, el pare de l'Adrien, i això farà que la relació entre pare i fill fregui un moment molt delicat. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2026-12-31T22:44:28+01:00",
-        "stop": "2026-12-31T23:06:18+01:00",
-        "title": "El detectiu Conan",
-        "subtitle": "El misteri de la trobada de noies 4",
-        "description": "Aquesta vegada, l'escenari de la trobada de noies és el bufet lliure de pastissos de l'hotel Royal de Haido. Tot d'una, però, les dues noies de la taula del costat comencen a mostrar símptomes d'enverinament i cauen desplomades. Una mor a l'acte i l'altra és trasllada a l'hospital en estat crític. La inspectora Sato, la Ran, la Sonoko, l'Ayumi i la Haibara hauran de descobrir qui les ha enverinat.",
+        "start": "2027-01-01T03:09:23+01:00",
+        "stop": "2027-01-01T03:30:01+01:00",
+        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
+        "subtitle": "Pixelator",
+        "description": "La classe de la Marinette fa pràctiques a l'hotel del senyor Bourgeois, el pare de la Chloé. Casualment l'estrella de rock Jagged Stone entra a l'hotel i demana la suite més luxosa. Tot sembla tranquil fins que un fan de l'Stone, que l'ha seguit per tots els concerts, aconsegueix entrar a l'hotel per fotografiar-se amb el seu ídol, però l'equip de l'Stone el fa fora de mala manera. ",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2026-12-31T22:10:20+01:00",
-        "stop": "2026-12-31T23:00:46+01:00",
-        "title": "La Renaixença",
-        "subtitle": "L'espanta-sogres",
-        "description": "PREEEEEEEEEEEEEET! Això que acabeu de llegir és el so d'un espanta-sogres, l'objecte al qual dediquem el programa. Com no li havíem de dedicar un capítol a un dels trastos que en un dia com el d'avui acaben segur a dins la nostra boca? Bé, ens visita l'Anna Díaz, una lluitadora i professora de jiu-jitsu brasiler. Quina manera d'acabar el 2026: a pinyes. I parlant de pinyes, acabem l'any passejant el gos per un accident de tren provocat a fi de fer una mica de publicitat.",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "start": "2027-01-01T03:04:01+01:00",
+        "stop": "2027-01-01T03:28:29+01:00",
+        "title": "Més Dinamita",
+        "subtitle": "Al.lusions",
+        "description": "Els teleespectadors truquen protestant pel que estan veient i un presentador de continuïtat ha de sortir per demanar excuses.",
+        "genre": "GAGS. HUMOR",
+        "image": ""
       },
       {
-        "start": "2026-12-31T23:00:46+01:00",
-        "stop": "2026-12-31T23:25:30+01:00",
-        "title": "Mr. Bean",
-        "subtitle": "Bon Nadal Mr. Bean",
-        "description": "Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.",
-        "genre": "TELESÈRIE",
+        "start": "2027-01-01T03:28:29+01:00",
+        "stop": "2027-01-01T03:52:46+01:00",
+        "title": "Més Dinamita",
+        "subtitle": "El secret de la felicitat",
+        "description": "Tothom està revolucionat perquè Oriol Sugranyès, el prestigiós estudiós de Buñuel, ha trobat la fórmula de la felicitat.",
+        "genre": "GAGS. HUMOR",
         "image": ""
       }
     ],
