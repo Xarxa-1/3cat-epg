@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T02:09:04.092427+00:00",
+  "updated": "2027-01-01T09:43:35.358304+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2027-01-01T02:35:12+01:00",
-        "stop": "2027-01-01T04:00:00+01:00",
+        "start": "2027-01-01T10:23:49+01:00",
+        "stop": "2027-01-01T11:35:54+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "description": "Sense Descripció",
+        "genre": "",
+        "image": ""
       },
       {
-        "start": "2027-01-01T04:00:00+01:00",
-        "stop": "2027-01-01T04:45:47+01:00",
-        "title": "Cava de Blues",
-        "subtitle": "Biel's Lower & East Combo",
-        "description": "Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón & The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés & The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo & Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone & The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos & The Papa's Red Band-The Paparellos",
-        "genre": "JAZZ",
-        "image": "https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"
+        "start": "2027-01-01T11:35:54+01:00",
+        "stop": "2027-01-01T12:40:37+01:00",
+        "title": "Concert de Nadal amb l'Escolania de Montserrat - Sagrada Família",
+        "subtitle": "Concert de Nadal amb l'Escolania de Montserrat a la Sagrada Família",
+        "description": "Dins els actes de celebració de l'encesa de la Torre de la Mare de Déu de la Sagrada Família, TV3 emetrà el concert de Nadal de l'Escolania de Montserrat, amb l'acompanyament de l'organista Mercè Sanchis, la participació del violoncel·lista Lluís Heras i sota la direcció de Llorenç Castelló.El programa del concert consta d'una primera part que porta per títol 'L'Escolania canta a la Mare de Déu', que ofereix cant gregorià i altres mostres del 'Llibre Vermell de Montserrat' i dels mestres de l'escolania Anselm Viola (1738-1798), A?ngel Rodamilans (1874-1936) i Ireneu Segarra (1917-2005), que va ser justament director de l'Escolania de Montserrat. A més, hi ha una particular versió de l''Ave Maria' de Schubert que ha compost Bernat Vivancos (1973), que també es va formar a l'escolania i n'ha estat director.La segona part del concert, 'Nadal a l'Escolania', incorpora un motet de Fèlix Mendelssohn (1809-1847) i un altre de Narci?s Casanoves (1747-1799), també mestre de l'escolania. El concert culmina amb l'obra 'Welcome', del mateix Bernat Vivancos. Finalment, com a mostra d'agraïment i simbolitzant l'esperit nadalenc, arriba el popular tema 'Santa Nit', de F. X. Gruber (harmonitzat per Vivancos), i acaba amb el tradicional 'Virolai', amb l'acompanyament de les intervencions del públic nombrós que aplaudeix efusivament l'escolania i el seu director, Llorenç Castelló. El concert de Nadal de l'Escolania de Montserrat des de la Sagrada Família és una producció del Departament de Programes Culturals de TV3, amb la realització de Toni Juanet, la producció de Diana Domínguez Vall-lamora i la direcció d'Àlex Robles Fitó.",
+        "genre": "ALTRES",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2027-01-01T01:00:00+01:00",
-        "stop": "2027-01-01T06:00:00+01:00",
+        "start": "2027-01-01T10:00:00+01:00",
+        "stop": "2027-01-01T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2027-01-01T06:00:00+01:00",
-        "stop": "2027-01-01T07:00:00+01:00",
+        "start": "2027-01-01T12:00:00+01:00",
+        "stop": "2027-01-01T14:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2027-01-01T01:18:01+01:00",
-        "stop": "2027-01-01T03:33:45+01:00",
-        "title": "ZZ",
-        "subtitle": "- Especial Cap d'Any",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2027-01-01T10:31:52+01:00",
+        "stop": "2027-01-01T11:40:28+01:00",
+        "title": "El viatge de l'Unai",
+        "subtitle": "El viatge de l'Unai",
+        "description": "'EL VIATGE DE L'UNAI' (2016), una producció d'Ohm Productions en coproducció amb Televisió de Catalunya.La història real d'un nen de deu anys, l'Unai, i la seva família en un viatge extraordinari al voltant del món. El pare, fotògraf de natura, té la missió de buscar set animals emblemàtics per fotografiar-los i mostrar la delicada situació en què es troben. Durant més d'un any, l'Unai segueix els passos del pare compartint amb la seva germana i la mare unes experiències vitals úniques, que transmeten un amor incondicional per la natura. Llops, elefants, pumes, bisons, pingüins, calaus i cocodrils són els animals protagonistes d'un viatge apassionant per tots els continents.Direcció i fotografia: Andoni CanelaGuió: Julio Mazarico, Meritxell Margarit i Unai CanelaRealització: Andoni Canela i Roger LleixàProductor: Quim FolgueraProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Joan PavonMuntatge: Roger LleixàDirector de producció: Quim FolgueraMúsica: Albert GuinovartGrafisme: Cristina ZambranoVeu en off: Unai Canela",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/7/1666107241173.jpg"
       },
       {
-        "start": "2027-01-01T03:33:45+01:00",
-        "stop": "2027-01-01T05:03:25+01:00",
-        "title": "Billar a 3 bandes",
-        "subtitle": "Dani Sánchez - Dong-eun Lim / PBA Tour",
-        "description": "El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"
+        "start": "2027-01-01T11:40:28+01:00",
+        "stop": "2027-01-01T12:46:04+01:00",
+        "title": "Sol a Groenlàndia",
+        "subtitle": "Sol a Groenlàndia",
+        "description": "'Sol a Groenlàndia' (2025) una producció de OHM Proyectos de Implantación en coproducció amb Wanda Films i 3Cat, i la col·laboració de Rumbak. L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre filma els bous i descobreix la vida salvatge de l'Àrtic. A l'hivern, l'Unai es trasllada a l'oceà glaçat per intentar trobar l'os polar. Passa diverses setmanes tot sol en un poblat abandonat, però no aconsegueix veure'n cap. El seu pare, un experimentat fotògraf de natura, arriba per ajudar-lo. Finalment, junts, aconsegueixen observar i filmar els ossos polars. Equip:Direcció i guió: Unai Canela Realització: Unai Canela i Andoni Canela Productor: José María Morales Productor executiu 3Cat: David Bassa Cabanas i Sílvia Pairó Vila Coordinació de continguts 3Cat: Ricard Belis Garcia Productor delegat 3Cat: Daniel Barea Delgado Director fotografia: Andoni Canela Muntatge: Unai CanelaDirector de producció: Miguel Morales Música: Kirill Valeev, Marina Iñesta, Biel Pons, Damià Lingüista: Anna Sadurní Grafisme: Adrià Rodríguez Veu en off: Unai Canela  ",
+        "genre": "DOCUMENTAL DE CREACIÓ",
+        "image": "https://img.3cat.cat/multimedia/jpg/3/5/1751879429353.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2027-01-01T02:48:45+01:00",
-        "stop": "2027-01-01T03:09:23+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Simon diu",
-        "description": "Un hipnotitzador frustrat pel seu fracàs en un programa de televisió és la víctima perfecta, en aquesta ocasió, perquè l'Esfinx intenti prendre'ls els prodigis a Ladybug i el Gat Noir. L'objectiu del Simon-diu, l'hipnotitzador akumitzat, és el Gabriel Agreste, el pare de l'Adrien, i això farà que la relació entre pare i fill fregui un moment molt delicat. ",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2027-01-01T10:17:44+01:00",
+        "stop": "2027-01-01T11:38:43+01:00",
+        "title": "Espies de veritat: la pel·lícula",
+        "subtitle": "Espies de veritat: La pel·lícula",
+        "description": "ESPIES DE VERITAT: LA PEL·LÍCULA (Totally spies: The movie)Direcció: Pascal Jardin, Lee Seok-hoonGuió: Vincent Chalvon-Demersay, Michelle Lamoreaux, Robert Lamoreaux, David MichelProducció: Marathon Media Group, Studio 37, Mikado, Groupe Un, CNCPaís: França / Corea del SudAny: 2009Durada: 83 minutsMúsica: Maxime Barzel, Paul-Étienne CôtéGènere: AnimacióLa WOOHP ha fitxat tres adolescents de Beverly Hills per fer d'agents secrets: l'Alex, la Clover i la Sam... Ja les coneixes! Després d'un entrenament que els farà trencar més d'una ungla i deixar anar més d'un crit al cel, arriba la primera missió de les Espies de Veritat: localitzar en Peppy Wolfman, tot un mestre amb les mascotes. Aviat descobriran que ell i uns quants companys de classe més han estat víctimes d'una abducció després de ser 'fabulitzats'. En Fabu té uns plans molt sinistres per Beverly Hills... i pel planeta sencer! El món pot acabar sent una mica massa 'fabulós'... Si les nostres heroïnes no ho impedeixen, esclar!",
+        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2027-01-01T03:09:23+01:00",
-        "stop": "2027-01-01T03:30:01+01:00",
-        "title": "Prodigiosa: Les aventures de Ladybug i Gat Noir",
-        "subtitle": "Pixelator",
-        "description": "La classe de la Marinette fa pràctiques a l'hotel del senyor Bourgeois, el pare de la Chloé. Casualment l'estrella de rock Jagged Stone entra a l'hotel i demana la suite més luxosa. Tot sembla tranquil fins que un fan de l'Stone, que l'ha seguit per tots els concerts, aconsegueix entrar a l'hotel per fotografiar-se amb el seu ídol, però l'equip de l'Stone el fa fora de mala manera. ",
-        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "start": "2027-01-01T11:38:43+01:00",
+        "stop": "2027-01-01T11:46:31+01:00",
+        "title": "Betapodcast",
+        "subtitle": "Les tradicions més curioses de Cap d'Any",
+        "description": "Sabies que no a tot arreu mengen 12 grans de raïm per celebrar Cap d'Any? Avui descobrim les tradicions de Cap d'Any més curioses de tot el món.",
+        "genre": "ALTRES",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2027-01-01T03:04:01+01:00",
-        "stop": "2027-01-01T03:28:29+01:00",
-        "title": "Més Dinamita",
-        "subtitle": "Al.lusions",
-        "description": "Els teleespectadors truquen protestant pel que estan veient i un presentador de continuïtat ha de sortir per demanar excuses.",
-        "genre": "GAGS. HUMOR",
+        "start": "2027-01-01T09:55:02+01:00",
+        "stop": "2027-01-01T10:41:40+01:00",
+        "title": "País d'altura",
+        "subtitle": "Terres de Lleida",
+        "description": "Ponent és una plana ordenada com un Excel, amb una aigua que ho va capgirar tot, castells, oli, xocolata i un cel amb més estrelles que un hotel de luxe. ",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2027-01-01T03:28:29+01:00",
-        "stop": "2027-01-01T03:52:46+01:00",
-        "title": "Més Dinamita",
-        "subtitle": "El secret de la felicitat",
-        "description": "Tothom està revolucionat perquè Oriol Sugranyès, el prestigiós estudiós de Buñuel, ha trobat la fórmula de la felicitat.",
-        "genre": "GAGS. HUMOR",
+        "start": "2027-01-01T10:41:40+01:00",
+        "stop": "2027-01-01T11:27:25+01:00",
+        "title": "País d'altura",
+        "subtitle": "Terres de l'Ebre",
+        "description": "Les Terres de l'Ebre són d'un altre planeta: un lloc on la terra s'acaba, el cel sembla més gran i el paisatge juga amb regles pròpies. I el riu, evidentment, fa de mestre de cerimònies.",
+        "genre": "",
         "image": ""
       }
     ],
