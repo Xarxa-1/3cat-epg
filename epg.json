@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T17:45:30.384267+00:00",
+  "updated": "2027-01-01T23:10:58.105495+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2027-01-01T18:33:48+01:00",
-        "stop": "2027-01-01T18:56:19+01:00",
-        "title": "Marcians",
-        "subtitle": "Viatjar a una altra llengua",
-        "description": "Amb motiu de la celebració a Barcelona la setmana vinent del Primer Fòrum de Traductors de Literatura Catalana, organitzat per l'Institut Ramon Llull, ens hem endinsat en la vida, la feina, els problemes i la passió d'algunes traductores de novel·les catalanes a d'altres llengües.Marina Ketlerova és la traductora de literatura catalana més jove. Fa set anys es va instal·lar a Barcelona i va aconseguir el que semblava un somni: traduir al rus un best-seller com 'Canto jo i la muntanya balla', d'Irene Solà. Però la traducció fa dos anys que viu en un calaix. L'editorial russa que l'havia de publicar no s'ha atrevit a fer-ho per por de la censura. A Rússia, no es poden presentar en la literatura personatges del col·lectiu LGTBIQ+ sense afegir-hi una mirada crítica i reprovadora.I Nina Avrova Raaben ha pogut esquivar la censura russa en les traduccions de les novel·les d'Albert Sánchez-Piñol, però no ha pogut evitar que hagin estat catalogades 'per a majors de 18 anys'. I tot i això són un gran èxit. 'La pell freda' s'ha convertit en un best-seller a Rússia, amb més de 200.000 exemplars venuts. Stefania Maria Ciminelli, nascuda a Roma, va descobrir el català quan estiuejava de petita a l'Alguer. I des d'aleshores, aquella llengua estranya que parlaven els nens de la ciutat l'ha acompanyat tota la vida. Viu a Barcelona des de 1991. Ha traduït Pla, Rodoreda, Porcel. I ha portat a l'italià amb passió les grans novel·les de Jaume Cabré.Annie Bats fa més de quaranta anys que es va instal·lar a Barcelona. I des d'aleshores no ha parat de traduir. Experta en poesia, ha sabut trobar i traduir els versos alexandrins amagats en les novel·les d'Eva Baltasar. Les hem reunides totes dues per parlar-ne, uns dies abans que se sabés que 'Ocàs i fascinació' ha guanyat el premi Médicis Étranger a la millor novel·la traduïda a França aquest any.",
-        "genre": "ALTRES",
+        "start": "2027-01-01T23:19:53+01:00",
+        "stop": "2027-01-02T01:04:30+01:00",
+        "title": "Teatre",
+        "subtitle": "- El favor",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       },
       {
-        "start": "2027-01-01T18:56:19+01:00",
-        "stop": "2027-01-01T19:14:33+01:00",
-        "title": "Una història de la literatura",
-        "subtitle": "Maria Mercè Marçal",
-        "description": "Encara que no ho sembli, o sí, Maria Mercè Marçal va començar a escriure poemes per culpa d'un càstig d'escola. Què, és fort eh? Bé, potser no. Altres coses que semblen molt fortes i potser no ho són tant: la dinàmica dels noms de superherois, els quillos i les seves malifetes de joventut, les pinenques al forn i el món macabre dels versets de Nadal i tot el que amaguen. És súper fort. Tot és súper fort. Ah! I a tot això amb Oye Sherman de convidada.",
-        "genre": "ALTRES",
+        "start": "2027-01-02T01:04:30+01:00",
+        "stop": "2027-01-02T01:55:29+01:00",
+        "title": "La Renaixença",
+        "subtitle": "- Millors moments - setmana 10",
+        "description": "Sense Descripció",
+        "genre": "",
         "image": ""
       }
     ],
     "324": [
       {
-        "start": "2027-01-01T18:30:00+01:00",
-        "stop": "2027-01-01T20:00:00+01:00",
+        "start": "2027-01-01T23:00:00+01:00",
+        "stop": "2027-01-02T00:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2027-01-01T20:00:00+01:00",
-        "stop": "2027-01-01T21:00:00+01:00",
+        "start": "2027-01-02T00:30:00+01:00",
+        "stop": "2027-01-02T01:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2027-01-01T18:18:23+01:00",
-        "stop": "2027-01-01T18:49:33+01:00",
-        "title": "Zona zàping",
-        "subtitle": "Resum de l'any 2026 (2ª part)",
-        "description": "Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.",
-        "genre": "ALTRES",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"
+        "start": "2027-01-02T00:10:40+01:00",
+        "stop": "2027-01-02T03:11:22+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
+        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
       },
       {
-        "start": "2027-01-01T18:49:33+01:00",
-        "stop": "2027-01-01T19:00:54+01:00",
-        "title": "Sala de Premsa",
-        "subtitle": "Hansi Flick / Prèvia Espanyol-Barça / J18",
-        "description": "Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/4/1778665728847.jpg"
+        "start": "2027-01-02T03:11:22+01:00",
+        "stop": "2027-01-02T04:59:22+01:00",
+        "title": "Pàdel",
+        "subtitle": "Pàdel Premier Sant Jordi / Final femenina",
+        "description": "Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. ",
+        "genre": "RETRANSMISSIONS ESPORTS",
+        "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2027-01-01T18:44:37+01:00",
-        "stop": "2027-01-01T18:58:04+01:00",
-        "title": "Els barrufets (3D)",
-        "subtitle": "Quan els barrufets volin",
-        "description": "El Gargamel llança un encanteri de levitació sobre l'arítjol que està collint el Llaminer per a un banquet que està preparant el Cuiner. Quan el Cuiner, el Llaminer, l'Ulleres i el Tanoca tasten els pastissos fets amb aquest arítjol, surten volant i els captura el Gargamel. Els quatre barrufets se les hauran d'empescar per fugir i avisar els altres del perill que corren, ja que el bruixot també pot volar.",
+        "start": "2027-01-01T23:59:05+01:00",
+        "stop": "2027-01-02T00:19:14+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "Energia de panda",
+        "description": "Els germans Kratt i tot l'equip se'n van d'expedició a la Xina per estudiar els óssos panda i fer-ne un recompte, ja que estan en perill d'extinció, i l'Aviva es posa molt contenta perquè és un animal que li agrada molt. Com sempre, s'hauran d'enfrontar amb un dels malvats. El Zach vol capturar els pandes i convertir-los en ninots de peluix vius robotitzats, i quan deixa els nostres herois sense energia per fer anar els vehicles, ells s'inspiren en el panda per trobar una energia alternativa.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2027-01-01T18:58:04+01:00",
-        "stop": "2027-01-01T20:36:27+01:00",
-        "title": "Les aventures de Tintín: El secret de l'Unicorn",
-        "subtitle": "Les aventures de Tintín: El secret de l'Unicorn",
-        "description": "El curiós i insaciable jove periodista Tintín i el seu lleial gos Milú descobreixen que la maqueta d'un vaixell conté un gran secret. Arrossegat per un misteri centenari, en Tintín es troba en el punt de mira d'Ivan Ivanovitch Sakharine, un diabòlic malvat que es pensa que en Tintín ha robat un valuós tresor vinculat a un cruel pirata anomenat Rackham el Roig. Amb l'ajuda del seu gos Milú, el mordaç i rondinaire capità Haddock i els maldestres detectius Hernández i Fernández, en Tintín viatjarà per mig món, sempre més astut i a un pas per davant dels seus enemics, en una persecució per trobar el lloc on finalment descansa l'Unicorn, un vaixell enfonsat que pot contenir la clau d'una abundosa fortuna... i d'una antiga maledicció.",
-        "genre": "PEL·LÍCULA DIBUIXOS ANIMATS",
-        "image": "https://img.3cat.cat/multimedia/jpg/7/1/1792736250417.jpg"
+        "start": "2027-01-02T00:19:14+01:00",
+        "stop": "2027-01-02T00:39:53+01:00",
+        "title": "Els germans Kratt",
+        "subtitle": "La invasió dels ducs blancs",
+        "description": "L'equip dels germans Kratt rep l'avís que s'estan veient molts ducs blancs en llocs on no se'n solen veure. Els Kratt van a l'Àrtic, que és on viuen aquests ocells, i comproven que no n'hi ha gaires. L'equip es divideix: uns es queden a l'Àrtic i els altres van al sud per descobrir el perquè de la invasió de ducs blancs. Mentrestant, la Donita té la gran idea de convertir els ducs blancs en barrets i ordena als seus maniquins que en cacin.",
+        "genre": "SÈRIE DIBUIXOS ANIMATS",
+        "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2027-01-01T18:36:00+01:00",
-        "stop": "2027-01-01T19:40:37+01:00",
-        "title": "Còmics",
-        "subtitle": "La Trinca",
-        "description": "Alegres, desenfadats, lluny de la circumspecció i la seriositat de la Nova Cançó, el trio de Canet de Mar va posar lletra i música a històries, tradicions i bromes molt arrelades a Catalunya. Irònics i crítics però sobretot festius, van evolucionar de la cançó fins als espectacles teatrals i programes d'entreteniment a la televisió, sempre amb un mateix estil i un mateix objectiu: la pura conya marinera",
-        "genre": "GAGS. HUMOR",
-        "image": ""
+        "start": "2027-01-01T23:36:03+01:00",
+        "stop": "2027-01-02T01:00:36+01:00",
+        "title": "Justo Molinero: el poder d'una veu",
+        "subtitle": "Justo Molinero: el poder d'una veu",
+        "description": "Durant més de quaranta anys, Justo Molinero ha construït un imperi mediàtic des dels marges. Fill d'una família humil d'Andalusia, mecànic, taxista i emprenedor incansable, va entendre abans que ningú el potencial d'una comunitat immigrant que no trobava la seva veu als mitjans tradicionals. El resultat va ser Radio TeleTaxi: un fenomen de masses capaç de mobilitzar milions de persones, omplir recintes i convertir el seu fundador en un dels comunicadors més influents del país.Ara, després d'haver cedit el control de l'emissora a la seva filla Andrea, Molinero mira enrere i revisita els moments que han marcat la seva trajectòria: l'ascens meteòric, la seva controvertida relació amb el poder polític, els grans èxits empresarials, les crisis que van posar-ho tot en risc i el preu personal d'una vida dedicada a mantenir-se al capdamunt.Amb accés íntim al protagonista i als qui han format part del seu univers, aquest documental retrata l'home darrere del mite i el llegat d'un personatge que va transformar per sempre la comunicació popular a Catalunya. Amb la participació, entre d'altres, d'Estopa, Los Chunguitos, Diana Navarro, María del Monte, Anna Simon, Lorena Castell, Gabriel Rufián, Jordi Pujol, José Montilla i Artur Mas, el documental recull els testimonis privilegiats de persones que van viure de prop un fenomen que va anar molt més enllà de la ràdio.",
+        "genre": "SÈRIE DOCUMENTAL",
+        "image": "https://img.3cat.cat/multimedia/jpg/4/0/1793117464304.jpg"
       },
       {
-        "start": "2027-01-01T19:40:37+01:00",
-        "stop": "2027-01-01T20:53:04+01:00",
-        "title": "Còmics",
-        "subtitle": "Capri",
-        "description": "Sens dubte, el primer gran monologuista de Catalunya, a partir del seva encarnació del prototip de 'català emprenyat'. Una personalitat complexa, turmentada i amb un humor àcid, lúcid, irresistiblement divertit i d'actualitat permanent. Revivim els seus millors moments i recreem a l'escenari una seqüència del 'Doctor Caparrós', la sèrie televisiva que protagonitzava, amb uns 'actors' molt especials",
-        "genre": "GAGS. HUMOR",
+        "start": "2027-01-02T01:00:36+01:00",
+        "stop": "2027-01-02T01:25:17+01:00",
+        "title": "Els dies clau",
+        "subtitle": "1 de gener del 2002: l'entrada en vigor de l'euro",
+        "description": "Miquel Ramon, Albert Closas o Miren Etxezarrreta són alguns dels protagonistes d'aquest capítol. Periodistes i economistes ens ajuden a recordar com es va dur a terme la unitat monetària d'Europa just en un moment històric en què se'n qüestiona la unitat.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       }
     ],
