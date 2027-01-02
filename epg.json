@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-02T10:43:23.216066+00:00",
+  "updated": "2027-01-02T17:07:06.209016+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2027-01-02T11:30:11+01:00",
-        "stop": "2027-01-02T12:27:30+01:00",
-        "title": "El Foraster",
-        "subtitle": "Capafonts",
-        "description": "Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.",
-        "genre": "VARIETATS",
+        "start": "2027-01-02T17:47:06+01:00",
+        "stop": "2027-01-02T18:14:48+01:00",
+        "title": "Jet lag",
+        "subtitle": "1 X 2",
+        "description": "La Sílvia, la Diana i l'Andreu decideixen fer-se mil.lionaris, i la manera més fàcil des del seu punt de vista és fent una quiniela. La Mariona té el colesterol pels núvols i ha de fer règim. I la Carla té un nòvio que, encara que ella no ho accepti, la fa anar per on vol.",
+        "genre": "TELESÈRIE",
         "image": ""
       },
       {
-        "start": "2027-01-02T12:27:42+01:00",
-        "stop": "2027-01-02T14:29:57+01:00",
-        "title": "Notícies 3CatInfo",
-        "subtitle": "",
-        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
-        "genre": "INFORMATIU DIÀRI",
-        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
+        "start": "2027-01-02T18:14:48+01:00",
+        "stop": "2027-01-02T18:43:53+01:00",
+        "title": "Jet lag",
+        "subtitle": "LA TORNADA",
+        "description": "L'Esther, que ha estat un mes a casa sa mare amb el seu fill, torna a casa. Però l'Andreu se sent ignorat perquè ella no el té en compte per res i decideix deixar la seva dona. Mentre dura la crisi de parella, les altres noies s'hauran de fer càrrec del fill de l'Esther i adaptar la seva vida a les necessitats del nadó.",
+        "genre": "TELESÈRIE",
+        "image": ""
       }
     ],
     "324": [
       {
-        "start": "2027-01-02T10:00:00+01:00",
-        "stop": "2027-01-02T12:00:00+01:00",
+        "start": "2027-01-02T16:30:00+01:00",
+        "stop": "2027-01-02T18:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2027-01-02T12:00:00+01:00",
-        "stop": "2027-01-02T14:30:00+01:00",
+        "start": "2027-01-02T18:30:00+01:00",
+        "stop": "2027-01-02T20:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,61 +83,61 @@
     ],
     "esport3": [
       {
-        "start": "2027-01-02T10:58:53+01:00",
-        "stop": "2027-01-02T13:59:10+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
-        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
+        "start": "2027-01-02T17:20:00+01:00",
+        "stop": "2027-01-02T19:30:00+01:00",
+        "title": "Futbol",
+        "subtitle": "Gimnàstic de Tarragona-Rayo Majadahonda / Primera Federació / J18",
+        "description": "Després de guanyar al camp de l'Europa, els tarragonins volen aprofitar la visita del cuer per seguir allunyant-se de la zona baixa de la classificació.",
         "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"
       },
       {
-        "start": "2027-01-02T13:59:10+01:00",
-        "stop": "2027-01-02T14:09:56+01:00",
-        "title": "ESPORTS360",
-        "subtitle": "Esports360: Les vogadores de Santa Cristina",
-        "description": "Les veteranes del Club de Rem Santa Cristina fa tres anys que guanyen totes les competicions. A vegades incompreses, algunes havent superat ja els seixanta, formen un equip irrepetible.",
-        "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/6/1698434518763.jpg"
+        "start": "2027-01-02T19:30:00+01:00",
+        "stop": "2027-01-02T20:55:58+01:00",
+        "title": "Gol a gol",
+        "subtitle": "Prèvia Espanyol-Barça / J18",
+        "description": "'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.",
+        "genre": "MAGAZINE",
+        "image": "https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2027-01-02T11:33:29+01:00",
-        "stop": "2027-01-02T11:55:57+01:00",
-        "title": "El carreró del misteri",
-        "subtitle": "El tresor de les catacumbes",
-        "description": "El Champollion, el lloro del famós arqueòleg Sir Arthur Ossos, va a veure l'Espavilada perquè al seu amo l'ha segrestat un robot humanoide just després que hagués descobert el lloc on hi ha el famós tresor dels Templers.",
+        "start": "2027-01-02T18:02:59+01:00",
+        "stop": "2027-01-02T18:25:22+01:00",
+        "title": "Capità Tsubasa. Campions",
+        "subtitle": "Un partit d'anada i tornada",
+        "description": "El Japó empata el partit, però necessita guanyar per passar a les semifinals. El Díaz s'ensorra per primera vegada, però els seus companys, decidits a protegir el líder que els ha guiat, defensen a totes la porteria de l'Argentina.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2027-01-02T11:55:57+01:00",
-        "stop": "2027-01-02T12:02:51+01:00",
-        "title": "En Grizzy i els Lèmmings",
-        "subtitle": "Os exaltat",
-        "description": "En Grizzy es desfà dels lèmmings aixafant-los amb un dels pesants baguls del guardabosc, que treu immediatament de la cabana amb els seus enemics enganxats com adhesius. El que no sap és que el bagul conté un dron multifuncional, amb palanca de control i casc de realitat virtual, que permet el pilotatge 'integrat'. Amb aquesta tecnologia d'avantguarda a l'abast, els lèmmings decideixen recuperar el control de la situació.",
+        "start": "2027-01-02T18:25:22+01:00",
+        "stop": "2027-01-02T18:32:02+01:00",
+        "title": "El xai Shaun",
+        "subtitle": "En Bitzer, el monstre",
+        "description": "En Bitzer s'ha emocionat jugant amb la pilota i ha anat a parar dins d'una bassa plena de fang. Quan en Shaun ha vist una criatura enorme i esgarrifosa voltant pel camp, s'ha pensat que els atacava un monstre que es volia cruspir tot el ramat. Avui va de corredisses i persecucions! L'únic que no entén res és el pobre Bitzer!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2027-01-02T11:12:25+01:00",
-        "stop": "2027-01-02T12:04:47+01:00",
-        "title": "De bon humor",
-        "subtitle": "Els imitadors",
-        "description": "Hi ha molts humoristes amb capacitat d'imitar personatges d'actualitat. Des que va néixer el programa Polònia fa més d'onze anys, i després amb el Crackòvia, la caricatura dels polítics primer, i dels esportistes després, ens ha fet riure moltes nits. Com s'ho fan per copiar tan bé els gestos, la veu, el físic dels seus personatges? Són imitacions o són creacions de personatges amb vida pròpia? On és el límit entre la paròdia i l'escarni?Anem de visita al plató de Polònia, on en Toni Soler ens parlarà de la sàtira i de la paròdia. I en els camerinos parlarem de la seva professió amb els imitadors Pep Plaza o Manel Lucas. També ens trobarem amb en Queco Novell, amb qui anirem fins al Parlament per parlar dels seus personatges polítics.També en Carlos Latre té una capacitat impressionant de mimetitzar-se en més de 80 personatges, que ha creat amb unes tècniques molt assajades i basades en l'observació. Latre és sens dubte un crac de la imitació.També coneixerem Juan Carlos Ortega, un peculiar imitador de veus de personatges anònims capaç d'enganyar-nos amb les seves trucades. ",
-        "genre": "ALTRES",
+        "start": "2027-01-02T16:59:39+01:00",
+        "stop": "2027-01-02T18:34:51+01:00",
+        "title": "El cor de l'avi",
+        "subtitle": "El cor de l'avi",
+        "description": "Francesc Macià, l'Avi, mor el dia de Nadal del 1933 i decideixen embalsamar-lo i treure-li el cor, però les aventures del cor no s'acaben i comença el vodevil d'on està realment enterrat Francesc Macià.",
+        "genre": "DOCUMENTAL DE DIVULGACIÓ",
         "image": ""
       },
       {
-        "start": "2027-01-02T12:04:47+01:00",
-        "stop": "2027-01-02T13:17:38+01:00",
-        "title": "Còmics",
-        "subtitle": "Eugenio",
-        "description": "Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal",
-        "genre": "GAGS. HUMOR",
+        "start": "2027-01-02T18:34:51+01:00",
+        "stop": "2027-01-02T19:58:19+01:00",
+        "title": "14 d'abril, Macià contra Companys",
+        "subtitle": "14 d'abril, Macià contra Companys",
+        "description": "14 d'abril, Macià contra CompanysProductores: Televisió de Catalunya i Minoria Absoluta, 2011Director: Manuel HuergaGuió: Antoni SolerProductors executius TVC :Susanna Jiménez i Rosa BoschProductor executiu Minoria: David FelaniDirector de fotografia: Mario MonteroCompositor: Xavier CapellasIntèprets: Pere Ponce (Lluís Companys), Fermí Reixach (Francesc Macià), Aleix Albareda (Josep Tarradellas), Rubén Ametllé (Alfons XIII), Dafnis Balduz (Maurici Castells), Manel Dueso (Fernando de los Ríos), Pep Ferrer (Marcel·lí Domingo), Miquel Garcia Borda (Nicolau Battestini), Joel Joan (Joan Casanellas), Julio Manrique (Josep M. Planes) Joan Massotkleiner (Joan Casanovas), Maria Molins (Carme Ros), Carlos Olalla (Eduardo López- Ochoa), Bruno Oro (Josep Antoni Trabal) i Pepe Planas (Nicolau d'Olwer)14 d'abril, Macià contra Companys és una ficció televisiva, camuflada sota l'aparença d'un documental, presuntament enregistrat el 1932, però amb els mètodes, l'estil i els mitjans propis del 2010. Gràcies a aquesta licència temporal, els protagonistes d'un dels episodis cabdals de la Catalunya del segle XX comenten els fets en primera persona, mentre una càmera tafanera ens ajuda a reviure el què va passar a Barcelona entre el 14 i el 17 d'abril de 1931, els tres dies de vigència de la República Catalana. Tot plegat, amb l'objectiu de mostrar la grandesa i la precarietat d'un gest mig improvisat per part de Companys, corregit en clau sobiranista per Macià, i que va derivar en una baralla a crits entre els dos grans mites de la nostra història contemporània. Va ser un nyap, amb moments certament hilarants... però aquella audàcia va fer caure un rei i va fer possible l'autogovern català, per primer cop des de 1714.",
+        "genre": "PEL·LÍCULA / TELEFILM",
         "image": ""
       }
     ],
