@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T23:10:58.105495+00:00",
+  "updated": "2027-01-02T03:28:25.361764+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,19 +43,19 @@
   "epg": {
     "tv3": [
       {
-        "start": "2027-01-01T23:19:53+01:00",
-        "stop": "2027-01-02T01:04:30+01:00",
-        "title": "Teatre",
-        "subtitle": "- El favor",
+        "start": "2027-01-02T04:00:00+01:00",
+        "stop": "2027-01-02T04:59:27+01:00",
+        "title": "Jazz a l'estudi",
+        "subtitle": "- Javier Colina",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
       },
       {
-        "start": "2027-01-02T01:04:30+01:00",
-        "stop": "2027-01-02T01:55:29+01:00",
-        "title": "La Renaixença",
-        "subtitle": "- Millors moments - setmana 10",
+        "start": "2027-01-02T04:59:27+01:00",
+        "stop": "2027-01-02T06:00:00+01:00",
+        "title": "Blues a l'estudi",
+        "subtitle": "- Biel & Randy",
         "description": "Sense Descripció",
         "genre": "",
         "image": ""
@@ -63,8 +63,8 @@
     ],
     "324": [
       {
-        "start": "2027-01-01T23:00:00+01:00",
-        "stop": "2027-01-02T00:30:00+01:00",
+        "start": "2027-01-02T01:00:00+01:00",
+        "stop": "2027-01-02T06:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2027-01-02T00:30:00+01:00",
-        "stop": "2027-01-02T01:00:00+01:00",
+        "start": "2027-01-02T06:00:00+01:00",
+        "stop": "2027-01-02T07:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2027-01-02T00:10:40+01:00",
-        "stop": "2027-01-02T03:11:22+01:00",
-        "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
-        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
-        "genre": "RETRANSMISSIONS ESPORTS",
-        "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
-      },
-      {
-        "start": "2027-01-02T03:11:22+01:00",
-        "stop": "2027-01-02T04:59:22+01:00",
+        "start": "2027-01-02T03:11:23+01:00",
+        "stop": "2027-01-02T04:59:24+01:00",
         "title": "Pàdel",
         "subtitle": "Pàdel Premier Sant Jordi / Final femenina",
         "description": "Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. ",
         "genre": "RETRANSMISSIONS ESPORTS",
         "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
+      },
+      {
+        "start": "2027-01-02T04:59:24+01:00",
+        "stop": "2027-01-02T05:33:31+01:00",
+        "title": "E3",
+        "subtitle": "T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord",
+        "description": "Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.",
+        "genre": "REPORTATGES",
+        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1719825714219.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2027-01-01T23:59:05+01:00",
-        "stop": "2027-01-02T00:19:14+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "Energia de panda",
-        "description": "Els germans Kratt i tot l'equip se'n van d'expedició a la Xina per estudiar els óssos panda i fer-ne un recompte, ja que estan en perill d'extinció, i l'Aviva es posa molt contenta perquè és un animal que li agrada molt. Com sempre, s'hauran d'enfrontar amb un dels malvats. El Zach vol capturar els pandes i convertir-los en ninots de peluix vius robotitzats, i quan deixa els nostres herois sense energia per fer anar els vehicles, ells s'inspiren en el panda per trobar una energia alternativa.",
+        "start": "2027-01-02T04:22:18+01:00",
+        "stop": "2027-01-02T04:34:03+01:00",
+        "title": "L'abella Maia",
+        "subtitle": "En Philibert",
+        "description": "Tot jugant, la Maia i en Willi han destrossat, sense voler, la casa d'en Philibert, un cuc de la fruita que té una mica de por perquè sap que aviat es transformarà en papallona. En Philibert no es vol quedar sol. Per això ha enredat la Maia i en Willi dient-los que l'ajudin a trobar una altra casa. El problema és que no n'hi ha cap que li estigui bé! I els nostres amics ja no saben què fer!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2027-01-02T00:19:14+01:00",
-        "stop": "2027-01-02T00:39:53+01:00",
-        "title": "Els germans Kratt",
-        "subtitle": "La invasió dels ducs blancs",
-        "description": "L'equip dels germans Kratt rep l'avís que s'estan veient molts ducs blancs en llocs on no se'n solen veure. Els Kratt van a l'Àrtic, que és on viuen aquests ocells, i comproven que no n'hi ha gaires. L'equip es divideix: uns es queden a l'Àrtic i els altres van al sud per descobrir el perquè de la invasió de ducs blancs. Mentrestant, la Donita té la gran idea de convertir els ducs blancs en barrets i ordena als seus maniquins que en cacin.",
+        "start": "2027-01-02T04:34:03+01:00",
+        "stop": "2027-01-02T04:45:19+01:00",
+        "title": "L'abella Maia",
+        "subtitle": "La Maia no pot dormir",
+        "description": "Un grill s'ha passat tota la nit enviant un missatge i no ha deixat dormir ningú, ni al prat ni al rusc! La Maia i en Willi han descobert que al grill li costa una miqueta fer-se entendre. Ell volia enviar un missatge per convidar al ball la Lila, una grill molt guapa que sovint es passeja pel prat, però l'únic que ha aconseguit és tenir tothom desvetllat tota la nit. Com s'ho poden fer per ajudar-lo?!",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2027-01-01T23:36:03+01:00",
-        "stop": "2027-01-02T01:00:36+01:00",
-        "title": "Justo Molinero: el poder d'una veu",
-        "subtitle": "Justo Molinero: el poder d'una veu",
-        "description": "Durant més de quaranta anys, Justo Molinero ha construït un imperi mediàtic des dels marges. Fill d'una família humil d'Andalusia, mecànic, taxista i emprenedor incansable, va entendre abans que ningú el potencial d'una comunitat immigrant que no trobava la seva veu als mitjans tradicionals. El resultat va ser Radio TeleTaxi: un fenomen de masses capaç de mobilitzar milions de persones, omplir recintes i convertir el seu fundador en un dels comunicadors més influents del país.Ara, després d'haver cedit el control de l'emissora a la seva filla Andrea, Molinero mira enrere i revisita els moments que han marcat la seva trajectòria: l'ascens meteòric, la seva controvertida relació amb el poder polític, els grans èxits empresarials, les crisis que van posar-ho tot en risc i el preu personal d'una vida dedicada a mantenir-se al capdamunt.Amb accés íntim al protagonista i als qui han format part del seu univers, aquest documental retrata l'home darrere del mite i el llegat d'un personatge que va transformar per sempre la comunicació popular a Catalunya. Amb la participació, entre d'altres, d'Estopa, Los Chunguitos, Diana Navarro, María del Monte, Anna Simon, Lorena Castell, Gabriel Rufián, Jordi Pujol, José Montilla i Artur Mas, el documental recull els testimonis privilegiats de persones que van viure de prop un fenomen que va anar molt més enllà de la ràdio.",
-        "genre": "SÈRIE DOCUMENTAL",
-        "image": "https://img.3cat.cat/multimedia/jpg/4/0/1793117464304.jpg"
+        "start": "2027-01-02T04:24:27+01:00",
+        "stop": "2027-01-02T05:12:14+01:00",
+        "title": "La Renaixença",
+        "subtitle": "El pal de golf",
+        "description": "En Xuri i en Fel podrien ser els nostres Charlie Reixach i Johan Cruyff. Més pel fet de ser dos que no pas pel talent que puguin tenir jugant a futbol o a golf. Avui dediquem el capítol al pal de golf. Ens visita la Mar Pujol, amb qui parlem i sentim amb l'Arnau Tordera i la Laia Glück interpretant 'Per cada u'. A 'Històries per passejar el gos' continuem una història que vam començar fa unes setmanes: les aventures d'Anníbal i el seu exèrcit. Hi anem amb la Roma.",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
       },
       {
-        "start": "2027-01-02T01:00:36+01:00",
-        "stop": "2027-01-02T01:25:17+01:00",
-        "title": "Els dies clau",
-        "subtitle": "1 de gener del 2002: l'entrada en vigor de l'euro",
-        "description": "Miquel Ramon, Albert Closas o Miren Etxezarrreta són alguns dels protagonistes d'aquest capítol. Periodistes i economistes ens ajuden a recordar com es va dur a terme la unitat monetària d'Europa just en un moment històric en què se'n qüestiona la unitat.",
-        "genre": "DOCUMENTAL DE DIVULGACIÓ",
-        "image": ""
+        "start": "2027-01-02T05:12:14+01:00",
+        "stop": "2027-01-02T05:31:15+01:00",
+        "title": "Les Feres",
+        "subtitle": "Paul Fuster",
+        "description": "Nascut a Minnesota, criat a Nova York, però d'origen català, Paul Fuster és fill del prestigiós cardiòleg Valentí Fuster. El seu folk rock s'ha aixoplugat amb calidesa, nervi i una veu expressiva en discos com '36 weeks', 'Battleship', 'Happy nothing', coproduït al costat de Quimi Portet, o 'Repte'. Com a artista ha estat reconegut amb distincions com la que li va atorgar el 2002 el festival Altaveu de Sant Boi de Llobregat.  Paul Fuster -veu i guitarra  'Estria' 'The fall' 'A Gloria' 'Conviction'  Localització: enregistrat a l'estudi de Casafont i a El Pujol de la Vall d'Ora, a Navès  Data: 20 de gener del 2025  ",
+        "genre": "ALTRES",
+        "image": "https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"
       }
     ],
     "oca1": [],
