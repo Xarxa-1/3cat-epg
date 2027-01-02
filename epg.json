@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-02T03:28:25.361764+00:00",
+  "updated": "2027-01-02T10:43:23.216066+00:00",
   "source": "https://dinamics.3cat.cat/wsarafem/arafem/tv/profile/noimage/geo/cat",
   "channels": [
     {
@@ -43,28 +43,28 @@
   "epg": {
     "tv3": [
       {
-        "start": "2027-01-02T04:00:00+01:00",
-        "stop": "2027-01-02T04:59:27+01:00",
-        "title": "Jazz a l'estudi",
-        "subtitle": "- Javier Colina",
-        "description": "Sense Descripció",
-        "genre": "",
+        "start": "2027-01-02T11:30:11+01:00",
+        "stop": "2027-01-02T12:27:30+01:00",
+        "title": "El Foraster",
+        "subtitle": "Capafonts",
+        "description": "Capafonts (Baix Camp) és un poble petit amagat al cor de les muntanyes de Prades que durant tot l'any només hi viuen una cinquantena de persones. Però, tot i que innegablement s'hi respira calma i pau, en Quim aviat descobrirà que també és un lloc ple de vida.Només d'arribar es trobarà els Balanyà Fort, que li faran entendre que aquests cognoms són molt més que dos simples cognoms i que l'altruisme no sempre rep el reconeixement que es mereix.Amb en Sergi i la Itziar, en Quim descobrirà que ser nen a Capafonts no és com ser nen a qualsevol altre lloc. I justament això el portarà a implicar-se en una campanya inoblidable amb l'alcalde del poble.Tot seguit coneixerà l'Albert, un carnisser jubilat que li ensenyarà el gran secret que amaga a la rebotiga. I amb la Pilar reviurà records entranyables de Capafonts i constatarà que les dites populars amaguen molta saviesa.En Quim també es trobarà amb en Pol, un pastor que busca parella sense baixar del cavall, i amb en Rubén, que li regalarà un dels moments més commovedors i bonics del programa.",
+        "genre": "VARIETATS",
         "image": ""
       },
       {
-        "start": "2027-01-02T04:59:27+01:00",
-        "stop": "2027-01-02T06:00:00+01:00",
-        "title": "Blues a l'estudi",
-        "subtitle": "- Biel & Randy",
-        "description": "Sense Descripció",
-        "genre": "",
-        "image": ""
+        "start": "2027-01-02T12:27:42+01:00",
+        "stop": "2027-01-02T14:29:57+01:00",
+        "title": "Notícies 3CatInfo",
+        "subtitle": "",
+        "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
+        "genre": "INFORMATIU DIÀRI",
+        "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       }
     ],
     "324": [
       {
-        "start": "2027-01-02T01:00:00+01:00",
-        "stop": "2027-01-02T06:00:00+01:00",
+        "start": "2027-01-02T10:00:00+01:00",
+        "stop": "2027-01-02T12:00:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -72,8 +72,8 @@
         "image": "https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"
       },
       {
-        "start": "2027-01-02T06:00:00+01:00",
-        "stop": "2027-01-02T07:00:00+01:00",
+        "start": "2027-01-02T12:00:00+01:00",
+        "stop": "2027-01-02T14:30:00+01:00",
         "title": "Notícies 3CatInfo",
         "subtitle": "",
         "description": "Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.",
@@ -83,62 +83,62 @@
     ],
     "esport3": [
       {
-        "start": "2027-01-02T03:11:23+01:00",
-        "stop": "2027-01-02T04:59:24+01:00",
+        "start": "2027-01-02T10:58:53+01:00",
+        "stop": "2027-01-02T13:59:10+01:00",
         "title": "Pàdel",
-        "subtitle": "Pàdel Premier Sant Jordi / Final femenina",
-        "description": "Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. ",
+        "subtitle": "Pàdel Premier Sant Jordi / Final masculina",
+        "description": "Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.",
         "genre": "RETRANSMISSIONS ESPORTS",
         "image": "https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"
       },
       {
-        "start": "2027-01-02T04:59:24+01:00",
-        "stop": "2027-01-02T05:33:31+01:00",
-        "title": "E3",
-        "subtitle": "T2xC1 - La Costa de Barcelona Sud i la Costa Daurada Nord",
-        "description": "Acompanya l'aventurer Rai Puig en la seva travessa en caiac per la costa catalana. Aquesta vegada recorrerà els municipis de Castelldefels, Vilanova i la Geltrú i Torredembarra, explorant els alts penya-segats del Parc Natural del Garraf, les cristal·lines platges de la Costa Daurada nord, i sempre, conversant amb persones relacionades amb el mar i el territori.",
+        "start": "2027-01-02T13:59:10+01:00",
+        "stop": "2027-01-02T14:09:56+01:00",
+        "title": "ESPORTS360",
+        "subtitle": "Esports360: Les vogadores de Santa Cristina",
+        "description": "Les veteranes del Club de Rem Santa Cristina fa tres anys que guanyen totes les competicions. A vegades incompreses, algunes havent superat ja els seixanta, formen un equip irrepetible.",
         "genre": "REPORTATGES",
-        "image": "https://img.ccma.cat/multimedia/jpg/9/1/1719825714219.jpg"
+        "image": "https://img.ccma.cat/multimedia/jpg/3/6/1698434518763.jpg"
       }
     ],
     "sx3": [
       {
-        "start": "2027-01-02T04:22:18+01:00",
-        "stop": "2027-01-02T04:34:03+01:00",
-        "title": "L'abella Maia",
-        "subtitle": "En Philibert",
-        "description": "Tot jugant, la Maia i en Willi han destrossat, sense voler, la casa d'en Philibert, un cuc de la fruita que té una mica de por perquè sap que aviat es transformarà en papallona. En Philibert no es vol quedar sol. Per això ha enredat la Maia i en Willi dient-los que l'ajudin a trobar una altra casa. El problema és que no n'hi ha cap que li estigui bé! I els nostres amics ja no saben què fer!",
+        "start": "2027-01-02T11:33:29+01:00",
+        "stop": "2027-01-02T11:55:57+01:00",
+        "title": "El carreró del misteri",
+        "subtitle": "El tresor de les catacumbes",
+        "description": "El Champollion, el lloro del famós arqueòleg Sir Arthur Ossos, va a veure l'Espavilada perquè al seu amo l'ha segrestat un robot humanoide just després que hagués descobert el lloc on hi ha el famós tresor dels Templers.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       },
       {
-        "start": "2027-01-02T04:34:03+01:00",
-        "stop": "2027-01-02T04:45:19+01:00",
-        "title": "L'abella Maia",
-        "subtitle": "La Maia no pot dormir",
-        "description": "Un grill s'ha passat tota la nit enviant un missatge i no ha deixat dormir ningú, ni al prat ni al rusc! La Maia i en Willi han descobert que al grill li costa una miqueta fer-se entendre. Ell volia enviar un missatge per convidar al ball la Lila, una grill molt guapa que sovint es passeja pel prat, però l'únic que ha aconseguit és tenir tothom desvetllat tota la nit. Com s'ho poden fer per ajudar-lo?!",
+        "start": "2027-01-02T11:55:57+01:00",
+        "stop": "2027-01-02T12:02:51+01:00",
+        "title": "En Grizzy i els Lèmmings",
+        "subtitle": "Os exaltat",
+        "description": "En Grizzy es desfà dels lèmmings aixafant-los amb un dels pesants baguls del guardabosc, que treu immediatament de la cabana amb els seus enemics enganxats com adhesius. El que no sap és que el bagul conté un dron multifuncional, amb palanca de control i casc de realitat virtual, que permet el pilotatge 'integrat'. Amb aquesta tecnologia d'avantguarda a l'abast, els lèmmings decideixen recuperar el control de la situació.",
         "genre": "SÈRIE DIBUIXOS ANIMATS",
         "image": ""
       }
     ],
     "c33": [
       {
-        "start": "2027-01-02T04:24:27+01:00",
-        "stop": "2027-01-02T05:12:14+01:00",
-        "title": "La Renaixença",
-        "subtitle": "El pal de golf",
-        "description": "En Xuri i en Fel podrien ser els nostres Charlie Reixach i Johan Cruyff. Més pel fet de ser dos que no pas pel talent que puguin tenir jugant a futbol o a golf. Avui dediquem el capítol al pal de golf. Ens visita la Mar Pujol, amb qui parlem i sentim amb l'Arnau Tordera i la Laia Glück interpretant 'Per cada u'. A 'Històries per passejar el gos' continuem una història que vam començar fa unes setmanes: les aventures d'Anníbal i el seu exèrcit. Hi anem amb la Roma.",
+        "start": "2027-01-02T11:12:25+01:00",
+        "stop": "2027-01-02T12:04:47+01:00",
+        "title": "De bon humor",
+        "subtitle": "Els imitadors",
+        "description": "Hi ha molts humoristes amb capacitat d'imitar personatges d'actualitat. Des que va néixer el programa Polònia fa més d'onze anys, i després amb el Crackòvia, la caricatura dels polítics primer, i dels esportistes després, ens ha fet riure moltes nits. Com s'ho fan per copiar tan bé els gestos, la veu, el físic dels seus personatges? Són imitacions o són creacions de personatges amb vida pròpia? On és el límit entre la paròdia i l'escarni?Anem de visita al plató de Polònia, on en Toni Soler ens parlarà de la sàtira i de la paròdia. I en els camerinos parlarem de la seva professió amb els imitadors Pep Plaza o Manel Lucas. També ens trobarem amb en Queco Novell, amb qui anirem fins al Parlament per parlar dels seus personatges polítics.També en Carlos Latre té una capacitat impressionant de mimetitzar-se en més de 80 personatges, que ha creat amb unes tècniques molt assajades i basades en l'observació. Latre és sens dubte un crac de la imitació.També coneixerem Juan Carlos Ortega, un peculiar imitador de veus de personatges anònims capaç d'enganyar-nos amb les seves trucades. ",
         "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"
+        "image": ""
       },
       {
-        "start": "2027-01-02T05:12:14+01:00",
-        "stop": "2027-01-02T05:31:15+01:00",
-        "title": "Les Feres",
-        "subtitle": "Paul Fuster",
-        "description": "Nascut a Minnesota, criat a Nova York, però d'origen català, Paul Fuster és fill del prestigiós cardiòleg Valentí Fuster. El seu folk rock s'ha aixoplugat amb calidesa, nervi i una veu expressiva en discos com '36 weeks', 'Battleship', 'Happy nothing', coproduït al costat de Quimi Portet, o 'Repte'. Com a artista ha estat reconegut amb distincions com la que li va atorgar el 2002 el festival Altaveu de Sant Boi de Llobregat.  Paul Fuster -veu i guitarra  'Estria' 'The fall' 'A Gloria' 'Conviction'  Localització: enregistrat a l'estudi de Casafont i a El Pujol de la Vall d'Ora, a Navès  Data: 20 de gener del 2025  ",
-        "genre": "ALTRES",
-        "image": "https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"
+        "start": "2027-01-02T12:04:47+01:00",
+        "stop": "2027-01-02T13:17:38+01:00",
+        "title": "Còmics",
+        "subtitle": "Eugenio",
+        "description": "Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal",
+        "genre": "GAGS. HUMOR",
+        "image": ""
       }
     ],
     "oca1": [],
